@@ -1,0 +1,390 @@
+{
+ "title": "CISA新增10個遭利用漏洞",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。"
+  },
+  {
+   "say": "Mitel MiCollab 的一個命令注入漏洞，C V S S 評分達到滿分十分，已被列入遭利用清單。",
+   "show": "Mitel MiCollab的一個命令注入漏洞，CVSS評分達到滿分10分，已被列入遭利用清單。"
+  }
+ ],
+ "news": [
+  {
+   "label": "CISA KEV新增10漏洞",
+   "points": [
+    "Mitel MiCollab五個漏洞",
+    "Juniper與Vates皆9.8分",
+    "Danfoss冷凍控制器受害"
+   ],
+   "details": [
+    "影響MiCollab 10.3及更早版本，其中命令注入漏洞CVSS為10.0。",
+    "Vates Xen Orchestra可繞過驗證，Juniper Session Smart可用root執行命令。",
+    "Danfoss的三個漏洞可能被用於攻擊歐洲連鎖超市。"
+   ],
+   "lines": [
+    {
+     "say": "美國 C I S A 一口氣將十個漏洞加入已知遭利用漏洞清單。",
+     "show": "美國CISA一口氣將10個漏洞加入已知遭利用漏洞清單。"
+    },
+    {
+     "say": "包括 Mitel MiCollab 五個漏洞，以及 Juniper、Vates 和 Danfoss 的產品。",
+     "show": "包括Mitel MiCollab五個漏洞，以及Juniper、Vates和Danfoss的產品。"
+    },
+    {
+     "say": "聯邦機關多數漏洞須在十一月二十八日前完成修補。",
+     "show": "聯邦機關多數漏洞須在11月28日前完成修補。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+    "site": "The Hacker News",
+    "description": "CISA adds 10 exploited flaws to its KEV catalog, including five in Mitel MiCollab, and warns of an unpatched Danfoss controller flaw.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s1700-nu-rw-lo-l85-e365/mitel.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "Drupal再現站台接管漏洞",
+   "points": [
+    "已遭實際利用",
+    "與Fail2Install相關",
+    "舊分支不再修補"
+   ],
+   "details": [
+    "新漏洞CVE-2026-136716被Drupal評為高度危急。",
+    "部分處於不完整安裝狀態的站台，在先前修補後仍可能被接管。",
+    "修補版為11.4.14、11.3.23及10.6.23，11.0至11.2與10.5以下則無修補。"
+   ],
+   "lines": [
+    {
+     "say": "Drupal 警告又有一個高度危急漏洞遭利用，可導致站台被接管。",
+     "show": "Drupal警告又有一個高度危急漏洞遭利用，可導致站台被接管。"
+    },
+    {
+     "say": "先前修補 Fail2Install 後，安裝程式仍可遠端存取的網站可能已被入侵。",
+     "show": "先前修補Fail2Install後，安裝程式仍可遠端存取的網站可能已被入侵。"
+    },
+    {
+     "say": "官方建議檢查紀錄，並確認一號使用者的電子郵件仍在自己掌控中。",
+     "show": "官方建議檢查紀錄，並確認user 1的電子郵件仍在自己掌控中。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+    "site": "The Hacker News",
+    "description": "Drupal patches an actively exploited core flaw that could allow site takeover on certain sites with remotely accessible installers.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s1700-nu-rw-lo-l85-e365/drupal-rce.png",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "React RSC重大漏洞修補",
+   "points": [
+    "CVSS 4.0評分9.5",
+    "未經驗證遠端執行",
+    "已發布修補版本"
+   ],
+   "details": [
+    "漏洞編號CVE-2026-126187，源自RSC資料傳輸處理缺陷。",
+    "攻擊者可向支援RSC的框架傳送特製負載觸發漏洞。",
+    "修補版為19.0.9、19.1.10、19.2.9及19.3.1，未用伺服器端React者不受影響。"
+   ],
+   "lines": [
+    {
+     "say": "React 修補了 Server Components 的重大漏洞，評分九點五分。",
+     "show": "React修補了Server Components的重大漏洞，評分9.5分。"
+    },
+    {
+     "say": "攻擊者在特定條件下，可不經驗證遠端執行程式碼。",
+     "show": "攻擊者在特定條件下，可不經驗證遠端執行程式碼。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180810",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180810",
+    "title": "React Server Components修補未經身分驗證RCE漏洞",
+    "site": "iThome",
+    "description": "CVE-2026-126187源自伺服器元件資料處理缺陷，攻擊者可傳送特製負載執行任意程式碼，影響三種RSC傳輸套件",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/react.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "PAN-OS修補Fragnesia",
+   "points": [
+    "Linux核心權限提升",
+    "須先串連PHP2Shell",
+    "勿曝露管理介面"
+   ],
+   "details": [
+    "Palo Alto Networks於11月25日發布PAN-OS更新，修補CVE-2026-46300。",
+    "攻擊者須先利用PHP2Shell入侵管理介面，才能用Fragnesia提權。",
+    "無法及時更新的用戶，可將管理介面限制為受信任的內部IP存取。"
+   ],
+   "lines": [
+    {
+     "say": "Palo Alto Networks 修補已遭利用的 Linux 核心漏洞 Fragnesia。",
+     "show": "Palo Alto Networks修補已遭利用的Linux核心漏洞Fragnesia。"
+    },
+    {
+     "say": "攻擊者會先串連 P H P 二 Shell 入侵防火牆管理介面，再提升權限。",
+     "show": "攻擊者會先串連PHP2Shell入侵防火牆管理介面，再提升權限。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180808",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180808",
+    "title": "Palo Alto Networks修補防火牆已遭利用的Linux核心漏洞Fragnesia",
+    "site": "iThome",
+    "description": "本週資安廠商Palo Alto Networks發布公告，旗下防火牆作業系統PAN-OS受到Linux核心漏洞Fragnesia（CVE-2026-46300）影響，且已有漏洞利用活動，呼籲用戶儘速更新",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_44hzpzx2qk.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "假求職測驗散播惡意套件",
+   "points": [
+    "13個惡意NuGet套件",
+    "鎖定.NET開發者",
+    "建置專案就會觸發"
+   ],
+   "details": [
+    "Socket發現這些套件多半偽裝成WinUI 3與WPF按鈕控制項。",
+    "攻擊者以假的居家測驗吸引應徵者，GitHub專案引用了惡意套件。",
+    "建置或執行專案時會下載檔案，或透過osk.exe進行DLL側載。"
+   ],
+   "lines": [
+    {
+     "say": "Socket 發現十三個惡意 NuGet 套件，以假的求職測驗鎖定 dot NET 開發者。",
+     "show": "Socket發現13個惡意NuGet套件，以假的求職測驗鎖定.NET開發者。"
+    },
+    {
+     "say": "只要建置或執行專案，就可能下載並執行惡意程式，相關套件已被刪除。",
+     "show": "只要建置或執行專案，就可能下載並執行惡意程式，相關套件已被刪除。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+    "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
+    "site": "The Hacker News",
+    "description": "13 malicious NuGet packages target Windows .NET developers through fake job assessments, using MSBuild and DLL sideloading to execute payloads.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt0w3YJQrn6VoUVUTTj46NLfeL_JJE-sDoxKsuBe-_OxBtQ3iX8AZTZ1CEn39-N5TGKYd-0ZKdOT43UwAWUbpIXlFdDwhyphenhyphenEKpkQVVJYJVodQRHyz0pJeKEvJIJgUpAEQqXizajmrriq9Mj1aqioeK1Zug__X26Ra4HwzFg8ImTajGc6b7Ck9LW2OCIpPoa/s1700-nu-rw-lo-l85-e365/dotnet.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "GeoServer漏洞細節",
+   "points": [
+    "任意檔案讀取8.6分",
+    "授權驗證漏洞8.8分",
+    "可串成未驗證RCE"
+   ],
+   "details": [
+    "CVE-2026-120705可透過未驗證的WFS請求讀取本機文字檔。",
+    "CVE-2026-129243可繞過安全規則，呼叫僅限管理員的OWS操作。",
+    "watchTowr警告，這些漏洞能與其他缺陷串連成攻擊鏈。"
+   ],
+   "lines": [
+    {
+     "say": "GeoServer 方面，watchTowr 指出兩個漏洞分別是任意檔案讀取與授權驗證問題。",
+     "show": "GeoServer方面，watchTowr指出兩個漏洞分別是任意檔案讀取與授權驗證問題。"
+    },
+    {
+     "say": "評分是八點六與八點八分，攻擊者正在探測哪些伺服器有弱點。",
+     "show": "評分是8.6與8.8分，攻擊者正在探測哪些伺服器有弱點。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180829",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180829",
+    "title": "地理資訊伺服器GeoServer漏洞遭串連用於攻擊活動",
+    "site": "iThome",
+    "description": "開源地理資訊伺服器GeoServer近期修補的資安漏洞CVE-2026-120705、CVE-2026-129243，傳出遭串連用於實際攻擊，資安公司watchTowr呼籲用戶應儘速修補",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/hx91jdhwmaaa3cb-156.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Danfoss 控制器還有一個尚未修補的重大漏洞，請持續留意，以上是情報前哨站資安速報，我們下次見。",
+   "show": "Danfoss控制器還有一個尚未修補的重大漏洞，請持續留意，以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-26",
+ "lang": "zh-TW",
+ "seconds": 117.61,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.62,
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.97,
+   "end": 13.61,
+   "show": "Mitel MiCollab的一個命令注入漏洞，CVSS評分達到滿分10分，已被列入遭利用清單。",
+   "part": 0
+  },
+  {
+   "start": 14.31,
+   "end": 19.91,
+   "show": "美國CISA一口氣將10個漏洞加入已知遭利用漏洞清單。",
+   "part": 1
+  },
+  {
+   "start": 20.26,
+   "end": 25.86,
+   "show": "包括Mitel MiCollab五個漏洞，以及Juniper、Vates和Danfoss的產品。",
+   "part": 1
+  },
+  {
+   "start": 26.21,
+   "end": 31.17,
+   "show": "聯邦機關多數漏洞須在11月28日前完成修補。",
+   "part": 1
+  },
+  {
+   "start": 31.87,
+   "end": 38.91,
+   "show": "Drupal警告又有一個高度危急漏洞遭利用，可導致站台被接管。",
+   "part": 2
+  },
+  {
+   "start": 39.26,
+   "end": 45.02,
+   "show": "先前修補Fail2Install後，安裝程式仍可遠端存取的網站可能已被入侵。",
+   "part": 2
+  },
+  {
+   "start": 45.37,
+   "end": 51.13,
+   "show": "官方建議檢查紀錄，並確認user 1的電子郵件仍在自己掌控中。",
+   "part": 2
+  },
+  {
+   "start": 51.83,
+   "end": 56.79,
+   "show": "React修補了Server Components的重大漏洞，評分9.5分。",
+   "part": 3
+  },
+  {
+   "start": 57.14,
+   "end": 61.94,
+   "show": "攻擊者在特定條件下，可不經驗證遠端執行程式碼。",
+   "part": 3
+  },
+  {
+   "start": 62.64,
+   "end": 68.72,
+   "show": "Palo Alto Networks修補已遭利用的Linux核心漏洞Fragnesia。",
+   "part": 4
+  },
+  {
+   "start": 69.07,
+   "end": 76.11,
+   "show": "攻擊者會先串連PHP2Shell入侵防火牆管理介面，再提升權限。",
+   "part": 4
+  },
+  {
+   "start": 76.81,
+   "end": 83.53,
+   "show": "Socket發現13個惡意NuGet套件，以假的求職測驗鎖定.NET開發者。",
+   "part": 5
+  },
+  {
+   "start": 83.88,
+   "end": 91.24,
+   "show": "只要建置或執行專案，就可能下載並執行惡意程式，相關套件已被刪除。",
+   "part": 5
+  },
+  {
+   "start": 91.94,
+   "end": 99.78,
+   "show": "GeoServer方面，watchTowr指出兩個漏洞分別是任意檔案讀取與授權驗證問題。",
+   "part": 6
+  },
+  {
+   "start": 100.13,
+   "end": 106.53,
+   "show": "評分是8.6與8.8分，攻擊者正在探測哪些伺服器有弱點。",
+   "part": 6
+  },
+  {
+   "start": 107.23,
+   "end": 117.31,
+   "show": "Danfoss控制器還有一個尚未修補的重大漏洞，請持續留意，以上是情報前哨站資安速報，我們下次見。",
+   "part": 7
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 14.31
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 14.31,
+   "end": 31.87
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.87,
+   "end": 51.83
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 51.83,
+   "end": 62.64
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 62.64,
+   "end": 76.81
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 76.81,
+   "end": 91.94
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 91.94,
+   "end": 107.23
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.23,
+   "end": 117.61
+  }
+ ],
+ "made_at": "2026-11-26T18:58:12",
+ "highlight": 0,
+ "name": "2026-11-26-pm-security-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-26-pm-security-zh-TW.mp3"
+}
