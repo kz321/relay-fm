@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>全部新聞</title>
+<link rel="icon" href="logo.svg">
+<style>
+/* the rest of each day's collected news (digests/<date>-<lang>.json, written by news-collector), next to the player.
+   A reader: one column of stories at a comfortable line length; the categories stay at the side (a row of tabs on phones).
+   Each category has its own colour (--c), used for its dot, its share of the day, its headings and the story it is on. */
+:root{--yellow:#ffd028;--teal:#3fe0dc;--ink:#0b0d13;--panel:#141821;--panel2:#191e29;--text:#f2f3f7;--body:#c9cdd8;--muted:#878da2;--line:rgba(255,255,255,.08);
+  --jp:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;--mono:"SF Mono",Menlo,Consolas,monospace;--bar:58px;--c:var(--yellow)}
+:root:lang(zh-TW){--jp:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-tap-highlight-color:transparent;scroll-padding-top:calc(var(--bar) + 16px)}
+body{margin:0;background:var(--ink);color:var(--text);font:16px/1.7 var(--jp);
+  background-image:radial-gradient(900px 420px at 18% -120px,rgba(255,208,40,.10),transparent 70%),radial-gradient(700px 380px at 95% -80px,rgba(63,224,220,.08),transparent 70%);background-repeat:no-repeat}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+::selection{background:rgba(255,208,40,.35)}
+
+/* top bar: back to the show, the station, the day */
+.bar{position:sticky;top:0;z-index:5;height:var(--bar);display:flex;align-items:center;gap:14px;padding:0 20px;
+  background:rgba(11,13,19,.82);backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3);border-bottom:1px solid var(--line)}
+.backbtn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 16px 0 10px;border-radius:999px;background:var(--yellow);color:#14161d;
+  text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap;box-shadow:0 4px 18px rgba(255,208,40,.25);transition:transform .15s,box-shadow .15s}
+.backbtn:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(255,208,40,.35)}
+.backbtn svg{width:18px;height:18px;fill:currentColor}
+.station{display:inline-flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.02em;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.station i{flex:none;width:22px;height:20px;background:var(--yellow);-webkit-mask:url(logo.svg) center/contain no-repeat;mask:url(logo.svg) center/contain no-repeat}
+.datebar{margin-left:auto;display:flex;align-items:center;gap:4px;flex:none;padding:3px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.datebar button,.datebar select{height:32px;border:0;background:none;border-radius:9px;padding:0 10px;font-size:14px;cursor:pointer}
+.datebar select{font-weight:600}
+.datebar select option{background:var(--panel)}
+.datebar button{width:32px;padding:0;font-size:18px;line-height:1;color:var(--muted)}
+.datebar button:hover:not(:disabled){background:var(--panel2);color:var(--text)}
+.datebar button:disabled{opacity:.25;cursor:default}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px}
+/* side: filter and categories */
+.side{position:sticky;top:calc(var(--bar) + 24px);align-self:start;padding-top:36px;max-height:calc(100vh - var(--bar) - 24px);overflow:auto;scrollbar-width:thin}
+.search{position:relative}
+.search svg{position:absolute;left:12px;top:50%;width:16px;height:16px;transform:translateY(-50%);fill:var(--muted);pointer-events:none}
+#q{width:100%;padding:10px 12px 10px 36px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:14px;transition:border-color .15s,box-shadow .15s}
+#q:focus{outline:none;border-color:rgba(255,208,40,.6);box-shadow:0 0 0 3px rgba(255,208,40,.12)}
+#q::placeholder{color:var(--muted)}
+.navh{margin:22px 0 6px 12px;font:700 11px var(--mono);letter-spacing:.14em;color:var(--muted)}
+#nav{display:flex;flex-direction:column;gap:2px}
+#nav button{position:relative;display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:none;
+  padding:9px 12px;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;color:var(--body);transition:background .15s,color .15s}
+#nav button .dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 18%,transparent)}
+#nav button i{margin-left:auto;font:normal 12px var(--mono);color:var(--muted)}
+#nav button:hover{background:var(--panel)}
+#nav button[aria-pressed="true"]{background:var(--panel2);color:var(--text)}
+#nav button[aria-pressed="true"]::before{content:"";position:absolute;left:0;top:9px;bottom:9px;width:3px;border-radius:3px;background:var(--c)}
+#nav .subs{display:flex;flex-direction:column;margin:4px 0 10px 22px;padding-left:10px;border-left:1px solid var(--line)}
+#nav .subs button{display:flex;justify-content:space-between;gap:8px;padding:5px 10px;border:0;border-radius:8px;background:none;font:13px var(--jp);color:var(--muted);text-align:left;cursor:pointer}
+#nav .subs button:hover{color:var(--text);background:var(--panel)}
+#nav .subs button[aria-pressed=true]{color:var(--c);background:var(--panel);font-weight:700}
+#nav .subs button i{font:normal 11px var(--mono);font-style:normal}
+.side[data-search] .navh,.side[data-search] #nav{display:none}
+
+/* main column */
+main{padding:36px 0 96px;max-width:740px}
+.eyebrow{font:700 12px var(--mono);letter-spacing:.18em;color:var(--yellow)}
+h1{margin:6px 0 0;font-size:30px;line-height:1.3;letter-spacing:.01em}
+.meta{margin:8px 0 0;color:var(--muted);font-size:14px}
+/* the day at a glance: each category's share */
+.mix{margin:22px 0 4px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--panel),rgba(20,24,33,.6))}
+.mix .track{display:flex;height:8px;border-radius:999px;overflow:hidden;gap:2px}
+.mix .track span{background:var(--c);min-width:4px}
+.mix .legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px}
+.mix .legend button{display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:0;font-size:13px;color:var(--body);cursor:pointer}
+.mix .legend button:hover{color:var(--text)}
+.mix .legend .dot{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.mix .legend b{font:600 12px var(--mono);color:var(--muted)}
+.mix[hidden]{display:none}
+
+h2{display:flex;align-items:center;gap:10px;margin:40px 0 6px;font-size:18px;letter-spacing:.02em}
+h2::before{content:"";width:4px;height:18px;border-radius:4px;background:var(--c)}
+h2 .cat{color:var(--c);font-weight:700}
+h2 i{margin-left:2px;padding:1px 9px;border-radius:999px;background:var(--panel2);font:normal 12px var(--mono);color:var(--muted)}
+h2::after{content:"";flex:1;height:1px;background:var(--line);margin-left:6px}
+
+.it{position:relative;margin:0 -18px;padding:18px 18px 18px;border-radius:14px;transition:background .15s}
+.it + .it::before{content:"";position:absolute;left:18px;right:18px;top:0;height:1px;background:var(--line)}
+.it:hover{background:rgba(255,255,255,.025)}
+/* on air in a flash: a bar and a tint in the category's colour, so it stands out while the list keeps its time order */
+.it:hover::after{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:3px;background:var(--c)}
+.it.long{cursor:pointer}
+.src{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.src .mono{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:7px;font:800 11px var(--jp);color:#0b0d13;background:hsl(var(--h) 70% 68%)}
+.src b{font-weight:600;color:var(--body)}
+.src time::before{content:"・"}
+.subtag{margin-left:4px;padding:1px 8px;border-radius:999px;border:1px solid var(--c);color:var(--c);font-size:12px;white-space:nowrap}
+.prev{margin-left:4px;padding:1px 8px;border-radius:999px;background:rgba(63,224,220,.12);color:var(--teal);font-size:12px}
+/* on air: the one solid badge on the card, in the category's colour */
+.aired{margin-left:4px;padding:1px 10px;border-radius:999px;background:var(--c);color:#0b0d13;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap}
+.aired:hover,.aired:focus-visible{filter:brightness(1.12)}
+.aired:hover,.aired:focus-visible{text-decoration:underline}
+.it.onair h3 a{color:color-mix(in srgb,var(--c) 30%,#fff)}
+.it h3{margin:8px 0 0;font-size:19px;line-height:1.55;font-weight:700;letter-spacing:.01em}
+.it h3 a{text-decoration:none;overflow-wrap:anywhere;background-image:linear-gradient(var(--c),var(--c));background-size:0 2px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .25s,color .15s}
+.it h3 a:hover{color:#fff;background-size:100% 2px}
+.it h3 a svg{display:inline-block;width:14px;height:14px;margin-left:6px;vertical-align:-1px;fill:var(--muted);transition:transform .15s,fill .15s}
+.it h3 a:hover svg{fill:var(--c);transform:translate(2px,-2px)}
+.it p{margin:10px 0 0;font-size:15.5px;line-height:1.9;color:var(--body);overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.it.open p{display:block}
+.exp{display:inline-flex;align-items:center;gap:4px;margin-top:8px;border:0;background:none;padding:2px 0;color:var(--c);font-size:13px;font-weight:600;cursor:pointer}
+.exp svg{width:14px;height:14px;fill:currentColor;transition:transform .2s}
+.it.open .exp svg{transform:rotate(180deg)}
+.exp[hidden]{display:none}
+.empty{color:var(--muted);margin:40px 0;text-align:center}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+@media (max-width:880px){
+  :root{--bar:54px}
+  .wrap{display:block;padding:0 16px}
+  .side{position:sticky;top:var(--bar);z-index:4;max-height:none;overflow:visible;margin:0 -16px;padding:12px 16px 10px;
+    background:rgba(11,13,19,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .navh{display:none}
+  #nav{flex-direction:row;overflow-x:auto;gap:6px;margin-top:10px;scrollbar-width:none}
+  #nav::-webkit-scrollbar{display:none}
+  #nav button{flex:none;width:auto;border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 11px;font-size:14px;gap:7px}
+  #nav button i{margin-left:0}
+  #nav button[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#0b0d13}
+  #nav button[aria-pressed="true"] i{color:#0b0d13;opacity:.7}
+  #nav button[aria-pressed="true"] .dot{background:#0b0d13;box-shadow:none}
+  #nav button[aria-pressed="true"]::before{display:none}
+  #nav .subs{display:none}
+  main{padding-top:22px}
+  h1{font-size:23px}
+  .mix{padding:14px}
+  .it{margin:0 -10px;padding:16px 10px}
+  .it + .it::before{left:10px;right:10px}
+  .it:hover::after{display:none}
+  .it h3{font-size:17.5px}
+  .it p{font-size:15px}
+}
+@media (max-width:520px){
+  .bar{gap:8px;padding:0 12px}
+  .station{display:none}
+  .datebar select{max-width:128px;padding:0 4px}
+  .datebar button{width:28px}
+}
+@media (prefers-reduced-motion:reduce){ *{animation:none !important;transition:none !important} }
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="backbtn" id="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg><span id="backTxt"></span></a>
+  <span class="station"><i></i><span id="sname"></span></span>
+  <div class="datebar"><button id="prev">‹</button><select id="date"></select><button id="next">›</button></div>
+</div>
+<div class="wrap">
+  <aside class="side" id="side">
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg><input type="search" id="q"></label>
+    <div class="navh" id="navh"></div>
+    <nav id="nav"></nav>
+  </aside>
+  <main>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="title"></h1>
+    <p class="meta" id="meta"></p>
+    <div class="mix" id="mix" hidden><div class="track" id="track"></div><div class="legend" id="legend"></div></div>
+    <div id="list"></div>
+    <footer id="foot"></footer>
+  </main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const UI = {
+  "zh-TW": { page: "全部新聞", eyebrow: "ALL NEWS", title: d => d, meta: (n, c) => `這天收集到的 ${n} 則新聞，速報播過的標有「已播報」・點標題開原文，點摘要展開全文`, back: "回到節目",
+    filter: "搜尋標題、摘要、來源", cats: "分類", none: "沒有符合的新聞", noData: "這一天沒有其他新聞的資料。", results: (n, q) => `「${q}」的搜尋結果：${n} 則`,
+    expand: "展開全文", collapse: "收合", prevAired: "先前播過", allSubs: "全部", about: s => `約 ${s}`, aboutHour: h => `約 ${h} 點`, hourOnlyNote: "這個來源只提供到幾點，沒有分鐘", airedIn: (w, c) => `已播報（${w}・${c}）`, nextDayShort: "隔天", openFlash: "開啟這集速報", prevDay: "前一天", nextDay: "後一天", pick: "選擇日期", rest: g => `其他${g}新聞`,
+    foot: "摘要取自各媒體的 RSS，完整內容請閱讀原文。", sep: "・" },
+  ja: { page: "すべてのニュース", eyebrow: "ALL NEWS", title: d => d, meta: (n, c) => `この日に集めた ${n} 件（放送済みには印つき）・見出しで元の記事、概要で全文`, back: "番組へ",
+    filter: "見出し・概要・媒体を検索", cats: "分類", none: "見つかりませんでした", noData: "この日のほかのニュースはありません。", results: (n, q) => `「${q}」の検索結果：${n} 件`,
+    expand: "全文を表示", collapse: "たたむ", prevAired: "紹介済み", allSubs: "すべて", about: s => `約 ${s}`, aboutHour: h => `${h} 時ごろ`, hourOnlyNote: "この配信元は何時かまでしか出していません", airedIn: (w, c) => `放送済み（${w}・${c}）`, nextDayShort: "翌日", openFlash: "この回を開く", prevDay: "前の日", nextDay: "次の日", pick: "日付を選ぶ", rest: g => `そのほかの${g}`,
+    foot: "概要は各媒体の RSS から。くわしくは元の記事へ。", sep: "・" },
+  en: { page: "All news", eyebrow: "ALL NEWS", title: d => d, meta: (n, c) => `${n} stories collected this day (the ones on air are marked) · headlines open the original, tap a summary to read it all`, back: "Back to the show",
+    filter: "Search headlines, summaries, sources", cats: "CATEGORIES", none: "Nothing found", noData: "No other news for this day.", results: (n, q) => `${n} results for “${q}”`,
+    expand: "Read more", collapse: "Show less", prevAired: "Covered before", allSubs: "All", about: s => `about ${s}`, aboutHour: h => `around ${h}:00`, hourOnlyNote: "This source only gives the hour", airedIn: (w, c) => `On air (${w}, ${c})`, nextDayShort: "next day ", openFlash: "Open this flash", prevDay: "Previous day", nextDay: "Next day", pick: "Choose a date", rest: g => `More ${g}`,
+    foot: "Summaries come from each outlet's RSS feed; read the original for the full story.", sep: " · " },
+};
+// one colour per category, in order; the catch-all goes grey
+const COLORS = ["#3fe0dc", "#ffd028", "#ff6b81", "#b48cff", "#6cd47e", "#ff9f43", "#5aa9ff"], OTHER_COLOR = "#8d93a8";
+// the player's category colours (index.html FCOLORS), in the order of station.json's casters, so a category looks the same on both pages
+const FCOLORS = ["#3fe0dc", "#b48cff", "#ff6b6b", "#ff8fc8", "#7bd88f", "#ffb454"];
+let CASTERS = [];
+const castColor = name => { const i = CASTERS.findIndex(c => c.category_name === name); return i < 0 ? null : FCOLORS[i % FCOLORS.length]; };
+const ICON_OUT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>';
+const ICON_DOWN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 8.6 12 13.2l4.6-4.6L18 10l-6 6-6-6z"/></svg>';
+let LANG = "zh-TW", DATES = [], DATE = null, DATA = null, CAT = 0, SUB = null;
+const tr = k => (UI[LANG] || UI.en)[k] ?? UI.en[k];
+const pick = v => v && typeof v === "object" ? v[LANG] ?? v.en ?? Object.values(v)[0] : v;
+const safe = u => /^https?:\/\//i.test(u || "");
+const dateText = d => { const t = new Date(d + "T00:00:00");
+  return isNaN(t) ? d : t.toLocaleDateString(LANG, { year: "numeric", month: "long", day: "numeric", weekday: "short" }); };
+// the date picker is narrow: month, day and weekday (the heading has the full date)
+const dateShort = d => { const t = new Date(d + "T00:00:00");
+  return isNaN(t) ? d : t.toLocaleDateString(LANG, { month: "numeric", day: "numeric", weekday: "short" }); };
+// recent stories read as "3 hours ago"; older ones as a date and time
+// hourOnly: the source only tells the hour (its feed's times are broken), so no minutes are shown
+const when = (s, hourOnly) => {
+  const d = new Date(s); if (isNaN(d)) return "";
+  const mins = (Date.now() - d) / 60000;
+  if (mins >= 0 && mins < 60 * 24) {
+    const rt = new Intl.RelativeTimeFormat(LANG, { numeric: "auto" });
+    if (hourOnly) return tr("about")(rt.format(-Math.max(1, Math.round(mins / 60)), "hour"));
+    return mins < 60 ? rt.format(-Math.max(1, Math.round(mins)), "minute") : rt.format(-Math.round(mins / 60), "hour");
+  }
+  if (hourOnly) return d.toLocaleString(LANG, { month: "numeric", day: "numeric" }) + " " + tr("aboutHour")(d.getHours());
+  return d.toLocaleString(LANG, { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
+};
+const hue = s => { let h = 0; for (const ch of String(s)) h = (h * 31 + ch.codePointAt(0)) % 360; return h; };
+const initial = s => (String(s).trim().match(/[\p{L}\p{N}]/u) || ["?"])[0].toUpperCase();
+
+function groups() {   // only rows with a web link; empty subcategories and categories dropped; each with its colour
+  const gs = (DATA?.groups || []).map(g => ({ name: g.name, subs: (g.subs || []).map(s => ({ name: s.name,
+    items: (s.items || []).filter(i => safe(i.url)) })).filter(s => s.items.length) })).filter(g => g.subs.length);
+  let k = 0;
+  gs.forEach((g, n) => { g.color = castColor(g.name) || (n === gs.length - 1 && gs.length > 1 && g.subs.every(s => !s.name) ? OTHER_COLOR : COLORS[k++ % COLORS.length]); });
+  return gs;
+}
+const count = g => g.subs.reduce((a, s) => a + s.items.length, 0);
+const subName = (g, s) => !s.name ? g.name : s.name === "未細分" ? tr("rest")(g.name) : s.name;
+
+// broadcast in a flash: the badge opens that episode in the player
+function aired(i) {
+  const a = i.aired;
+  if (!a || !a.slot || !/^\d{4}-\d{2}-\d{2}$/.test(a.date || "")) return "";
+  const when = (a.date !== DATE ? tr("nextDayShort") : "") + (a.slot_label || a.slot);
+  const href = `index.html#${a.date}/${encodeURIComponent(a.slot)}/${encodeURIComponent(a.category)}`;
+  return `<a class="aired" href="${esc(href)}" title="${esc(tr("openFlash"))}">${esc(tr("airedIn")(when, a.category_name || a.category))}</a>`;
+}
+
+function story(i, color, sub) {
+  return `<article class="it${i.aired?.slot ? " onair" : ""}" style="--c:${color}"><div class="src"><span class="mono" style="--h:${hue(i.source)}">${esc(initial(i.source))}</span>`
+    + `<b>${esc(i.source)}</b>${i.published ? `<time datetime="${esc(i.published)}"${i.hour_only ? ` title="${esc(tr("hourOnlyNote"))}"` : ""}>${esc(when(i.published, i.hour_only))}</time>` : ""}`
+    + (sub ? `<span class="subtag">${esc(sub)}</span>` : "")
+    + aired(i) + `${i.prev ? `<span class="prev">${esc(tr("prevAired"))}</span>` : ""}</div>`
+    + `<h3><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}${ICON_OUT}</a></h3>`
+    + (i.summary ? `<p>${esc(i.summary)}</p><button class="exp" hidden><span>${esc(tr("expand"))}</span>${ICON_DOWN}</button>` : "")
+    + `</article>`;
+}
+
+function render() {
+  const gs = groups(), total = gs.reduce((a, g) => a + count(g), 0), q = $("q").value.trim(), ql = q.toLowerCase();
+  $("title").textContent = tr("title")(DATE ? dateText(DATE) : "");
+  if (!DATA || !gs.length) {
+    $("meta").textContent = ""; $("nav").innerHTML = ""; $("mix").hidden = true;
+    $("list").innerHTML = `<p class="empty">${esc(tr("noData"))}</p>`; return;
+  }
+  $("meta").textContent = tr("meta")(total, DATA.collected ?? total);
+  if (CAT >= gs.length) CAT = 0;
+  if (q) $("side").dataset.search = ""; else delete $("side").dataset.search;
+  $("nav").innerHTML = gs.map((g, k) => `<button data-k="${k}" aria-pressed="${k === CAT}" style="--c:${g.color}"><span class="dot"></span>${esc(g.name)}<i>${count(g)}</i></button>`
+    + (k === CAT && g.subs.length > 1 ? `<div class="subs"><button data-sub="" aria-pressed="${SUB === null}">${esc(tr("allSubs"))}<i>${count(g)}</i></button>${g.subs.map((s, j) =>
+      `<button data-sub="${j}" aria-pressed="${SUB === j}">${esc(subName(g, s))}<i>${s.items.length}</i></button>`).join("")}</div>` : "")).join("");
+  // the day at a glance
+  $("mix").hidden = !!q;
+  $("track").innerHTML = gs.map(g => `<span style="--c:${g.color};flex:${count(g)}" title="${esc(g.name)} ${count(g)}"></span>`).join("");
+  $("legend").innerHTML = gs.map((g, k) => `<button data-k="${k}" style="--c:${g.color}"><span class="dot"></span>${esc(g.name)}<b>${count(g)}</b></button>`).join("");
+  let html = "";
+  if (q) {   // searching: every category, every match
+    let n = 0;
+    for (const g of gs) for (const s of g.subs) {
+      const hit = s.items.filter(i => [g.name, s.name, i.title, i.source, i.summary || "", ...(i.tags || [])].join(" ").toLowerCase().includes(ql));
+      n += hit.length;
+      if (hit.length) html += `<h2 style="--c:${g.color}"><span class="cat">${esc(g.name)}</span>${s.name ? esc(subName(g, s)) : ""}<i>${hit.length}</i></h2>${hit.map(i => story(i, g.color)).join("")}`;
+    }
+    $("meta").textContent = tr("results")(n, q);
+    if (!html) html = `<p class="empty">${esc(tr("none"))}</p>`;
+  } else {
+    const g = gs[CAT];
+    if (SUB !== null && !g.subs[SUB]) SUB = null;
+    const subs = SUB === null ? g.subs : [g.subs[SUB]];
+    const label = s => g.subs.length > 1 && s.name ? subName(g, s) : "";
+    const rows = subs.flatMap(s => s.items.map(i => ({ i, sub: label(s) })))
+      .sort((a, b) => (b.i.published || "").localeCompare(a.i.published || ""));   // newest first; no time at the end
+    html = `<h2 style="--c:${g.color}">${esc(SUB === null ? g.name : subName(g, g.subs[SUB]))}<i>${rows.length}</i></h2>`
+      + rows.map(r => story(r.i, g.color, SUB === null ? r.sub : "")).join("");
+  }
+  $("list").innerHTML = html;
+  markLong();
+}
+// the "read more" switch only where the summary is actually cut off
+function markLong() {
+  document.querySelectorAll("#list .it:not(.open)").forEach(c => {
+    const p = c.querySelector("p"), long = !!p && p.scrollHeight > p.clientHeight + 2;
+    c.classList.toggle("long", long);
+    const b = c.querySelector(".exp"); if (b) b.hidden = !long;
+  });
+}
+
+async function loadDay(date) {
+  DATE = date; DATA = null; CAT = 0; SUB = null;
+  $("date").value = date;
+  const k = DATES.indexOf(date);   // newest first
+  $("prev").disabled = k < 0 || k >= DATES.length - 1; $("next").disabled = k <= 0;
+  $("back").href = `index.html#${date}`;
+  history.replaceState(null, "", `#${date}`);
+  try {
+    const r = await fetch(`digests/${date}-${LANG}.json`, { cache: "no-store" });
+    if (r.ok) { const d = await r.json(); if (DATE === date) DATA = d; }
+  } catch {}
+  if (DATE === date) render();
+}
+
+const choose = e => {
+  const s = e.target.closest("button[data-sub]");
+  if (s) { SUB = s.dataset.sub === "" ? null : +s.dataset.sub; render(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+  const b = e.target.closest("button[data-k]"); if (!b) return; CAT = +b.dataset.k; SUB = null; render(); window.scrollTo({ top: 0, behavior: "smooth" });
+};
+$("q").addEventListener("input", render);
+addEventListener("resize", markLong);   // a wider column may no longer cut the summary off
+$("nav").addEventListener("click", choose);
+$("legend").addEventListener("click", choose);
+$("list").addEventListener("click", e => {
+  if (e.target.closest("a")) return;   // the headline opens the article
+  const c = e.target.closest(".it.long"); if (!c || getSelection().toString()) return;
+  const open = c.classList.toggle("open"), b = c.querySelector(".exp span"); if (b) b.textContent = tr(open ? "collapse" : "expand");
+});
+$("date").addEventListener("change", () => loadDay($("date").value));
+$("prev").addEventListener("click", () => loadDay(DATES[DATES.indexOf(DATE) + 1]));
+$("next").addEventListener("click", () => loadDay(DATES[DATES.indexOf(DATE) - 1]));
+
+(async function init() {
+  let station = {}, eps = [];
+  try { station = await (await fetch("station.json", { cache: "no-store" })).json(); } catch {}
+  try { eps = await (await fetch("episodes.json", { cache: "no-store" })).json(); } catch {}
+  CASTERS = station.casters || [];
+  LANG = station.language || (station.languages || [])[0] || "zh-TW";
+  document.documentElement.lang = LANG;
+  DATES = [...new Set(eps.filter(e => e[LANG]).map(e => e.date))].sort().reverse();   // a day with several flashes is listed once
+  const name = pick(station.name) || "";
+  $("sname").textContent = name; $("backTxt").textContent = tr("back"); $("back").title = tr("back");
+  $("eyebrow").textContent = tr("eyebrow"); $("navh").textContent = tr("cats");
+  document.title = `${tr("page")}｜${name}`;
+  $("q").placeholder = tr("filter"); $("q").setAttribute("aria-label", tr("filter"));
+  for (const [id, k] of [["prev", "prevDay"], ["next", "nextDay"], ["date", "pick"]]) { $(id).setAttribute("aria-label", tr(k)); $(id).title = tr(k); }
+  $("foot").textContent = tr("foot");
+  $("date").innerHTML = DATES.map(d => `<option value="${esc(d)}">${esc(dateShort(d))}</option>`).join("");
+  const want = (location.hash.match(/^#(\d{4}-\d{2}-\d{2})/) || [])[1];
+  if (want && !DATES.includes(want)) $("date").insertAdjacentHTML("afterbegin", `<option value="${esc(want)}">${esc(dateShort(want))}</option>`);
+  const date = want || DATES[0];
+  if (date) loadDay(date); else render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+{
+ "title": "Radware 內部管理 API 曝光",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早間軟體開發速報，我是里歐。",
+   "show": "這裡是情報前哨站，早間軟體開發速報，我是里歐。"
+  },
+  {
+   "say": "一個只該內部使用的管理 A P I，沒有身分驗證就掛在公開網路上，Radware 花了大約十小時才察覺。",
+   "show": "一個只該內部使用的管理 API，沒有身分驗證就掛在公開網路上，Radware 花了大約 10 小時才察覺。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Radware 管理 API 外露",
+   "points": [
+    "內部 API 無需驗證可存取",
+    "客戶雲端憑證恐外洩",
+    "建議立即輪替憑證"
+   ],
+   "details": [
+    "Radware Cloud WAF 的內部管理 API 暴露於公開網路，11 月 19 日遭未經授權存取。",
+    "可能外洩的是客戶匯出日誌用的 S3、Azure Blob 金鑰與 SFTP 憑證，已有客戶收到 AWS 異常存取警示。",
+    "Radware 建議客戶輪替日誌匯出憑證，並檢查儲存帳號日誌至少回溯到 11 月 19 日。"
+   ],
+   "lines": [
+    {
+     "say": "Radware 的 Cloud W A F 內部管理 A P I 外露，十一月十九日遭未經授權存取。",
+     "show": "Radware 的 Cloud WAF 內部管理 API 外露，11 月 19 日遭未經授權存取。"
+    },
+    {
+     "say": "客戶匯出日誌用的雲端存取憑證可能外洩，已有人收到 A W S 的異常警示。",
+     "show": "客戶匯出日誌用的雲端存取憑證可能外洩，已有人收到 AWS 的異常警示。"
+    },
+    {
+     "say": "官方建議盡快輪替憑證，並檢查十一月十九日以來的存取紀錄。",
+     "show": "官方建議盡快輪替憑證，並檢查 11 月 19 日以來的存取紀錄。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180780",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180780",
+    "title": "Radware Cloud WAF內部管理API暴露於公開網路，部分客戶的雲端存取憑證恐已外洩",
+    "site": "iThome",
+    "description": "資安媒體Bleeping Computer取得Radware的內部調查報告，揭露該公司雲端網頁應用防火牆（Cloud WAF）的管理API因暴露於公開網路且缺乏身分驗證，遭到未經授權存取，部分客戶的雲端存取憑證恐已外洩。已有客戶回報收到AWS異常存取警示，但截至該媒體刊出報導時，Radware尚未發布公開聲明",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1125-radware-bei_jing_tu_pian_lai_yuan_-photo_by_tobias_van_schneider_on_unsplash-960.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "網擎用 AI 加速測試",
+   "points": [
+    "每週測試案例增至 120 個",
+    "2,800 案例只需 8 小時",
+    "AI 也用於郵件稽核"
+   ],
+   "details": [
+    "網擎用 AI 輔助建立與維護測試案例，每週自動測試案例從 38 個提升到 120 個。",
+    "執行 2,800 個測試案例，原本要 22 小時，現在只要 8 小時。",
+    "網擎認為企業可透過受 Harness 框架約束的 AI 代理，對郵件系統執行稽核工作。"
+   ],
+   "lines": [
+    {
+     "say": "網擎用 A I 輔助軟體測試，每週自動測試案例從三十八個增加到一百二十個。",
+     "show": "網擎用 AI 輔助軟體測試，每週自動測試案例從 38 個增加到 120 個。"
+    },
+    {
+     "say": "跑兩千八百個案例，時間從二十二小時縮短到八小時。",
+     "show": "跑 2,800 個案例，時間從 22 小時縮短到 8 小時。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180693",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180693",
+    "title": "網擎揭露AI應用布局，從郵件產品功能創新到加速軟體開發與測試",
+    "site": "iThome",
+    "description": "網擎積極發展以AI擴增郵件稽核應用與郵件威脅自動防禦技術，內部也將AI導入程式碼撰寫、審查及軟體測試流程，每週自動測試案例產出量從38個增至120個，執行2,800個測試案例所需時間也從22小時縮短至8小時",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/openfind-2026-11-01-ai-main.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Radware 外洩的憑證是否已遭濫用還在調查中，以上是情報前哨站軟體開發速報，我們下次見。",
+   "show": "Radware 外洩的憑證是否已遭濫用還在調查中，以上是情報前哨站軟體開發速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-25",
+ "lang": "zh-TW",
+ "seconds": 42.98,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 3.98,
+   "show": "這裡是情報前哨站，早間軟體開發速報，我是里歐。",
+   "part": 0
+  },
+  {
+   "start": 4.33,
+   "end": 11.21,
+   "show": "一個只該內部使用的管理 API，沒有身分驗證就掛在公開網路上，Radware 花了大約 10 小時才察覺。",
+   "part": 0
+  },
+  {
+   "start": 11.91,
+   "end": 17.19,
+   "show": "Radware 的 Cloud WAF 內部管理 API 外露，11 月 19 日遭未經授權存取。",
+   "part": 1
+  },
+  {
+   "start": 17.54,
+   "end": 22.66,
+   "show": "客戶匯出日誌用的雲端存取憑證可能外洩，已有人收到 AWS 的異常警示。",
+   "part": 1
+  },
+  {
+   "start": 23.01,
+   "end": 27.01,
+   "show": "官方建議盡快輪替憑證，並檢查 11 月 19 日以來的存取紀錄。",
+   "part": 1
+  },
+  {
+   "start": 27.71,
+   "end": 32.83,
+   "show": "網擎用 AI 輔助軟體測試，每週自動測試案例從 38 個增加到 120 個。",
+   "part": 2
+  },
+  {
+   "start": 33.18,
+   "end": 36.7,
+   "show": "跑 2,800 個案例，時間從 22 小時縮短到 8 小時。",
+   "part": 2
+  },
+  {
+   "start": 37.4,
+   "end": 42.68,
+   "show": "Radware 外洩的憑證是否已遭濫用還在調查中，以上是情報前哨站軟體開發速報，我們下次見。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 11.91
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.91,
+   "end": 27.71
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.71,
+   "end": 37.4
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 37.4,
+   "end": 42.98
+  }
+ ],
+ "made_at": "2026-11-25T17:00:02",
+ "highlight": 0,
+ "name": "2026-11-25-am-software-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "software",
+ "category_name": "軟體開發",
+ "caster": {
+  "name": "里歐"
+ },
+ "audio": "audio/2026-11-25-am-software-zh-TW.mp3"
+}

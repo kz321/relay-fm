@@ -1,0 +1,360 @@
+{
+ "title": "頂尖AI反覆作答可靠性不足",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間 A I 速報，我是米亞。",
+   "show": "這裡是情報前哨站，晚間AI速報，我是米亞。"
+  },
+  {
+   "say": "單次答對率有百分之九十六到九十八的頂尖模型，要求每次都答對時，平均可靠性只剩百分之八十五點六。",
+   "show": "單次答對率有96%到98%的頂尖模型，要求每次都答對時，平均可靠性只剩85.6%。"
+  }
+ ],
+ "news": [
+  {
+   "label": "DeepMind推可靠性評測",
+   "points": [
+    "收錄544道基礎題",
+    "16次全對才算可靠",
+    "GPT-6.2 Astra居首"
+   ],
+   "details": [
+    "HFE收錄544道文字與影像題目，涵蓋計算物件數量、辨識顏色等20類基礎能力。",
+    "題目分成136組，每組一道原題加三道變化題，估算模型16次作答全部正確的機率。",
+    "Kaggle排行榜上，GPT-6.2 Astra以90.7%的可靠性分數排名第一。"
+   ],
+   "lines": [
+    {
+     "say": "Google DeepMind 在 Kaggle 推出評測 H F E，專考 A I 的日常簡單任務。",
+     "show": "Google DeepMind在Kaggle推出評測HFE，專考AI的日常簡單任務。"
+    },
+    {
+     "say": "約四分之三的錯誤出在視覺感知，常見的是物件數量算錯一個。",
+     "show": "約四分之三的錯誤出在視覺感知，常見的是物件數量算錯一個。"
+    },
+    {
+     "say": "排行榜第一名是 G P T 六點二 Astra，可靠性分數百分之九十點七。",
+     "show": "排行榜第一名是GPT-6.2 Astra，可靠性分數90.7%。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180797",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180797",
+    "title": "DeepMind推出AI可靠性評測，揭頂尖模型仍難穩定完成簡單任務",
+    "site": "iThome",
+    "description": "Google DeepMind推出HFE評測，透過題目變化與重複作答衡量AI模型執行基礎任務的可靠性，發現頂尖模型仍難以穩定完成簡單的日常任務",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_245_-_humanitys_first_exam_hfe_leade_-_www.kaggle.com_.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "臺大三代Transformer晶片",
+   "points": [
+    "第一代改採重點運算",
+    "第二代省去反向傳播",
+    "第三代瞄準資料搬移"
+   ],
+   "details": [
+    "第一代晶片採40奈米製程，最高能量效率達99.2 TOPS/W。",
+    "第二代只保留梯度正負號，硬體複雜度降低80%，最高能量效率提高到157 TOPS/W。",
+    "第三代壓縮模型權重與KV Cache，已於今年10月採16奈米製程下線。"
+   ],
+   "lines": [
+    {
+     "say": "臺大楊家驤教授團隊今天揭露自行設計的 Transformer 學習處理器晶片。",
+     "show": "臺大楊家驤教授團隊今天揭露自行設計的Transformer學習處理器晶片。"
+    },
+    {
+     "say": "第二代只保留梯度的正負號，準確度幾乎不變，硬體複雜度降低百分之八十。",
+     "show": "第二代只保留梯度的正負號，準確度幾乎不變，硬體複雜度降低80%。"
+    },
+    {
+     "say": "現場展示的晶片支援 Gemma 三 四 B 等級模型，能回答中英文問題、寫程式。",
+     "show": "現場展示的晶片支援Gemma-3-4B等級模型，能回答中英文問題、寫程式。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180800",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180800",
+    "title": "要讓生成式AI走進終端裝置，臺大團隊設計高能效Transformer學習晶片",
+    "site": "iThome",
+    "description": "臺大楊家驤教授團隊從AI演算法與晶片架構兩方面著手，第一代Transformer晶片減少不必要的注意力運算，第二代簡化模型訓練流程，能效達既有先進學習處理器的1.6至7.6倍，第三代則鎖定AI推論時的資料搬移瓶頸，已於今年10月採16奈米製程下線",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/ying_mu_xie_qu_hua_mian_2026-11-25_174645.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "台大晶片讓AI少算少搬",
+   "points": [
+    "先辨識重要資料關聯",
+    "前向傳遞學習省記憶體",
+    "瞄準本地端AI應用"
+   ],
+   "details": [
+    "第一代晶片在大量運算前先略過不重要部分，搭配近似與低精度運算降低計算成本。",
+    "第二代微幅調整參數並比較結果，不必保存完整的反向傳播資訊。",
+    "未來可望用於行動裝置、機器人與無人載具，降低對雲端運算和網路連線的依賴。"
+   ],
+   "lines": [
+    {
+     "say": "台大楊家驤團隊的設計原則，是讓不需要的資料少算、少搬。",
+     "show": "台大楊家驤團隊的設計原則，是讓不需要的資料少算、少搬。"
+    },
+    {
+     "say": "就像讀長文先抓關鍵字和重點，不必對每個字投入一樣的處理量。",
+     "show": "就像讀長文先抓關鍵字和重點，不必對每個字投入一樣的處理量。"
+    },
+    {
+     "say": "目標是推動生成式 A I 走向手機、機器人等本地端應用。",
+     "show": "目標是推動生成式AI走向手機、機器人等本地端應用。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/25/generative-ai-chip-transformer/",
+   "link": {
+    "url": "https://technews.tw/2026/11/25/generative-ai-chip-transformer/",
+    "title": "突破生成式 AI 高耗能瓶頸，台學研團隊打造高能效學習晶片",
+    "site": "TechNews 科技新報",
+    "description": "生成式 AI 應用快速擴展，台灣大學電機工程學系暨電子工程學研究所楊家驤教授團隊在國科會晶創台灣方案支持下，從 AI 演算法、硬體架構到晶片設計進行跨層整合，成功開發兩代 Transformer 學習處理器晶片，透過減少不必要的運算及簡化 AI 運算流程提升晶片能量效率，推進生成式 AI 朝本地端應...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/25175359/Chip-VLSI.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "韓國擬防堵AI考試作弊",
+   "points": [
+    "試卷嵌入提示指令",
+    "作弊擬限制應考10年",
+    "試卷保存延長5年"
+   ],
+   "details": [
+    "在試卷中嵌入提示指令及浮水印，讓AI辨識考試內容並阻止提供答案。",
+    "推動立法提高作弊處罰標準，包括限制應考資格10年。",
+    "試卷保存期限延長5年，並以數位方式保存考試資料，方便事後查驗。"
+   ],
+   "lines": [
+    {
+     "say": "韓國稅務師考試榜首坦承用 A I 作弊，政府成立專案小組因應。",
+     "show": "韓國稅務師考試榜首坦承用AI作弊，政府成立專案小組因應。"
+    },
+    {
+     "say": "對策之一是在試卷嵌入提示指令和浮水印，讓 A I 認出考題就不給答案。",
+     "show": "對策之一是在試卷嵌入提示指令和浮水印，讓AI認出考題就不給答案。"
+    },
+    {
+     "say": "專案小組組長林光鉉，已聽取各部會共八百四十四項考試對策報告。",
+     "show": "專案小組組長林光鉉，已聽取各部會共844項考試對策報告。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/25/south-korea-ai-cheating-prevention-embed-prompts-watermarks-exams/",
+   "link": {
+    "url": "https://technews.tw/2026/11/25/south-korea-ai-cheating-prevention-embed-prompts-watermarks-exams/",
+    "title": "韓國防堵 AI 作弊，擬試卷中嵌入提示指令及浮水印",
+    "site": "TechNews 科技新報",
+    "description": "韓國近期爆發稅務師資格考試 AI 作弊事件，加上大學修學能力試驗多起違規，韓國政府為此成立了「恢復考試公平性專案小組」，研擬各項具體措施，包括在試卷中嵌入提示指令、浮水印等。 日前有國家稅務師資格考試榜首考生坦承利用人工智慧（AI）作弊；19日的大學入學考試「大學修學能力試驗」（修能），全國發送了3...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/25172646/Hand-filling-OMR-answer-sheet-with-pencil-during-exam-on-desk..jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "歐盟擬設500億歐元基金",
+   "points": [
+    "聚焦AI與量子企業",
+    "1歐元帶動最多6歐元",
+    "降低對美中依賴"
+   ],
+   "details": [
+    "擬議的主權科技股權基金，將對歐洲AI與量子企業進行長期、高風險投資。",
+    "執委會打算以歐盟資金當種子，目標每投入1歐元吸引最多6歐元民間資金。",
+    "這是強化歐洲科技自主的一環，盼降低對美國與中國科技的依賴。"
+   ],
+   "lines": [
+    {
+     "say": "金融時報報導，歐盟擬投入最高五百億歐元，成立主權科技股權基金。",
+     "show": "金融時報報導，歐盟擬投入最高500億歐元，成立主權科技股權基金。"
+    },
+    {
+     "say": "目標是每投入一歐元，吸引最多六歐元的民間資金跟進。",
+     "show": "目標是每投入1歐元，吸引最多6歐元的民間資金跟進。"
+    }
+   ],
+   "url": "https://finance.technews.tw/2026/11/25/eu-plans-e50-billion-technology-fund/",
+   "link": {
+    "url": "https://finance.technews.tw/2026/11/25/eu-plans-e50-billion-technology-fund/",
+    "title": "歐盟擬設立 500 億歐元科技基金，設法縮小與美中差距",
+    "site": "TechNews 科技新報",
+    "description": "英國金融時報披露，歐盟（EU）擬投入最高 500 億歐元成立一檔基金，對歐洲人工智慧（AI）與量子運算企業進行長期、高風險投資，設法降低歐洲對美國與中國科技的依賴。 金融時報（Financial Times）引述2名參與相關討論的官員報導，這檔擬議中的「主權科技股權基金」（Sovereign Tec...",
+    "image": "https://img.technews.tw/wp-content/uploads/2020/11/11100303/14086693619_82289400af_k-e1605060206336.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "頂尖模型何時能把簡單題穩穩答對，值得持續關注，以上是情報前哨站 A I 速報，我們下次見。",
+   "show": "頂尖模型何時能把簡單題穩穩答對，值得持續關注，以上是情報前哨站AI速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-25",
+ "lang": "zh-TW",
+ "seconds": 105.74,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，晚間AI速報，我是米亞。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 12.33,
+   "show": "單次答對率有96%到98%的頂尖模型，要求每次都答對時，平均可靠性只剩85.6%。",
+   "part": 0
+  },
+  {
+   "start": 13.03,
+   "end": 18.79,
+   "show": "Google DeepMind在Kaggle推出評測HFE，專考AI的日常簡單任務。",
+   "part": 1
+  },
+  {
+   "start": 19.14,
+   "end": 25.06,
+   "show": "約四分之三的錯誤出在視覺感知，常見的是物件數量算錯一個。",
+   "part": 1
+  },
+  {
+   "start": 25.41,
+   "end": 31.17,
+   "show": "排行榜第一名是GPT-6.2 Astra，可靠性分數90.7%。",
+   "part": 1
+  },
+  {
+   "start": 31.87,
+   "end": 37.79,
+   "show": "臺大楊家驤教授團隊今天揭露自行設計的Transformer學習處理器晶片。",
+   "part": 2
+  },
+  {
+   "start": 38.14,
+   "end": 43.74,
+   "show": "第二代只保留梯度的正負號，準確度幾乎不變，硬體複雜度降低80%。",
+   "part": 2
+  },
+  {
+   "start": 44.09,
+   "end": 49.85,
+   "show": "現場展示的晶片支援Gemma-3-4B等級模型，能回答中英文問題、寫程式。",
+   "part": 2
+  },
+  {
+   "start": 50.55,
+   "end": 54.87,
+   "show": "台大楊家驤團隊的設計原則，是讓不需要的資料少算、少搬。",
+   "part": 3
+  },
+  {
+   "start": 55.22,
+   "end": 60.5,
+   "show": "就像讀長文先抓關鍵字和重點，不必對每個字投入一樣的處理量。",
+   "part": 3
+  },
+  {
+   "start": 60.85,
+   "end": 66.45,
+   "show": "目標是推動生成式AI走向手機、機器人等本地端應用。",
+   "part": 3
+  },
+  {
+   "start": 67.15,
+   "end": 72.91,
+   "show": "韓國稅務師考試榜首坦承用AI作弊，政府成立專案小組因應。",
+   "part": 4
+  },
+  {
+   "start": 73.26,
+   "end": 79.66,
+   "show": "對策之一是在試卷嵌入提示指令和浮水印，讓AI認出考題就不給答案。",
+   "part": 4
+  },
+  {
+   "start": 80.01,
+   "end": 84.81,
+   "show": "專案小組組長林光鉉，已聽取各部會共844項考試對策報告。",
+   "part": 4
+  },
+  {
+   "start": 85.51,
+   "end": 91.75,
+   "show": "金融時報報導，歐盟擬投入最高500億歐元，成立主權科技股權基金。",
+   "part": 5
+  },
+  {
+   "start": 92.1,
+   "end": 96.58,
+   "show": "目標是每投入1歐元，吸引最多6歐元的民間資金跟進。",
+   "part": 5
+  },
+  {
+   "start": 97.28,
+   "end": 105.44,
+   "show": "頂尖模型何時能把簡單題穩穩答對，值得持續關注，以上是情報前哨站AI速報，我們下次見。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 13.03
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.03,
+   "end": 31.87
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.87,
+   "end": 50.55
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.55,
+   "end": 67.15
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.15,
+   "end": 85.51
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 85.51,
+   "end": 97.28
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 97.28,
+   "end": 105.74
+  }
+ ],
+ "made_at": "2026-11-26T01:48:11",
+ "highlight": 0,
+ "name": "2026-11-25-pm-ai-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "ai",
+ "category_name": "AI",
+ "caster": {
+  "name": "米亞"
+ },
+ "audio": "audio/2026-11-25-pm-ai-zh-TW.mp3"
+}

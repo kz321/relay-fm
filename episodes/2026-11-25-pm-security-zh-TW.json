@@ -1,0 +1,290 @@
+{
+ "title": "Hex.pm滿分漏洞遭利用",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。"
+  },
+  {
+   "say": "套件庫 Hex 點 p m 的負載平衡紀錄顯示，六十九次攻擊請求全部來自兩個位址。",
+   "show": "套件庫Hex.pm的負載平衡紀錄顯示，69次攻擊請求全部來自兩個位址。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Hex.pm遭RCE漏洞入侵",
+   "points": [
+    "6台伺服器遭執行指令",
+    "漏洞潛伏自2016年",
+    "用戶應改密碼重設2FA"
+   ],
+   "details": [
+    "攻擊者週一在Hex.pm六台正式環境伺服器上執行作業系統指令，團隊約15分鐘內全面修補。",
+    "CVE-2026-129514的CVSS為滿分10.0，相關安全檢查在2016年2月23日被移除。",
+    "所有帳號已被登出，團隊建議變更密碼、重設雙因素驗證，並留意釣魚郵件。"
+   ],
+   "lines": [
+    {
+     "say": "Elixir 與 Erlang 的套件庫 Hex 點 p m，週一遭利用 C V S S 滿分漏洞入侵。",
+     "show": "Elixir與Erlang的套件庫Hex.pm，週一遭利用CVSS滿分漏洞入侵。"
+    },
+    {
+     "say": "目前沒發現套件遭竄改，但無法排除電子郵件、密碼雜湊等資料被讀取。",
+     "show": "目前沒發現套件遭竄改，但無法排除電子郵件、密碼雜湊等資料被讀取。"
+    },
+    {
+     "say": "有帳號的開發者請變更密碼、重設雙因素驗證，套件只從 repo 點 hex 點 p m 下載。",
+     "show": "有帳號的開發者請變更密碼、重設雙因素驗證，套件只從repo.hex.pm下載。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+    "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+    "site": "The Hacker News",
+    "description": "Attackers exploited a decade-old Hex.pm flaw to execute commands on six servers, with potential exposure of account data and private packages.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBxy4VIOekOumZfm8RElWJl6ZTKoIJ1QLc3U7ynLQ8p9PCqm_kYX1T-akwbZwbthTYcNwfVW-aWbRB4wIkvbUeM_gvQmnw8EH-hpY0542jCwFUAaI2mNEXGE3dct9K4JKFURV1smdERZlx4tV1zCy3AbS_NwF4o926_KSW-OKMPfDXT2gWbbZ4lKjFm6Y/s1700-nu-rw-lo-l85-e365/hex-hack.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "CISA將3漏洞列入KEV",
+   "points": [
+    "Drupal核心RCE漏洞",
+    "CVSS評分9.8",
+    "聯邦機構27日前修補"
+   ],
+   "details": [
+    "CVE-2026-132165可讓攻擊者在特定情況下濫用安裝程式重新安裝Drupal。",
+    "Drupal自評20分、滿分25分，屬高度重大等級，Tenable列出的CVSS評分為9.8。",
+    "另兩個漏洞在Idunno AntiCsrf與Optimizely Web Experimentation，修補期限是11月27日。"
+   ],
+   "lines": [
+    {
+     "say": "美國 C I S A 將三個遭積極利用的漏洞列入 K E V，最受注意的是 Drupal 核心漏洞。",
+     "show": "美國CISA將三個遭積極利用的漏洞列入KEV，最受注意的是Drupal核心漏洞。"
+    },
+    {
+     "say": "Drupal 團隊十一月十八日發布修補，隔天就獲報漏洞被用來攻擊網站。",
+     "show": "Drupal團隊11月18日發布修補，隔天就獲報漏洞被用來攻擊網站。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180796",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180796",
+    "title": "CISA警告Drupal等3種應用系統的漏洞遭積極利用",
+    "site": "iThome",
+    "description": "美國網路安全與基礎設施安全局（CISA）警告，Drupal、Idunno AntiCsrf、Optimizely Web Experimentation的資安漏洞遭積極利用，並要求聯邦機構緊急修補",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_zvizt3jpdz.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "Thunderbird修補偽冒漏洞",
+   "points": [
+    "161版修補115個漏洞",
+    "可偽冒簽署郵件寄件者",
+    "153版用戶也有更新"
+   ],
+   "details": [
+    "其中1個重大、62個高風險、33個中度風險、19個低風險。",
+    "CVE-2026-136226讓顯示的寄件者，可能與驗證OpenPGP簽章的身分不一致。",
+    "Mozilla同一天也為Thunderbird 153用戶發布更新修補。"
+   ],
+   "lines": [
+    {
+     "say": "Thunderbird 一百六十一版的重大漏洞，影響 Open P G P 簽署的郵件。",
+     "show": "Thunderbird 161版的重大漏洞，影響OpenPGP簽署的郵件。"
+    },
+    {
+     "say": "攻擊者在真正的 From 標頭前，放一個小寫的 From 標頭，就可能讓寄件者顯示錯誤。",
+     "show": "攻擊者在真正的From標頭前，放一個小寫的From標頭，就可能讓寄件者顯示錯誤。"
+    },
+    {
+     "say": "攻擊者不必偽造私鑰，就能削弱 Open P G P 簽章的身分確認功能。",
+     "show": "攻擊者不必偽造私鑰，就能削弱OpenPGP簽章的身分確認功能。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180799",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180799",
+    "title": "Mozilla修補收信軟體Thunderbird重大漏洞",
+    "site": "iThome",
+    "description": "Mozilla基金會推出收信軟體Thunderbird 161，總共修補115個資安漏洞，其中評為重大等級的CVE-2026-136226最值得留意，此弱點可讓Thunderbird顯示的寄件者與實際用來驗證OpenPGP數位簽章的身分不同，使郵件看起來像是由其他人合法簽署，增加釣魚及身分冒用風險",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_ejahpfsco5.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "Firefox 161修補110漏洞",
+   "points": [
+    "59個高風險漏洞",
+    "釋放後使用漏洞48個",
+    "ESR版本同步更新"
+   ],
+   "details": [
+    "另有30個中度風險、21個低風險，用戶應儘速套用更新。",
+    "記憶體釋放後再存取使用的漏洞最多，沙箱逃逸與邊界條件處理錯誤分別有20個和17個。",
+    "同一天也發布ESR 153.8與ESR 115.46，修補相關弱點。"
+   ],
+   "lines": [
+    {
+     "say": "Firefox 一百六十一版新增個別網站的 V P N 規則控制，並首度支援 Android 車載系統。",
+     "show": "Firefox 161版新增個別網站的VPN規則控制，並首度支援Android車載系統。"
+    },
+    {
+     "say": "這次修補一百一十個漏洞，其中五十九個是高風險，建議儘速更新。",
+     "show": "這次修補110個漏洞，其中59個是高風險，建議儘速更新。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180798",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180798",
+    "title": "Mozilla發布Firefox 161，修補110個漏洞",
+    "site": "iThome",
+    "description": "Mozilla推出Firefox 161，並修補110個漏洞，其中超過一半的嚴重程度為高風險等級，用戶應儘速升級因應",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_wazzol80rq.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Hex 點 p m 的登錄簽章金鑰還沒更換，新版用戶端推出前值得持續留意，以上是情報前哨站資安速報，我們下次見。",
+   "show": "Hex.pm的登錄簽章金鑰還沒更換，新版用戶端推出前值得持續留意，以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-25",
+ "lang": "zh-TW",
+ "seconds": 90.39,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.62,
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.97,
+   "end": 12.81,
+   "show": "套件庫Hex.pm的負載平衡紀錄顯示，69次攻擊請求全部來自兩個位址。",
+   "part": 0
+  },
+  {
+   "start": 13.51,
+   "end": 19.91,
+   "show": "Elixir與Erlang的套件庫Hex.pm，週一遭利用CVSS滿分漏洞入侵。",
+   "part": 1
+  },
+  {
+   "start": 20.26,
+   "end": 26.66,
+   "show": "目前沒發現套件遭竄改，但無法排除電子郵件、密碼雜湊等資料被讀取。",
+   "part": 1
+  },
+  {
+   "start": 27.01,
+   "end": 35.17,
+   "show": "有帳號的開發者請變更密碼、重設雙因素驗證，套件只從repo.hex.pm下載。",
+   "part": 1
+  },
+  {
+   "start": 35.87,
+   "end": 41.79,
+   "show": "美國CISA將三個遭積極利用的漏洞列入KEV，最受注意的是Drupal核心漏洞。",
+   "part": 2
+  },
+  {
+   "start": 42.14,
+   "end": 48.06,
+   "show": "Drupal團隊11月18日發布修補，隔天就獲報漏洞被用來攻擊網站。",
+   "part": 2
+  },
+  {
+   "start": 48.76,
+   "end": 54.36,
+   "show": "Thunderbird 161版的重大漏洞，影響OpenPGP簽署的郵件。",
+   "part": 3
+  },
+  {
+   "start": 54.71,
+   "end": 61.75,
+   "show": "攻擊者在真正的From標頭前，放一個小寫的From標頭，就可能讓寄件者顯示錯誤。",
+   "part": 3
+  },
+  {
+   "start": 62.1,
+   "end": 67.54,
+   "show": "攻擊者不必偽造私鑰，就能削弱OpenPGP簽章的身分確認功能。",
+   "part": 3
+  },
+  {
+   "start": 68.24,
+   "end": 74.96,
+   "show": "Firefox 161版新增個別網站的VPN規則控制，並首度支援Android車載系統。",
+   "part": 4
+  },
+  {
+   "start": 75.31,
+   "end": 80.43,
+   "show": "這次修補110個漏洞，其中59個是高風險，建議儘速更新。",
+   "part": 4
+  },
+  {
+   "start": 81.13,
+   "end": 90.09,
+   "show": "Hex.pm的登錄簽章金鑰還沒更換，新版用戶端推出前值得持續留意，以上是情報前哨站資安速報，我們下次見。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 13.51
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.51,
+   "end": 35.87
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.87,
+   "end": 48.76
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.76,
+   "end": 68.24
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 68.24,
+   "end": 81.13
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 81.13,
+   "end": 90.39
+  }
+ ],
+ "made_at": "2026-11-26T01:48:12",
+ "highlight": 0,
+ "name": "2026-11-25-pm-security-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-25-pm-security-zh-TW.mp3"
+}

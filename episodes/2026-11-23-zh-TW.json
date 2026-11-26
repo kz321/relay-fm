@@ -1,0 +1,312 @@
+{
+ "title": "AI 代理 11 分鐘挖出零時差漏洞",
+ "opening": [
+  {
+   "say": "這裡是 A I 科技早報，今天是二零二六年十一月二十三日，星期一。",
+   "show": "這裡是 AI 科技早報，今天是 2026 年 11 月 23 日，星期一。"
+  },
+  {
+   "say": "從完成 A P I 盤點到能任意寫入檔案，一套 A I 代理只花了大約十一分鐘。",
+   "show": "從完成 API 盤點到能任意寫入檔案，一套 AI 代理只花了大約 11 分鐘。"
+  }
+ ],
+ "news": [
+  {
+   "label": "AI 代理 11 分鐘攻陷伺服器",
+   "points": [
+    "Cairn 框架自動找弱點",
+    "MONAI Label 漏洞遭利用",
+    "官方 11 月 18 日修補"
+   ],
+   "details": [
+    "Amazon 指出攻擊發生於 9 月 8 日至 10 日，鎖定中國境外的東亞教育機構，並以中度信心研判幕後為中國威脅行為者。",
+    "AI 代理找出上傳端點的路徑穿越漏洞，植入 Python 反向 Shell，最後取得以 root 身分執行的遠端命令權限。",
+    "維護團隊呼籲無法立即更新的用戶啟用身分驗證，避免暴露於不受信任的網路，並以非管理員權限執行服務。"
+   ],
+   "lines": [
+    {
+     "say": "Amazon 揭露，駭客用自主 A I 代理框架 Cairn，攻擊東亞的大學。",
+     "show": "Amazon 揭露，駭客用自主 AI 代理框架 Cairn，攻擊東亞的大學。"
+    },
+    {
+     "say": "它先攻 Redis 伺服器十六小時、執行一百四十八個步驟，都沒成功。",
+     "show": "它先攻 Redis 伺服器 16 小時、執行 148 個步驟，都沒成功。"
+    },
+    {
+     "say": "最後在 MONAI Label 找到漏洞，約十一分鐘就能任意寫入檔案。",
+     "show": "最後在 MONAI Label 找到漏洞，約 11 分鐘就能任意寫入檔案。"
+    }
+   ],
+   "url": "https://infosecu.technews.tw/2026/11/23/chinese-hackers-leverage-ai-agents-launch-automated-attacks/",
+   "link": {
+    "url": "https://infosecu.technews.tw/2026/11/23/chinese-hackers-leverage-ai-agents-launch-automated-attacks/",
+    "title": "Amazon 揭露：中國駭客出動自主 AI 代理，僅 11 分鐘挖出零時差漏洞攻陷大學伺服器",
+    "site": "TechNews 科技新報",
+    "description": "Amazon 資安團隊近日揭露一起疑似具備中國背景的網路攻擊事件。駭客利用一款名為「Cairn」的自主 AI 代理框架，自動在開源軟體中尋找並測試弱點，最終成功利用零時差漏洞（0-day vulnerability），全面接管了一所大學網路環境中的伺服器。 根據 Amazon 資安長 CJ Mose...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/03095503/a-skeleton-sitting-at-a-desk-with-a-laptop-and-keyboard.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "Fortinet：AI 代理成新目標",
+   "points": [
+    "提示詞注入誘使越權",
+    "付費 AI 服務恐遭盜用",
+    "SOC 分析可能被誤導"
+   ],
+   "details": [
+    "駭客可在文件、電子郵件或網頁植入惡意指令，讓 AI 代理利用原有存取權限執行未經授權的操作。",
+    "攻擊者可能竊取存取憑證盜用付費 AI 服務，把使用費用轉嫁給受害企業。",
+    "Fortinet 建議保留原始事件紀錄，採取重大應變措施前，要透過其他證據確認 AI 的判斷。"
+   ],
+   "lines": [
+    {
+     "say": "Fortinet 發布二零二七年資安威脅預測，點名 A I 代理會成為攻擊新目標。",
+     "show": "Fortinet 發布 2027 年資安威脅預測，點名 AI 代理會成為攻擊新目標。"
+    },
+    {
+     "say": "駭客不一定要偷密碼，可以直接讓 A I 代理濫用原本就有的權限。",
+     "show": "駭客不一定要偷密碼，可以直接讓 AI 代理濫用原本就有的權限。"
+    },
+    {
+     "say": "報告建議，修改重要資料或對外傳送資訊時，必要時要人工核准。",
+     "show": "報告建議，修改重要資料或對外傳送資訊時，必要時要人工核准。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180689",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180689",
+    "title": "Fortinet警告AI代理恐成駭客攻擊新目標，提示詞注入可誘使越權操作、誤導SOC事件判斷",
+    "site": "iThome",
+    "description": "隨著企業擴大使用AI代理，駭客可能透過提示詞注入攻擊，誘使AI代理濫用原有的存取權限，洩露敏感資料或執行未經授權的操作。企業付費AI服務也可能因存取憑證外洩而遭盜用。此外，AI與自動化工具可能加快漏洞攻擊準備，企業SOC使用的AI分析系統也面臨遭惡意資料誤導的風險",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1123-fortinet-960_0.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "資安日報其他焦點",
+   "points": [
+    "CISA 新增 4 個 KEV 漏洞",
+    "OpenRouter 停用 3 家供應商",
+    "公開映像檔金鑰秒遭用"
+   ],
+   "details": [
+    "漏洞影響 SAP NetWeaver、Cisco Expressway、VMware vCenter 及 Apache Roller，美國聯邦機構須於 11 月 23 日前完成修補。",
+    "OpenRouter 取消 125 個模型端點的零資料留存資格，但尚未公布遭停用業者名稱。",
+    "石溪大學研究發現，最快在映像檔發布後 7.86 秒，裡面的 AWS 測試金鑰就遭使用。"
+   ],
+   "lines": [
+    {
+     "say": "美國 C I S A 把四個已遭利用的漏洞列入名單，包括 VMware vCenter。",
+     "show": "美國 CISA 把 4 個已遭利用的漏洞列入名單，包括 VMware vCenter。"
+    },
+    {
+     "say": "OpenRouter 停用三家供應商，取消一百二十五個模型端點的 Z D R 資格。",
+     "show": "OpenRouter 停用 3 家供應商，取消 125 個模型端點的 ZDR 資格。"
+    },
+    {
+     "say": "另一項研究發現，放在公開映像檔裡的金鑰，最快七點八六秒就被拿去用。",
+     "show": "另一項研究發現，放在公開映像檔裡的金鑰，最快 7.86 秒就被拿去用。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180718",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180718",
+    "title": "【資安日報】11月23日，東亞多所大學遭鎖定，中國駭客用AI攻擊框架Cairn發動攻擊，11分鐘內發現並利用醫療影像AI軟體零時差漏洞",
+    "site": "iThome",
+    "description": "Amazon威脅情報團隊Amazon Threat Intelligence於11月20日揭露一起AI自動化攻擊事件，指出中國相關駭客利用Cairn攻擊框架鎖定東亞多所大學，AI代理程式僅花約11分鐘，就自主發現並利用開放原始碼醫療影像AI軟體MONAI Label路徑遍歷零時差漏洞。MONAI Label則於11月22日推出安全更新，修補CVE-2026-133968及另一漏洞",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/ithomezi_an_ri_bao_v3_-_1123.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "超任也能跑聊天機器人",
+   "points": [
+    "約 220 萬參數小模型",
+    "Super FX 2 晶片加速",
+    "可線上或實機試玩"
+   ],
+   "details": [
+    "《ChatGPT for SNES》是 Benj Edwards 推出的非官方專案，讓高齡 35 歲的超任也能即時文字對話。",
+    "這顆晶片曾用於〈超級瑪利歐 耀西島〉，時脈 21.47 MHz，遠高於主機時脈 2.68 MHz 的主 CPU。",
+    "使用者可在瀏覽器的 SNES9x 模擬器試玩，也能用支援 Super FX 的燒錄卡在真實超任上執行。"
+   ],
+   "lines": [
+    {
+     "say": "最後輕鬆一點，三十五歲的超級任天堂，也能跟你聊天了。",
+     "show": "最後輕鬆一點，35 歲的超級任天堂，也能跟你聊天了。"
+    },
+    {
+     "say": "作者把約兩百二十萬參數的模型塞進卡匣，靠 Super FX 二晶片運算。",
+     "show": "作者把約 220 萬參數的模型塞進卡匣，靠 Super FX 2 晶片運算。"
+    },
+    {
+     "say": "他自己也說，這不是實用的助理，而是一項好玩的實驗。",
+     "show": "他自己也說，這不是實用的助理，而是一項好玩的實驗。"
+    }
+   ],
+   "url": "https://ccc.technews.tw/2026/11/23/35-year-old-super-nintendo-chatgpt/",
+   "link": {
+    "url": "https://ccc.technews.tw/2026/11/23/35-year-old-super-nintendo-chatgpt/",
+    "title": "35 歲「超級任天堂」也能聊 AI，神人借力〈耀西島〉同款加速晶片讓 ChatGPT 登上古董主機",
+    "site": "TechNews 科技新報",
+    "description": "一款看似荒誕卻確實可運作的 AI 聊天機器人，近日被搬上了高齡 35 歲的經典主機超級任天堂（SNES）。由復古運算領域創作者本·愛德華（Benj Edwards）推出的非官方專案《ChatGPT for SNES》，將約 220 萬參數的小型語言模型塞進卡匣架構中，並利用 Super FX 2 協...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/23121606/ChatGPT-for-SNES.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "當 A I 代理挖漏洞只要十一分鐘，防守這一方能不能跟著自動化，是接下來最值得觀察的事。",
+   "show": "當 AI 代理挖漏洞只要 11 分鐘，防守這一方能不能跟著自動化，是接下來最值得觀察的事。"
+  },
+  {
+   "say": "以上是 A I 科技早報，我們明天見。",
+   "show": "以上是 AI 科技早報，我們明天見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-23",
+ "lang": "zh-TW",
+ "seconds": 131.766,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.822,
+   "show": "這裡是 AI 科技早報，今天是 2026 年 11 月 23 日，星期一。",
+   "part": 0
+  },
+  {
+   "start": 9.072,
+   "end": 17.739,
+   "show": "從完成 API 盤點到能任意寫入檔案，一套 AI 代理只花了大約 11 分鐘。",
+   "part": 0
+  },
+  {
+   "start": 18.539,
+   "end": 26.983,
+   "show": "Amazon 揭露，駭客用自主 AI 代理框架 Cairn，攻擊東亞的大學。",
+   "part": 1
+  },
+  {
+   "start": 27.233,
+   "end": 35.233,
+   "show": "它先攻 Redis 伺服器 16 小時、執行 148 個步驟，都沒成功。",
+   "part": 1
+  },
+  {
+   "start": 35.483,
+   "end": 43.705,
+   "show": "最後在 MONAI Label 找到漏洞，約 11 分鐘就能任意寫入檔案。",
+   "part": 1
+  },
+  {
+   "start": 44.505,
+   "end": 53.838,
+   "show": "Fortinet 發布 2027 年資安威脅預測，點名 AI 代理會成為攻擊新目標。",
+   "part": 2
+  },
+  {
+   "start": 54.088,
+   "end": 60.977,
+   "show": "駭客不一定要偷密碼，可以直接讓 AI 代理濫用原本就有的權限。",
+   "part": 2
+  },
+  {
+   "start": 61.227,
+   "end": 67.671,
+   "show": "報告建議，修改重要資料或對外傳送資訊時，必要時要人工核准。",
+   "part": 2
+  },
+  {
+   "start": 68.471,
+   "end": 78.027,
+   "show": "美國 CISA 把 4 個已遭利用的漏洞列入名單，包括 VMware vCenter。",
+   "part": 3
+  },
+  {
+   "start": 78.277,
+   "end": 87.61,
+   "show": "OpenRouter 停用 3 家供應商，取消 125 個模型端點的 ZDR 資格。",
+   "part": 3
+  },
+  {
+   "start": 87.86,
+   "end": 95.638,
+   "show": "另一項研究發現，放在公開映像檔裡的金鑰，最快 7.86 秒就被拿去用。",
+   "part": 3
+  },
+  {
+   "start": 96.438,
+   "end": 102.216,
+   "show": "最後輕鬆一點，35 歲的超級任天堂，也能跟你聊天了。",
+   "part": 4
+  },
+  {
+   "start": 102.466,
+   "end": 110.91,
+   "show": "作者把約 220 萬參數的模型塞進卡匣，靠 Super FX 2 晶片運算。",
+   "part": 4
+  },
+  {
+   "start": 111.16,
+   "end": 116.716,
+   "show": "他自己也說，這不是實用的助理，而是一項好玩的實驗。",
+   "part": 4
+  },
+  {
+   "start": 117.516,
+   "end": 127.516,
+   "show": "當 AI 代理挖漏洞只要 11 分鐘，防守這一方能不能跟著自動化，是接下來最值得觀察的事。",
+   "part": 5
+  },
+  {
+   "start": 127.766,
+   "end": 131.766,
+   "show": "以上是 AI 科技早報，我們明天見。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 18.539
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 18.539,
+   "end": 44.505
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 44.505,
+   "end": 68.471
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 68.471,
+   "end": 96.438
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 96.438,
+   "end": 117.516
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 117.516,
+   "end": 131.766
+  }
+ ],
+ "timing": "estimated",
+ "made_at": "2026-11-23T21:24:15",
+ "highlight": 0
+}
