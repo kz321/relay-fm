@@ -1,0 +1,240 @@
+{
+ "title": "NFS2Root漏洞可取root權限",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。"
+  },
+  {
+   "say": "一個從二零一四年就存在的 Linux 核心漏洞，直到今年才被修補。",
+   "show": "一個從2014年就存在的Linux核心漏洞，直到今年才被修補。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Linux漏洞NFS2Root",
+   "points": [
+    "CVSS評為9.8分",
+    "免帳密可取得root權限",
+    "影響近12年Linux核心"
+   ],
+   "details": [
+    "OpenSec揭露的NFS2Root漏洞位於NFS伺服器元件nfsd，列管編號CVE-2026-99362，CVSS評為9.8分。",
+    "攻擊者只要能連到TCP 2049連接埠，不需帳號密碼就可能觸發核心堆積緩衝區溢位，取得root權限。",
+    "這個弱點自2014年推出的Linux 3.16引入，直到今年才被修復。"
+   ],
+   "lines": [
+    {
+     "say": "Linux 核心的 N F S 二 root 漏洞，C V S S 評為九點八分。",
+     "show": "Linux核心的NFS2Root漏洞，CVSS評為9.8分。"
+    },
+    {
+     "say": "攻擊者連上 T C P 二零四九連接埠，就可能免帳密取得 root 權限。",
+     "show": "攻擊者連上TCP 2049連接埠，就可能免帳密取得root權限。"
+    },
+    {
+     "say": "若無法及時升級，建議用防火牆限制二零四九連接埠的連線來源。",
+     "show": "若無法及時升級，建議用防火牆限制2049連接埠的連線來源。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180900",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180900",
+    "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
+    "site": "iThome",
+    "description": "Linux核心NFS伺服器存在長達12年的重大漏洞NFS2Root（CVE-2026-99362），攻擊者只要能連線至TCP 2049連接埠，即可利用堆積緩衝區溢位破壞核心記憶體，進一步在沒有通過身分驗證的情況下，遠端取得Root權限",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/63924b61-ee67-4f14-a358-c3611501d6e6-156.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "教父科技鎖定182家銀行",
+   "points": [
+    "冒充56國182家銀行",
+    "用LLM估算受害者財力",
+    "台灣有6款App遭鎖定"
+   ],
+   "details": [
+    "CloudSEK揭露Android惡意程式Godfather Tech，冒充56個國家與地區的182家銀行，以及38個加密貨幣與支付平臺。",
+    "惡意程式會把受害者的簡訊送給大型語言模型，估算財務狀況並優先鎖定有錢的目標。",
+    "遭鎖定的App以中國約13款最多，台灣則有6款。"
+   ],
+   "lines": [
+    {
+     "say": "Android 惡意程式教父科技，冒充五十六個國家與地區的一百八十二家銀行。",
+     "show": "Android惡意程式教父科技，冒充56個國家與地區的182家銀行。"
+    },
+    {
+     "say": "它會把受害者的簡訊送給 L L M，估算財力、優先鎖定有錢的目標。",
+     "show": "它會把受害者的簡訊送給LLM，估算財力、優先鎖定有錢的目標。"
+    },
+    {
+     "say": "遭鎖定的應用程式裡，有六款是台灣使用的。",
+     "show": "遭鎖定的應用程式裡，有6款是台灣使用的。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+    "site": "The Hacker News",
+    "description": "Godfather Tech Android malware targets 182 banks and 38 crypto and payment platforms with phishing overlays, remote control, and AI profiling.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1700-nu-rw-lo-l85-e365/android-trojan.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "安心會員資料遭存取",
+   "points": [
+    "偵測到異常惡意攻擊",
+    "不含信用卡號與身分證",
+    "10月初已有個資疑慮"
+   ],
+   "details": [
+    "經營摩斯漢堡的安心於11月27日發布重大訊息，會員資料遭到未經授權存取。",
+    "安心未說明遭存取資料的內容與範圍，但強調不含信用卡號與身分證字號。",
+    "安心10月初才發生旗下摩斯漢堡消費者個資疑似外洩，這次再度衝擊資安形象。"
+   ],
+   "lines": [
+    {
+     "say": "經營摩斯漢堡的安心，十一月二十七日揭露會員資料遭未經授權存取。",
+     "show": "經營摩斯漢堡的安心，11月27日揭露會員資料遭未經授權存取。"
+    },
+    {
+     "say": "安心強調資料不含信用卡號與身分證字號，並提醒會員提高警覺。",
+     "show": "安心強調資料不含信用卡號與身分證字號，並提醒會員提高警覺。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180898",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180898",
+    "title": "安心會員資料遭未經授權存取，確認信用卡及身分證字號未受影響",
+    "site": "iThome",
+    "description": "連鎖餐飲集團安心（1259）近期偵測到異常惡意網路攻擊，導致會員資料遭未經授權存取。該公司強調此次事件未涉及信用卡號及身分證字號，已啟動資安事件應變措施、通報主管機關，並透過電子郵件通知會員提高警覺，目前對財務及業務並無重大影響",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/2026-m26-cover-v2_79.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "還沒更新的 Linux 伺服器，後續修補進度值得留意，以上是情報前哨站資安速報，我們下次見。",
+   "show": "還沒更新的Linux伺服器，後續修補進度值得留意，以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "zh-TW",
+ "seconds": 71.26,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.62,
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.97,
+   "end": 9.77,
+   "show": "一個從2014年就存在的Linux核心漏洞，直到今年才被修補。",
+   "part": 0
+  },
+  {
+   "start": 10.47,
+   "end": 19.75,
+   "show": "Linux核心的NFS2Root漏洞，CVSS評為9.8分。",
+   "part": 1
+  },
+  {
+   "start": 20.1,
+   "end": 26.5,
+   "show": "攻擊者連上TCP 2049連接埠，就可能免帳密取得root權限。",
+   "part": 1
+  },
+  {
+   "start": 26.85,
+   "end": 31.81,
+   "show": "若無法及時升級，建議用防火牆限制2049連接埠的連線來源。",
+   "part": 1
+  },
+  {
+   "start": 32.51,
+   "end": 39.07,
+   "show": "Android惡意程式教父科技，冒充56個國家與地區的182家銀行。",
+   "part": 2
+  },
+  {
+   "start": 39.42,
+   "end": 46.46,
+   "show": "它會把受害者的簡訊送給LLM，估算財力、優先鎖定有錢的目標。",
+   "part": 2
+  },
+  {
+   "start": 46.81,
+   "end": 50.49,
+   "show": "遭鎖定的應用程式裡，有6款是台灣使用的。",
+   "part": 2
+  },
+  {
+   "start": 51.19,
+   "end": 57.11,
+   "show": "經營摩斯漢堡的安心，11月27日揭露會員資料遭未經授權存取。",
+   "part": 3
+  },
+  {
+   "start": 57.46,
+   "end": 63.06,
+   "show": "安心強調資料不含信用卡號與身分證字號，並提醒會員提高警覺。",
+   "part": 3
+  },
+  {
+   "start": 63.76,
+   "end": 70.96,
+   "show": "還沒更新的Linux伺服器，後續修補進度值得留意，以上是情報前哨站資安速報，我們下次見。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 10.47
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.47,
+   "end": 32.51
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.51,
+   "end": 51.19
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 51.19,
+   "end": 63.76
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 63.76,
+   "end": 71.26
+  }
+ ],
+ "made_at": "2026-11-30T18:08:42",
+ "highlight": 0,
+ "name": "2026-11-30-pm-security-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-30-pm-security-zh-TW.mp3"
+}
