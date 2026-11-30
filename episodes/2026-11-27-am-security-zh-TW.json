@@ -1,0 +1,370 @@
+{
+ "title": "PayNow遭入侵波及281萬張發票",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。"
+  },
+  {
+   "say": "攻擊者先拿到發票主機的金鑰，再透過大量代理 I P，批次讀走約兩百八十一萬張電子發票。",
+   "show": "攻擊者先拿到發票主機的金鑰，再透過大量代理 IP，批次讀走約 281 萬張電子發票。"
+  }
+ ],
+ "news": [
+  {
+   "label": "PayNow電子發票外洩",
+   "points": [
+    "約500家商家受影響",
+    "含姓名地址與電話",
+    "已有冒名詐騙訊息"
+   ],
+   "details": [
+    "兩階段事件合併去重後，涉及約281萬張發票，開立期間涵蓋2019年至2026年11月。",
+    "外洩資料包括買受人姓名、地址、電子郵件、手機號碼、載具資訊與發票明細，不含信用卡卡號。",
+    "PayNow提醒，被要求操作ATM或網路銀行時應提高警覺，可撥165查證。"
+   ],
+   "lines": [
+    {
+     "say": "電子發票加值服務商 PayNow，對外 A P I 遭異常存取。",
+     "show": "電子發票加值服務商 PayNow，對外 API 遭異常存取。"
+    },
+    {
+     "say": "兩階段事件分別在十一月十一日和二十日發現，約五百家商家受影響。",
+     "show": "兩階段事件分別在 11 月 11 日和 20 日發現，約 500 家商家受影響。"
+    },
+    {
+     "say": "已有買家收到冒用商店名義的詐騙訊息，可撥一六五反詐騙專線查證。",
+     "show": "已有買家收到冒用商店名義的詐騙訊息，可撥 165 反詐騙專線查證。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180833",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180833",
+    "title": "香帥蛋糕、一事製菓揭露資安事件，電子發票服務商PayNow對外API遭異常存取，波及500商家",
+    "site": "iThome",
+    "description": "電子發票加值服務平臺PayNow遭未經授權存取，已有初步調查結果，該公司表示約500家商家受到影響，涉及約281萬張不重複電子發票資料外洩，近日已有香帥蛋糕、一事製菓等品牌業者陸續發布公告，提醒消費者慎防冒名詐騙",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/xiang_shuai_dan_gao_yi_shi_zhi_guo_jie_lu_zi_an_shi_jian_dian_zi_fa_piao_fu_wu_shang_paynowdui_wai_apizao_yi_chang_cun_qu_bo_ji_500shang_jia_.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "義瑞示警AI代理式攻擊",
+   "points": [
+    "數小時入侵大量系統",
+    "建議24小時內修補",
+    "台灣逾百萬份個資受害"
+   ],
+   "details": [
+    "義大利CSIRT Italia指出，駭客運用多個AI代理同時執行攻擊任務。",
+    "瑞士NCSC建議重大安全更新發布後，最遲24小時內修補對外系統。",
+    "台灣十餘家企業及平臺通報受害，受影響個資超過100萬份。"
+   ],
+   "lines": [
+    {
+     "say": "義大利與瑞士公布境內的 A I 代理式攻擊案例，部分案例數小時內就入侵大量系統。",
+     "show": "義大利與瑞士公布境內的 AI 代理式攻擊案例，部分案例數小時內就入侵大量系統。"
+    },
+    {
+     "say": "瑞士 N C S C 建議，重大更新發布後二十四小時內就要修補對外系統。",
+     "show": "瑞士 NCSC 建議，重大更新發布後 24 小時內就要修補對外系統。"
+    },
+    {
+     "say": "台灣也有十餘家企業及網路平臺通報受害，受影響個資超過一百萬份。",
+     "show": "台灣也有十餘家企業及網路平臺通報受害，受影響個資超過 100 萬份。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180821",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180821",
+    "title": "義大利、瑞士示警AI代理式攻擊，籲24小時內修補對外系統漏洞",
+    "site": "iThome",
+    "description": "義大利發現駭客運用多個AI代理同時執行攻擊任務，部分案例中，短短數小時內就入侵大量系統。瑞士也首度確認AI代理式攻擊案例，受害對象包括關鍵基礎設施營運業者，並建議企業於重大安全更新發布後24小時內完成對外系統修補",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1126-ai_attack-960-jpg.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "PolinRider在GitHub藏載入器",
+   "points": [
+    "載入器藏在conftest.py",
+    "從以太坊交易取程式碼",
+    "已見於375個儲存庫"
+   ],
+   "details": [
+    "載入器藏在小型utils套件或conftest.py裡，被Python匯入時就會啟動。",
+    "它讀取以太坊錢包的最新交易，把輸入資料解碼成JavaScript，再交給Node.js執行。",
+    "SafeDep在260個帳號的375個公開儲存庫中發現這個載入器。"
+   ],
+   "lines": [
+    {
+     "say": "與北韓有關的 PolinRider 行動，被發現在 GitHub 儲存庫植入 Python 載入器。",
+     "show": "與北韓有關的 PolinRider 行動，被發現在 GitHub 儲存庫植入 Python 載入器。"
+    },
+    {
+     "say": "它從以太坊錢包的交易裡取出 JavaScript，再找出 C 二伺服器。",
+     "show": "它從以太坊錢包的交易裡取出 JavaScript，再找出 C2 伺服器。"
+    },
+    {
+     "say": "SafeDep 已在三百七十五個公開儲存庫發現它，活動可能早在二零二五年二月就開始。",
+     "show": "SafeDep 已在 375 個公開儲存庫發現它，活動可能早在 2025 年 2 月就開始。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+    "site": "The Hacker News",
+    "description": "SafeDep found a PolinRider Python loader in 375 GitHub repositories that uses Ethereum transactions to retrieve and execute JavaScript.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1700-nu-rw-lo-l85-e365/gitcat.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "釣魚套件DOMDIFFER突破率居冠",
+   "points": [
+    "連三個月突破率第一",
+    "鏡像真實登入頁面",
+    "鎖定企業帳號"
+   ],
+   "details": [
+    "2026年8月到10月，DOMDIFFER每月突破率都排名第一。",
+    "攻擊者自己的瀏覽器完成真實登入，再把頁面DOM送到受害者瀏覽器重建。",
+    "這套AiTM釣魚套件鎖定企業的Google與Microsoft帳號。"
+   ],
+   "lines": [
+    {
+     "say": "Push Security 指出，釣魚套件 DOMDIFFER 在八月到十月的突破率每月都是第一。",
+     "show": "Push Security 指出，釣魚套件 DOMDIFFER 在 8 月到 10 月的突破率每月都是第一。"
+    },
+    {
+     "say": "它每月的突破次數，是第二名的二到四倍。",
+     "show": "它每月的突破次數，是第二名的 2 到 4 倍。"
+    },
+    {
+     "say": "受害者看到的是從攻擊者瀏覽器鏡像過來的真實 Google 登入頁。",
+     "show": "受害者看到的是從攻擊者瀏覽器鏡像過來的真實 Google 登入頁。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+    "site": "The Hacker News",
+    "description": "Push Security reports DOMDIFFER led phishing kit breakthrough rates from August to October 2026, targeting corporate Google and Microsoft accounts.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1700-nu-rw-lo-l85-e365/push-most.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "BeyondTrust預測2027資安",
+   "points": [
+    "AI代理權限恐遭濫用",
+    "漏洞數小時內遭利用",
+    "依最小權限管理代理"
+   ],
+   "details": [
+    "攻擊者不必突破沙箱或越獄模型，就可能利用AI代理原有的權限存取資源。",
+    "對外開放系統的重大漏洞，可能在公開揭露後數小時內就遭到利用。",
+    "建議盤點各類身分，採用即時存取機制、限制權杖範圍並輪替憑證。"
+   ],
+   "lines": [
+    {
+     "say": "BeyondTrust 預測，二零二七年被授予過多權限的 A I 代理，恐成攻擊途徑。",
+     "show": "BeyondTrust 預測，2027 年被授予過多權限的 AI 代理，恐成攻擊途徑。"
+    },
+    {
+     "say": "由於操作沒有超出授權，系統日誌看起來可能一切正常。",
+     "show": "由於操作沒有超出授權，系統日誌看起來可能一切正常。"
+    },
+    {
+     "say": "過去以天為單位的漏洞應變流程，將逐漸不敷使用。",
+     "show": "過去以天為單位的漏洞應變流程，將逐漸不敷使用。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180760",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180760",
+    "title": "BeyondTrust預測2027年企業資安新挑戰，AI代理權限遭濫用，對外開放系統重大漏洞應變時間縮短至數小時",
+    "site": "iThome",
+    "description": "企業若授予AI代理過多權限，恐讓攻擊者有機可乘，而這些權限若透過委派延伸至其他企業，也將帶來新的供應鏈風險。隨著AI加速漏洞挖掘，對外開放系統的重大漏洞可能在公開揭露後數小時內就遭到利用，企業也須重新檢視漏洞管理、資安維運及AI治理模式",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1126-beyondtrust-960-jpg.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "PayNow 仍在與商家陸續通知買家，冒名詐騙是接下來要留意的風險。以上是情報前哨站資安速報，我們下次見。",
+   "show": "PayNow 仍在與商家陸續通知買家，冒名詐騙是接下來要留意的風險。以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-27",
+ "lang": "zh-TW",
+ "seconds": 123.21,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 12.97,
+   "show": "攻擊者先拿到發票主機的金鑰，再透過大量代理 IP，批次讀走約 281 萬張電子發票。",
+   "part": 0
+  },
+  {
+   "start": 13.67,
+   "end": 18.79,
+   "show": "電子發票加值服務商 PayNow，對外 API 遭異常存取。",
+   "part": 1
+  },
+  {
+   "start": 19.14,
+   "end": 25.54,
+   "show": "兩階段事件分別在 11 月 11 日和 20 日發現，約 500 家商家受影響。",
+   "part": 1
+  },
+  {
+   "start": 25.89,
+   "end": 32.77,
+   "show": "已有買家收到冒用商店名義的詐騙訊息，可撥 165 反詐騙專線查證。",
+   "part": 1
+  },
+  {
+   "start": 33.47,
+   "end": 40.51,
+   "show": "義大利與瑞士公布境內的 AI 代理式攻擊案例，部分案例數小時內就入侵大量系統。",
+   "part": 2
+  },
+  {
+   "start": 40.86,
+   "end": 46.78,
+   "show": "瑞士 NCSC 建議，重大更新發布後 24 小時內就要修補對外系統。",
+   "part": 2
+  },
+  {
+   "start": 47.13,
+   "end": 53.69,
+   "show": "台灣也有十餘家企業及網路平臺通報受害，受影響個資超過 100 萬份。",
+   "part": 2
+  },
+  {
+   "start": 54.39,
+   "end": 61.11,
+   "show": "與北韓有關的 PolinRider 行動，被發現在 GitHub 儲存庫植入 Python 載入器。",
+   "part": 3
+  },
+  {
+   "start": 61.46,
+   "end": 68.66,
+   "show": "它從以太坊錢包的交易裡取出 JavaScript，再找出 C2 伺服器。",
+   "part": 3
+  },
+  {
+   "start": 69.01,
+   "end": 78.45,
+   "show": "SafeDep 已在 375 個公開儲存庫發現它，活動可能早在 2025 年 2 月就開始。",
+   "part": 3
+  },
+  {
+   "start": 79.15,
+   "end": 85.87,
+   "show": "Push Security 指出，釣魚套件 DOMDIFFER 在 8 月到 10 月的突破率每月都是第一。",
+   "part": 4
+  },
+  {
+   "start": 86.22,
+   "end": 90.06,
+   "show": "它每月的突破次數，是第二名的 2 到 4 倍。",
+   "part": 4
+  },
+  {
+   "start": 90.41,
+   "end": 96.49,
+   "show": "受害者看到的是從攻擊者瀏覽器鏡像過來的真實 Google 登入頁。",
+   "part": 4
+  },
+  {
+   "start": 97.19,
+   "end": 103.75,
+   "show": "BeyondTrust 預測，2027 年被授予過多權限的 AI 代理，恐成攻擊途徑。",
+   "part": 5
+  },
+  {
+   "start": 104.1,
+   "end": 108.58,
+   "show": "由於操作沒有超出授權，系統日誌看起來可能一切正常。",
+   "part": 5
+  },
+  {
+   "start": 108.93,
+   "end": 113.57,
+   "show": "過去以天為單位的漏洞應變流程，將逐漸不敷使用。",
+   "part": 5
+  },
+  {
+   "start": 114.27,
+   "end": 122.91,
+   "show": "PayNow 仍在與商家陸續通知買家，冒名詐騙是接下來要留意的風險。以上是情報前哨站資安速報，我們下次見。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 13.67
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.67,
+   "end": 33.47
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.47,
+   "end": 54.39
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 54.39,
+   "end": 79.15
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 79.15,
+   "end": 97.19
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 97.19,
+   "end": 114.27
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 114.27,
+   "end": 123.21
+  }
+ ],
+ "made_at": "2026-11-27T09:54:53",
+ "highlight": 0,
+ "name": "2026-11-27-am-security-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-27-am-security-zh-TW.mp3"
+}
