@@ -1,0 +1,360 @@
+{
+ "title": "Cacti零時差漏洞四請求RCE",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。"
+  },
+  {
+   "say": "不用登入、不用金鑰，只要四個 H T T P 請求，就能在 Cacti 伺服器上執行命令。",
+   "show": "不用登入、不用金鑰，只要四個HTTP請求，就能在Cacti伺服器上執行命令。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Cacti零時差漏洞",
+   "points": [
+    "影響最新版1.2.31",
+    "需啟用訪客帳號",
+    "尚無修補程式"
+   ],
+   "details": [
+    "漏洞影響Cacti Core最新的1.2.31版，目前還沒有CVE編號。",
+    "攻擊者濫用訪客權限寫入未驗證的設定值，形成二階SQL注入，最後經popen()執行命令。",
+    "在修補推出前，建議停用訪客帳號，並限制Cacti網頁介面的存取。"
+   ],
+   "lines": [
+    {
+     "say": "開源網路監控工具 Cacti 出現零時差漏洞，最新的一點二點三一版也受影響。",
+     "show": "開源網路監控工具Cacti出現零時差漏洞，最新的1.2.31版也受影響。"
+    },
+    {
+     "say": "前提是啟用了訪客帳號，不過從零點八點七版起，訪客帳號預設是停用的。",
+     "show": "前提是啟用了訪客帳號，不過從0.8.7版起，訪客帳號預設是停用的。"
+    },
+    {
+     "say": "watchTowr 提醒，Cacti 常存放網路設備憑證，一旦被攻破，影響會遠超過監控伺服器。",
+     "show": "watchTowr提醒，Cacti常存放網路設備憑證，一旦被攻破，影響會遠超過監控伺服器。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+    "site": "The Hacker News",
+    "description": "A Cacti 1.2.31 zero-day PoC demonstrates unauthenticated remote code execution in four HTTP requests when guest access is enabled.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy4kFFGLYGbyvO7M_M1gKBjBUm5TF_eT6dIHtCmXKz_cGyC6orRw9XupBLbcQlJTQEEqjZ3q73Cv_Sn9ncPKxOJYU8Poi8Q54-bWKIro4Sp4JYi9hjUjYy71OR1LOV6B5nX8dHK0jYSRJ1p4O1pdMWomZGhCiTKE7MkvrC-gfeINrM-GOab64Bw_MzxA6Z/s1700-nu-rw-lo-l85-e365/cacti.png",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "Drupal安裝程式新漏洞",
+   "points": [
+    "CVE-2026-136716",
+    "已遭實際利用",
+    "修補舊漏洞仍曝險"
+   ],
+   "details": [
+    "Drupal於11月25日揭露此存取控制繞過漏洞，Tenable評估CVSS為8.8分。",
+    "漏洞存在於核心的install.php，攻擊者可能藉此取得網站控制權。",
+    "即使已修補CVE-2026-132165，只要安裝程式仍可遠端存取，就可能受影響。"
+   ],
+   "lines": [
+    {
+     "say": "Drupal 再揭露一個安裝程式漏洞，C V E 二零二六 一三六七一六，而且已遭利用。",
+     "show": "Drupal再揭露一個安裝程式漏洞，CVE-2026-136716，而且已遭利用。"
+    },
+    {
+     "say": "就算修補過上週的 Fail2Install，只要安裝程式還能遠端存取，仍可能中招。",
+     "show": "就算修補過上週的Fail2Install，只要安裝程式還能遠端存取，仍可能中招。"
+    },
+    {
+     "say": "Drupal 也提醒，先前沒限制安裝程式遠端存取的網站，可能早已遭入侵。",
+     "show": "Drupal也提醒，先前沒限制安裝程式遠端存取的網站，可能早已遭入侵。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180846",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180846",
+    "title": "Drupal揭露已遭利用的安裝程式新漏洞",
+    "site": "iThome",
+    "description": "Drupal於11月25日發布資安公告，揭露核心安裝程式的存取控制繞過漏洞CVE-2026-136716，攻擊者可利用特定安裝狀態接管網站。值得留意的是，該漏洞已遭駭客用於實際攻擊，Drupal呼籲管理員儘速更新並檢查網站是否遭入侵",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_irw69v3aw7.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "瑞士證實AI代理入侵",
+   "points": [
+    "5起中4起入侵成功",
+    "2家關鍵基礎設施受害",
+    "歐盟執委會也遭駭"
+   ],
+   "details": [
+    "瑞士國家網路安全中心證實，5起確認的攻擊中有4起成功入侵，是該國首見案例。",
+    "其中3起鎖定關鍵基礎設施業者，2起得手，未傳出重大中斷。",
+    "歐盟執委會證實，攻擊者曾用ARTEX入侵其人資、醫療報銷及翻譯系統。"
+   ],
+   "lines": [
+    {
+     "say": "瑞士證實，A I 代理攻擊在五起確認案例中，有四起成功入侵。",
+     "show": "瑞士證實，AI代理攻擊在五起確認案例中，有四起成功入侵。"
+    },
+    {
+     "say": "其中兩起得手的對象是關鍵基礎設施業者，目前沒有傳出重大中斷。",
+     "show": "其中兩起得手的對象是關鍵基礎設施業者，目前沒有傳出重大中斷。"
+    },
+    {
+     "say": "歐盟執委會也證實，曾遭攻擊者用 ARTEX 入侵人資等系統。",
+     "show": "歐盟執委會也證實，曾遭攻擊者用ARTEX入侵人資等系統。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+    "site": "The Hacker News",
+    "description": "Switzerland confirms its first five cyberattacks using AI agents, four of which succeeded, including two against critical infrastructure.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjviiPK0v6Kpjxjo_jDNE9vaZ8-JKiq6Oct4uU6qPDfTXq66QnxuV2iExRo2Rx2FyHhyphenhyphenDquMIoxmlfo5GwxfKoEXRG8Pj38FDOzEKitDdhXBNOGN7b6sddsMozMuhI44c-3mimoE4OxU-Xg7h8IzhDiyrXmP6qBO-wW6xmitkIEv_EkU-FJUJBTNtQ8uY/s1700-nu-rw-lo-l85-e365/swiss.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "WPIDE修補RCE漏洞",
+   "points": [
+    "逾4萬個啟用安裝",
+    "CVSS 8.8分",
+    "請升級至3.6.5版"
+   ],
+   "details": [
+    "WPIDE整合檔案管理與程式碼編輯功能，目前有逾4萬個啟用安裝。",
+    "漏洞CVE-2026-124251可透過CSRF繞過防護，在伺服器執行任意程式碼。",
+    "3.6.0至3.6.4版都受影響，建議升級至3.6.5或更新版本。"
+   ],
+   "lines": [
+    {
+     "say": "WordPress 外掛 WPIDE 修補高風險漏洞，C V S S 八點八分。",
+     "show": "WordPress外掛WPIDE修補高風險漏洞，CVSS 8.8分。"
+    },
+    {
+     "say": "攻擊者只要誘使已登入的管理員瀏覽特製網頁，就能執行惡意 P H P 程式碼。",
+     "show": "攻擊者只要誘使已登入的管理員瀏覽特製網頁，就能執行惡意PHP程式碼。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180848",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180848",
+    "title": "WPIDE修補未經驗證遠端程式碼執行漏洞，未更新可能導致管理員遭誘使執行惡意PHP",
+    "site": "iThome",
+    "description": "CVE-2026-124251源自跨網站請求偽造（CSRF）防護機制遭繞過，影響WPIDE 3.6.4及更早版本，已於3.6.5版修補",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/wpide.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "本週資安事件回顧",
+   "points": [
+    "1Password遭駭",
+    "韓電約152萬人外洩",
+    "Cairn 11分鐘打穿漏洞"
+   ],
+   "details": [
+    "攻擊者透過員工的GitHub帳號存取1Password原始碼，並下載部分客戶帳號資料。",
+    "韓國電力公社旗下平臺遭入侵，約152萬名用戶、企業代表及員工個資外洩。",
+    "中國駭客用AI攻擊框架Cairn，約11分鐘就發現並利用MONAI Label零時差漏洞。"
+   ],
+   "lines": [
+    {
+     "say": "本週還有 1Password 遭駭，攻擊者在後端植入惡意程式碼，取得部分客戶資料。",
+     "show": "本週還有1Password遭駭，攻擊者在後端植入惡意程式碼，取得部分客戶資料。"
+    },
+    {
+     "say": "國內委外服務商事件也延燒到黑貓宅急便，部分寄件民眾的姓名、電話外洩。",
+     "show": "國內委外服務商事件也延燒到黑貓宅急便，部分寄件民眾的姓名、電話外洩。"
+    },
+    {
+     "say": "另外，中國駭客用 Cairn 框架，約十一分鐘就打穿一個零時差漏洞。",
+     "show": "另外，中國駭客用Cairn框架，約11分鐘就打穿一個零時差漏洞。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180857",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180857",
+    "title": "【資安週報】1123～1127，網銀盜轉手法曝光，第三方資訊服務供應商資安事件延燒至物流與電子發票服務",
+    "site": "iThome",
+    "description": "回顧2026年11月第四週的資安動態，國內網銀盜轉及第三方資訊服務供應商資安事件持續受到關注。AI資安方面，傳統釣魚攻擊可能因AI代理應用而擴大衝擊，第三方AI推論服務也傳出提示詞外洩事件。資安產業則迎來史上最大併購案，CrowdStrike宣布以439億美元併購Zscaler",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/zi_an_zhou_bao_20261127_0.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Cacti 還沒有修補程式，啟用訪客帳號的管理者請先關掉它。以上是情報前哨站資安速報，我們下次見。",
+   "show": "Cacti還沒有修補程式，啟用訪客帳號的管理者請先關掉它。以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-27",
+ "lang": "zh-TW",
+ "seconds": 124.62,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.62,
+   "show": "這裡是情報前哨站，晚間資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.97,
+   "end": 12.01,
+   "show": "不用登入、不用金鑰，只要四個HTTP請求，就能在Cacti伺服器上執行命令。",
+   "part": 0
+  },
+  {
+   "start": 12.71,
+   "end": 18.79,
+   "show": "開源網路監控工具Cacti出現零時差漏洞，最新的1.2.31版也受影響。",
+   "part": 1
+  },
+  {
+   "start": 19.14,
+   "end": 25.7,
+   "show": "前提是啟用了訪客帳號，不過從0.8.7版起，訪客帳號預設是停用的。",
+   "part": 1
+  },
+  {
+   "start": 26.05,
+   "end": 33.41,
+   "show": "watchTowr提醒，Cacti常存放網路設備憑證，一旦被攻破，影響會遠超過監控伺服器。",
+   "part": 1
+  },
+  {
+   "start": 34.11,
+   "end": 42.43,
+   "show": "Drupal再揭露一個安裝程式漏洞，CVE-2026-136716，而且已遭利用。",
+   "part": 2
+  },
+  {
+   "start": 42.78,
+   "end": 49.5,
+   "show": "就算修補過上週的Fail2Install，只要安裝程式還能遠端存取，仍可能中招。",
+   "part": 2
+  },
+  {
+   "start": 49.85,
+   "end": 56.57,
+   "show": "Drupal也提醒，先前沒限制安裝程式遠端存取的網站，可能早已遭入侵。",
+   "part": 2
+  },
+  {
+   "start": 57.27,
+   "end": 62.87,
+   "show": "瑞士證實，AI代理攻擊在五起確認案例中，有四起成功入侵。",
+   "part": 3
+  },
+  {
+   "start": 63.22,
+   "end": 69.62,
+   "show": "其中兩起得手的對象是關鍵基礎設施業者，目前沒有傳出重大中斷。",
+   "part": 3
+  },
+  {
+   "start": 69.97,
+   "end": 76.37,
+   "show": "歐盟執委會也證實，曾遭攻擊者用ARTEX入侵人資等系統。",
+   "part": 3
+  },
+  {
+   "start": 77.07,
+   "end": 83.79,
+   "show": "WordPress外掛WPIDE修補高風險漏洞，CVSS 8.8分。",
+   "part": 4
+  },
+  {
+   "start": 84.14,
+   "end": 92.14,
+   "show": "攻擊者只要誘使已登入的管理員瀏覽特製網頁，就能執行惡意PHP程式碼。",
+   "part": 4
+  },
+  {
+   "start": 92.84,
+   "end": 100.84,
+   "show": "本週還有1Password遭駭，攻擊者在後端植入惡意程式碼，取得部分客戶資料。",
+   "part": 5
+  },
+  {
+   "start": 101.19,
+   "end": 108.39,
+   "show": "國內委外服務商事件也延燒到黑貓宅急便，部分寄件民眾的姓名、電話外洩。",
+   "part": 5
+  },
+  {
+   "start": 108.74,
+   "end": 114.5,
+   "show": "另外，中國駭客用Cairn框架，約11分鐘就打穿一個零時差漏洞。",
+   "part": 5
+  },
+  {
+   "start": 115.2,
+   "end": 124.32,
+   "show": "Cacti還沒有修補程式，啟用訪客帳號的管理者請先關掉它。以上是情報前哨站資安速報，我們下次見。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 12.71
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.71,
+   "end": 34.11
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.11,
+   "end": 57.27
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 57.27,
+   "end": 77.07
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 77.07,
+   "end": 92.84
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 92.84,
+   "end": 115.2
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 115.2,
+   "end": 124.62
+  }
+ ],
+ "made_at": "2026-11-27T18:31:36",
+ "highlight": 0,
+ "name": "2026-11-27-pm-security-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-27-pm-security-zh-TW.mp3"
+}

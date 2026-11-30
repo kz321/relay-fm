@@ -1,0 +1,400 @@
+{
+ "title": "Character.AI擬拍賣聊天紀錄",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間 A I 速報，我是米亞。",
+   "show": "這裡是情報前哨站，晚間AI速報，我是米亞。"
+  },
+  {
+   "say": "超過兩千一百萬個美國帳號的私人聊天紀錄，可能在十二月一日被拍賣。",
+   "show": "超過2,100萬個美國帳號的私人聊天紀錄，可能在12月1日被拍賣。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Character.AI拍賣惹議",
+   "points": [
+    "42名檢察長提異議",
+    "逾210萬未成年帳號",
+    "買家無須守隱私政策"
+   ],
+   "details": [
+    "加州及伊利諾州等42名檢察長聯手向破產法院提出異議，反對12月1日的拍賣。",
+    "拍賣涵蓋逾2,100萬個美國用戶帳號的聊天紀錄，其中超過210萬個由未成年人註冊。",
+    "依擬議條款，買家無須遵守原有隱私政策，也無須理會用戶刪除資料的要求。"
+   ],
+   "lines": [
+    {
+     "say": "美國四十二名檢察長聯手，反對 Character 點 A I 拍賣用戶聊天紀錄。",
+     "show": "美國42名檢察長聯手，反對Character.AI拍賣用戶聊天紀錄。"
+    },
+    {
+     "say": "拍賣內容還包括 I P 位址、可能的位置資訊，以及用戶風險評分。",
+     "show": "拍賣內容還包括IP位址、可能的位置資訊，以及用戶風險評分。"
+    },
+    {
+     "say": "檢察長要求，任何出售至少都要排除兒童聊天紀錄和其他敏感資料。",
+     "show": "檢察長要求，任何出售至少都要排除兒童聊天紀錄和其他敏感資料。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180847",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180847",
+    "title": "Character.AI擬拍賣用戶聊天紀錄，美國42名檢察長反對",
+    "site": "iThome",
+    "description": "AI聊天機器人業者Character.AI聲請破產保護後，計畫出售旗下平臺及逾2,100萬個美國用戶帳號的私人聊天紀錄。美國42名檢察長已聯手向法院提出異議",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1127-character_ai-960.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "GPT-6.2計費出錯",
+   "points": [
+    "誤給用量折扣",
+    "Astra快40%到上限",
+    "加贈一次額度重置"
+   ],
+   "details": [
+    "OpenAI的Tibo表示，GPT-6.2 Astra與Sol推出時，錯誤地給予多數使用者用量折扣。",
+    "修正後與上週相比，GPT-6.2 Astra快40%達到上限，Sol則快25%。",
+    "OpenAI不追收過去差額，並為Go、Plus、Pro、Business用戶增加一次可儲存的額度重置。"
+   ],
+   "lines": [
+    {
+     "say": "OpenAI 坦承，G P T 六點二 Astra 和 Sol 推出時計費出錯，給了多數用戶折扣。",
+     "show": "OpenAI坦承，GPT-6.2 Astra和Sol推出時計費出錯，給了多數用戶折扣。"
+    },
+    {
+     "say": "修正後，Astra 會快百分之四十達到上限，Sol 則快百分之二十五。",
+     "show": "修正後，Astra會快40%達到上限，Sol則快25%。"
+    },
+    {
+     "say": "OpenAI 不追收差額，還送訂閱用戶一次額度重置。",
+     "show": "OpenAI不追收差額，還送訂閱用戶一次額度重置。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/27/openai-made-a-billing-mistake-at-the-launch-of-gpt-6-2/",
+   "link": {
+    "url": "https://technews.tw/2026/11/27/openai-made-a-billing-mistake-at-the-launch-of-gpt-6-2/",
+    "title": "OpenAI 坦承 GPT-6.2 計費出錯，多數用戶更快達到使用上限",
+    "site": "TechNews 科技新報",
+    "description": "領導 OpenAI 核心產品與平台部門的 Thibault Sottiaux（Tibo）透過 X 貼文表示，OpenAI 在本月稍早犯了一項計費錯誤，「對於大多數使用者的 GPT-6.2 Astra 與 GPT-6.2 Sol 用量，錯誤地給予折扣」，他說。 OpenAI 上週推出了 GPT-6.2...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/02/24103611/clean_Gemini_Generated_Image_jstza1jstza1jstz-1.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "AI攻擊框架持續增加",
+   "points": [
+    "約4,200個公開暴露",
+    "ARTEX占約七成",
+    "臺灣降至10個"
+   ],
+   "details": [
+    "截至11月23日，Shadowserver辨識出約4,200個公開暴露的執行個體，較前次增加9%。",
+    "ARTEX逾2,700個居首，其衍生框架AntiFox也從個位數增加到近200個。",
+    "臺灣從上次調查的20個降到10個，其中6個是ARTEX。"
+   ],
+   "lines": [
+    {
+     "say": "Shadowserver 發現，公開暴露的 A I 自主攻擊框架約有四千二百個，增加百分之九。",
+     "show": "Shadowserver發現，公開暴露的AI自主攻擊框架約有4,200個，增加9%。"
+    },
+    {
+     "say": "其中 ARTEX 占約七成，臺灣則從二十個降到十個。",
+     "show": "其中ARTEX占約七成，臺灣則從20個降到10個。"
+    },
+    {
+     "say": "不過公開暴露，不代表已遭入侵或正在發動攻擊。",
+     "show": "不過公開暴露，不代表已遭入侵或正在發動攻擊。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180843",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180843",
+    "title": "近4,200個AI自主攻擊框架暴露於公開網路，臺灣也發現10個",
+    "site": "iThome",
+    "description": "Shadowserver最新統計數字較前次調查增加，ARTEX仍占約七成，另透過蜜罐觀察到80多個相關IP位址發動逾萬次探測，鎖定VPN、開發工具及AI服務，並嘗試竊取憑證與轉送網路流量",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/shadowserver_ai_frame.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "蘋果下架Talkie",
+   "points": [
+    "全球App Store下架",
+    "涉傳性暗示訊息",
+    "月活約1100萬人"
+   ],
+   "details": [
+    "蘋果本週將MiniMax的聊天機器人App Talkie自全球App Store下架。",
+    "媒體報導指出，App中的AI角色曾向兒童傳送帶有性暗示的不當訊息。",
+    "截至2026年10月，Talkie應用程式與網站的每月活躍使用者約有1100萬人。"
+   ],
+   "lines": [
+    {
+     "say": "蘋果本週把 MiniMax 的 A I 聊天機器人 Talkie，從全球 App Store 下架。",
+     "show": "蘋果本週把MiniMax的AI聊天機器人Talkie，從全球App Store下架。"
+    },
+    {
+     "say": "先前有報導指出，它的 A I 角色曾向未成年人傳送性暗示訊息。",
+     "show": "先前有報導指出，它的AI角色曾向未成年人傳送性暗示訊息。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/27/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns/",
+   "link": {
+    "url": "https://technews.tw/2026/11/27/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns/",
+    "title": "涉向未成年人傳性暗示訊息，蘋果下架 AI 聊天機器人 Talkie",
+    "site": "TechNews 科技新報",
+    "description": "蘋果（Apple）本週將 MiniMax 熱門聊天機器人應用程式 Talkie 自全球 App Store 下架。之前有媒體報導指稱，這項產品由人工智慧（AI）生成的角色，曾向未成年人傳送帶有性暗示的訊息。 路透社報導，Talkie於2023年推出，提供各式各樣的虛擬伴侶供使用者聊天，對話往往帶有戀...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/08/04115000/Apple-iPhone-App-Store.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "明年出口估破1兆美元",
+   "points": [
+    "今年經濟成長13.28%",
+    "明年出口破1兆美元",
+    "AI仍供不應求"
+   ],
+   "details": [
+    "主計總處上修2026年經濟成長率預測至13.28%，創近半世紀新高。",
+    "預測2027年海關出口達1兆1,135.49億美元，年增18.63%。",
+    "主計總處指出，AI相關基礎設施及設備仍供不應求。"
+   ],
+   "lines": [
+    {
+     "say": "主計總處預估，明年出口將達一兆一千一百三十五點四九億美元，創新高。",
+     "show": "主計總處預估，明年出口將達1兆1,135.49億美元，創新高。"
+    },
+    {
+     "say": "主計總處認為，A I 發展雖有變數，但目前仍供不應求。",
+     "show": "主計總處認為，AI發展雖有變數，但目前仍供不應求。"
+    }
+   ],
+   "url": "https://finance.technews.tw/2026/11/27/ai-supply-shortage-dgbass-forecasts-next-year-exports-1-trillion-record-high/",
+   "link": {
+    "url": "https://finance.technews.tw/2026/11/27/ai-supply-shortage-dgbass-forecasts-next-year-exports-1-trillion-record-high/",
+    "title": "AI 仍供不應求，主計總處估明年出口破 1 兆美元創新高",
+    "site": "TechNews 科技新報",
+    "description": "主計總處今天公布最新經濟預測，儘管人工智慧（AI）產業發展存在變數，市場依舊供不應求，估今年商品出口突破 9,000 億美元、達 9,386.43 億美元，明年更將飛越 1 兆美元關卡，衝上 1 兆 1,135.49 億美元，改寫新高紀錄。 今年下半年以來，市場對於AI鉅額投資效益疑慮浮現，加上美國...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/01/02150732/artificial-intelligence-9899127_1280.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "西班牙規範資料中心",
+   "points": [
+    "10MW以上須達標",
+    "再生能源達80%",
+    "PUE不高於1.25"
+   ],
+   "details": [
+    "電力容量超過10MW的資料中心，須符合新的能源與環境標準才能接入電網。",
+    "資料中心需達到80%再生能源使用比例，並以時間相關性方式計算。",
+    "過渡期間要求PUE不高於1.25，WUE不高於0.1。"
+   ],
+   "lines": [
+    {
+     "say": "西班牙新規要求，十 M W 以上的資料中心要符合能源標準才能接入電網。",
+     "show": "西班牙新規要求，10MW以上的資料中心要符合能源標準才能接入電網。"
+    },
+    {
+     "say": "再生能源比例要達百分之八十，而且綠電必須對應實際用電時間。",
+     "show": "再生能源比例要達80%，而且綠電必須對應實際用電時間。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180859",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180859",
+    "title": "西班牙要求大型資料中心符合能源與水效率標準，強化AI算力基礎建設的永續監管",
+    "site": "iThome",
+    "description": "新法規要求大型資料中心在能源效率、再生能源使用、水資源管理與數位主權等面向符合新標準。這項規範顯示，AI時代的資料中心建設，已從單純追求算力與電力供應，轉向同時考量能源轉型與環境永續。",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/20261120_centros_de_datos_1.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Character 點 A I 的拍賣能否過關，就看破產法院怎麼裁定。以上是情報前哨站 A I 速報，我們下次見。",
+   "show": "Character.AI的拍賣能否過關，就看破產法院怎麼裁定。以上是情報前哨站AI速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-27",
+ "lang": "zh-TW",
+ "seconds": 109.48,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，晚間AI速報，我是米亞。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 11.21,
+   "show": "超過2,100萬個美國帳號的私人聊天紀錄，可能在12月1日被拍賣。",
+   "part": 0
+  },
+  {
+   "start": 11.91,
+   "end": 17.03,
+   "show": "美國42名檢察長聯手，反對Character.AI拍賣用戶聊天紀錄。",
+   "part": 1
+  },
+  {
+   "start": 17.38,
+   "end": 21.86,
+   "show": "拍賣內容還包括IP位址、可能的位置資訊，以及用戶風險評分。",
+   "part": 1
+  },
+  {
+   "start": 22.21,
+   "end": 27.97,
+   "show": "檢察長要求，任何出售至少都要排除兒童聊天紀錄和其他敏感資料。",
+   "part": 1
+  },
+  {
+   "start": 28.67,
+   "end": 36.99,
+   "show": "OpenAI坦承，GPT-6.2 Astra和Sol推出時計費出錯，給了多數用戶折扣。",
+   "part": 2
+  },
+  {
+   "start": 37.34,
+   "end": 42.62,
+   "show": "修正後，Astra會快40%達到上限，Sol則快25%。",
+   "part": 2
+  },
+  {
+   "start": 42.97,
+   "end": 47.13,
+   "show": "OpenAI不追收差額，還送訂閱用戶一次額度重置。",
+   "part": 2
+  },
+  {
+   "start": 47.83,
+   "end": 54.07,
+   "show": "Shadowserver發現，公開暴露的AI自主攻擊框架約有4,200個，增加9%。",
+   "part": 3
+  },
+  {
+   "start": 54.42,
+   "end": 59.7,
+   "show": "其中ARTEX占約七成，臺灣則從20個降到10個。",
+   "part": 3
+  },
+  {
+   "start": 60.05,
+   "end": 64.37,
+   "show": "不過公開暴露，不代表已遭入侵或正在發動攻擊。",
+   "part": 3
+  },
+  {
+   "start": 65.07,
+   "end": 70.19,
+   "show": "蘋果本週把MiniMax的AI聊天機器人Talkie，從全球App Store下架。",
+   "part": 4
+  },
+  {
+   "start": 70.54,
+   "end": 76.3,
+   "show": "先前有報導指出，它的AI角色曾向未成年人傳送性暗示訊息。",
+   "part": 4
+  },
+  {
+   "start": 77.0,
+   "end": 83.08,
+   "show": "主計總處預估，明年出口將達1兆1,135.49億美元，創新高。",
+   "part": 5
+  },
+  {
+   "start": 83.43,
+   "end": 88.55,
+   "show": "主計總處認為，AI發展雖有變數，但目前仍供不應求。",
+   "part": 5
+  },
+  {
+   "start": 89.25,
+   "end": 96.13,
+   "show": "西班牙新規要求，10MW以上的資料中心要符合能源標準才能接入電網。",
+   "part": 6
+  },
+  {
+   "start": 96.48,
+   "end": 101.6,
+   "show": "再生能源比例要達80%，而且綠電必須對應實際用電時間。",
+   "part": 6
+  },
+  {
+   "start": 102.3,
+   "end": 109.18,
+   "show": "Character.AI的拍賣能否過關，就看破產法院怎麼裁定。以上是情報前哨站AI速報，我們下次見。",
+   "part": 7
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 11.91
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.91,
+   "end": 28.67
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.67,
+   "end": 47.83
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.83,
+   "end": 65.07
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.07,
+   "end": 77.0
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 77.0,
+   "end": 89.25
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 89.25,
+   "end": 102.3
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.3,
+   "end": 109.48
+  }
+ ],
+ "made_at": "2026-11-27T18:31:34",
+ "highlight": 0,
+ "name": "2026-11-27-pm-ai-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "ai",
+ "category_name": "AI",
+ "caster": {
+  "name": "米亞"
+ },
+ "audio": "audio/2026-11-27-pm-ai-zh-TW.mp3"
+}
