@@ -1,0 +1,370 @@
+{
+ "title": "RubyGems修補可執行程式碼的重大漏洞",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安軟體開發速報，我是里歐。",
+   "show": "這裡是情報前哨站，早安軟體開發速報，我是里歐。"
+  },
+  {
+   "say": "只要一把能上傳套件的 A P I 金鑰，就可能在 RubyGems 的套件庫上執行程式碼，我們先從這個漏洞說起。",
+   "show": "只要一把能上傳套件的 API 金鑰，就可能在 RubyGems 的套件庫上執行程式碼，我們先從這個漏洞說起。"
+  }
+ ],
+ "news": [
+  {
+   "label": "RubyGems重大漏洞已修補",
+   "points": [
+    "上傳中繼資料可夾帶正規表示式",
+    "本機測試達成遠端執行程式碼",
+    "套件使用者不需處理"
+   ],
+   "details": [
+    "任何持有可上傳 API 金鑰的帳號，都能把攻擊者控制的正規表示式塞進套件上傳的中繼資料，而且不需要擁有該套件名稱。",
+    "維護團隊在本機測試中，把這個漏洞與 Ruby 正規表示式編譯器的記憶體損壞錯誤串連，達成遠端執行程式碼，漏洞編號 GHSA-7h7w-m82c-x2xg，CVSS 評分 9.0，沒有分配 CVE。",
+    "官方檢查了 10 月 5 日到 11 月 4 日發布的 29,100 個套件，沒有找到被利用的直接證據；自架 RubyGems.org 的業者要更新，Ruby 本身的漏洞則已在 4.0.10、3.4.13 和 3.3.14 修正。"
+   ],
+   "lines": [
+    {
+     "say": "RubyGems 點 org 修補了一個 C V S S 九點零分的重大漏洞。",
+     "show": "RubyGems.org 修補了一個 CVSS 9.0 分的重大漏洞。"
+    },
+    {
+     "say": "維護團隊在本機測試中，已經能串連其他錯誤做到遠端執行程式碼。",
+     "show": "維護團隊在本機測試中，已經能串連其他錯誤做到遠端執行程式碼。"
+    },
+    {
+     "say": "一般套件使用者不用動作，Ruby 應用程式則要升級到修正版。",
+     "show": "一般套件使用者不用動作，Ruby 應用程式則要升級到修正版。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+    "site": "The Hacker News",
+    "description": "RubyGems.org fixes a critical gem upload flaw chained with a Ruby memory corruption bug to demonstrate code execution in local testing.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1700-nu-rw-lo-l85-e365/rubygems.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "CyberStrikeAI下架",
+   "points": [
+    "遭駭客用來自動化攻擊",
+    "已從GitHub永久移除",
+    "其他分支仍可取得"
+   ],
+   "details": [
+    "中國資安公司 ThreatBook 在 2026 年 9 月底收購這套開源 AI 滲透測試平台，因遭威脅行為者濫用而立即停止提供。",
+    "ThreatBook 表示，平台與相關專案已從 GitHub 等開源社群永久移除，移除前有超過 1,300 個分支與 7,400 顆星。",
+    "其他獨立分支仍然可以取得，ThreatBook 提醒使用者要留意其他地方出現的分支，並質疑它們的安全性。"
+   ],
+   "lines": [
+    {
+     "say": "ThreatBook 宣布停止開源 A I 滲透測試平台 CyberStrikeAI。",
+     "show": "ThreatBook 宣布停止開源 AI 滲透測試平台 CyberStrikeAI。"
+    },
+    {
+     "say": "原因是這套工具被駭客拿來自動化入侵。",
+     "show": "原因是這套工具被駭客拿來自動化入侵。"
+    },
+    {
+     "say": "專案已從 GitHub 移除，但其他獨立分支還在流通。",
+     "show": "專案已從 GitHub 移除，但其他獨立分支還在流通。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+    "site": "The Hacker News",
+    "description": "ThreatBook has discontinued CyberStrikeAI after attackers abused the AI penetration testing tool, though independent forks remain accessible.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1700-nu-rw-lo-l85-e365/CyberStrikeAI.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "Workflow SDK 5.8",
+   "points": [
+    "導入推測執行機制",
+    "步驟間延遲降至7毫秒",
+    "步驟須具備冪等性"
+   ],
+   "details": [
+    "Vercel 重新設計工作流程執行引擎，前一步驟完成後不必等執行紀錄寫入，就能直接用結果繼續執行，紀錄改在背景寫入。",
+    "與 5.2.0 版相比，步驟間延遲的第 75 百分位數從 85 毫秒降到 7 毫秒；平行執行 256 個步驟時，額外耗時從 13.5 秒降到 2.5 秒。",
+    "像寄送電子郵件這類難以確保冪等性的操作，開發者可以把最大重試次數設為 0，停用推測執行。"
+   ],
+   "lines": [
+    {
+     "say": "Vercel 推出 Workflow S D K 五點八版，重新打造執行引擎。",
+     "show": "Vercel 推出 Workflow SDK 5.8 版，重新打造執行引擎。"
+    },
+    {
+     "say": "步驟間延遲從八十五毫秒降到七毫秒，降幅約百分之九十二。",
+     "show": "步驟間延遲從 85 毫秒降到 7 毫秒，降幅約 92%。"
+    },
+    {
+     "say": "升級後新啟動的工作流程會預設使用新引擎。",
+     "show": "升級後新啟動的工作流程會預設使用新引擎。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180903",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180903",
+    "title": "Vercel Workflow SDK 5.8重建工作流程引擎，步驟間延遲縮短至7毫秒",
+    "site": "iThome",
+    "description": "Vercel Workflow SDK 5.8讓可安全重試的任務提前執行，減少等待執行紀錄寫入的時間，官方測試顯示，步驟間延遲降低92%，AI代理5輪執行的額外耗時也降低70%",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_248_-_workflow_is_10x_faster_again_-_v_-_vercel.com_.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "Rust寫的NVIDIA驅動",
+   "points": [
+    "開源無塵室實作",
+    "可直接取代原廠驅動",
+    "解除軟體人為限制"
+   ],
+   "details": [
+    "nvdriver 是用 Rust 撰寫的開源 Linux 核心驅動程式，以無塵室方式開發，支援 NVIDIA GPU。",
+    "它能搭配未修改的 NVIDIA 使用者空間軟體運作，例如 CUDA、PyTorch 和 nvidia-smi，支援範圍從 Maxwell 到 Blackwell 與 Rubin。",
+    "專案表示不重現原廠封閉驅動的人為軟體鎖，在 Tesla V100 上還能把記憶體頻寬提高 26.2%。"
+   ],
+   "lines": [
+    {
+     "say": "開源專案 nvdriver 用 Rust 寫出 NVIDIA G P U 的 Linux 核心驅動。",
+     "show": "開源專案 nvdriver 用 Rust 寫出 NVIDIA GPU 的 Linux 核心驅動。"
+    },
+    {
+     "say": "目標是直接取代原廠的封閉核心驅動，CUDA 等軟體不用修改。",
+     "show": "目標是直接取代原廠的封閉核心驅動，CUDA 等軟體不用修改。"
+    },
+    {
+     "say": "專案在八張 Tesla V 一百上，通過七十七項 CUDA 一致性檢查。",
+     "show": "專案在 8 張 Tesla V100 上，通過 77 項 CUDA 一致性檢查。"
+    }
+   ],
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "link": {
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "title": "GitHub - QuixiAI/nvdriver",
+    "site": "GitHub",
+    "description": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/68d0acf186e0f41c6642c028ffdd52b474aedc9ba769acb0fddbedb04ebbdbc9/QuixiAI/nvdriver",
+    "icon": "https://github.githubassets.com/favicons/favicon.png"
+   }
+  },
+  {
+   "label": "FujiKit開源相機工具",
+   "points": [
+    "富士X系列協定文件",
+    "可備份寫入自訂底片模擬",
+    "寫入前一律先備份"
+   ],
+   "details": [
+    "FujiKit 提供 Swift SDK、macOS 命令列工具 fuji，以及富士 X 系列相機的通訊協定參考文件。",
+    "它能透過 USB 備份並寫入 C1 到 C7 的自訂底片模擬設定，也能不靠富士的 XApp，經相機 Wi-Fi 取回原尺寸照片。",
+    "專案在程式碼中強制寫入前先做新備份，照片也絕不會被修改或刪除，並採用 MIT 授權。"
+   ],
+   "lines": [
+    {
+     "say": "開源專案 FujiKit 推出富士 X 系列相機的 Swift S D K 和命令列工具。",
+     "show": "開源專案 FujiKit 推出富士 X 系列相機的 Swift SDK 和命令列工具。"
+    },
+    {
+     "say": "可以透過 U S B 備份和寫入自訂底片模擬設定。",
+     "show": "可以透過 USB 備份和寫入自訂底片模擬設定。"
+    },
+    {
+     "say": "專案也強調，每次寫入前都會先做一次新的備份。",
+     "show": "專案也強調，每次寫入前都會先做一次新的備份。"
+    }
+   ],
+   "url": "https://github.com/maam00/fujikit",
+   "link": {
+    "url": "https://github.com/maam00/fujikit",
+    "title": "GitHub - maam00/fujikit: Safe, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion)",
+    "site": "GitHub",
+    "description": "Safe, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion) - maam00/fujikit",
+    "image": "https://opengraph.githubassets.com/8db305de39640743c424cc391221b45f16b7785d75b3683d3484fdabac3a78c0/maam00/fujikit",
+    "icon": "https://github.githubassets.com/favicons/favicon.png"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "RubyGems 官方坦言，較早的利用嘗試還無法排除，後續調查值得留意，以上是情報前哨站軟體開發速報，我們下次見。",
+   "show": "RubyGems 官方坦言，較早的利用嘗試還無法排除，後續調查值得留意，以上是情報前哨站軟體開發速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "lang": "zh-TW",
+ "seconds": 84.65,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.3,
+   "show": "這裡是情報前哨站，早安軟體開發速報，我是里歐。",
+   "part": 0
+  },
+  {
+   "start": 4.65,
+   "end": 11.21,
+   "show": "只要一把能上傳套件的 API 金鑰，就可能在 RubyGems 的套件庫上執行程式碼，我們先從這個漏洞說起。",
+   "part": 0
+  },
+  {
+   "start": 11.91,
+   "end": 16.07,
+   "show": "RubyGems.org 修補了一個 CVSS 9.0 分的重大漏洞。",
+   "part": 1
+  },
+  {
+   "start": 16.42,
+   "end": 21.54,
+   "show": "維護團隊在本機測試中，已經能串連其他錯誤做到遠端執行程式碼。",
+   "part": 1
+  },
+  {
+   "start": 21.89,
+   "end": 25.89,
+   "show": "一般套件使用者不用動作，Ruby 應用程式則要升級到修正版。",
+   "part": 1
+  },
+  {
+   "start": 26.59,
+   "end": 29.95,
+   "show": "ThreatBook 宣布停止開源 AI 滲透測試平台 CyberStrikeAI。",
+   "part": 2
+  },
+  {
+   "start": 30.3,
+   "end": 33.34,
+   "show": "原因是這套工具被駭客拿來自動化入侵。",
+   "part": 2
+  },
+  {
+   "start": 33.69,
+   "end": 37.21,
+   "show": "專案已從 GitHub 移除，但其他獨立分支還在流通。",
+   "part": 2
+  },
+  {
+   "start": 37.91,
+   "end": 41.59,
+   "show": "Vercel 推出 Workflow SDK 5.8 版，重新打造執行引擎。",
+   "part": 3
+  },
+  {
+   "start": 41.94,
+   "end": 45.78,
+   "show": "步驟間延遲從 85 毫秒降到 7 毫秒，降幅約 92%。",
+   "part": 3
+  },
+  {
+   "start": 46.13,
+   "end": 49.17,
+   "show": "升級後新啟動的工作流程會預設使用新引擎。",
+   "part": 3
+  },
+  {
+   "start": 49.87,
+   "end": 54.03,
+   "show": "開源專案 nvdriver 用 Rust 寫出 NVIDIA GPU 的 Linux 核心驅動。",
+   "part": 4
+  },
+  {
+   "start": 54.38,
+   "end": 58.7,
+   "show": "目標是直接取代原廠的封閉核心驅動，CUDA 等軟體不用修改。",
+   "part": 4
+  },
+  {
+   "start": 59.05,
+   "end": 63.05,
+   "show": "專案在 8 張 Tesla V100 上，通過 77 項 CUDA 一致性檢查。",
+   "part": 4
+  },
+  {
+   "start": 63.75,
+   "end": 68.55,
+   "show": "開源專案 FujiKit 推出富士 X 系列相機的 Swift SDK 和命令列工具。",
+   "part": 5
+  },
+  {
+   "start": 68.9,
+   "end": 72.1,
+   "show": "可以透過 USB 備份和寫入自訂底片模擬設定。",
+   "part": 5
+  },
+  {
+   "start": 72.45,
+   "end": 75.49,
+   "show": "專案也強調，每次寫入前都會先做一次新的備份。",
+   "part": 5
+  },
+  {
+   "start": 76.19,
+   "end": 84.35,
+   "show": "RubyGems 官方坦言，較早的利用嘗試還無法排除，後續調查值得留意，以上是情報前哨站軟體開發速報，我們下次見。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 11.91
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.91,
+   "end": 26.59
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.59,
+   "end": 37.91
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 37.91,
+   "end": 49.87
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 49.87,
+   "end": 63.75
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 63.75,
+   "end": 76.19
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 76.19,
+   "end": 84.65
+  }
+ ],
+ "made_at": "2026-12-01T08:13:43",
+ "highlight": 0,
+ "name": "2026-12-01-am-software-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "software",
+ "category_name": "軟體開發",
+ "caster": {
+  "name": "里歐"
+ },
+ "audio": "audio/2026-12-01-am-software-zh-TW.mp3"
+}

@@ -1,0 +1,250 @@
+{
+ "title": "Weight2Shell：同權重不同硬體藏後門",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。"
+  },
+  {
+   "say": "同一句提示，在 MacBook 上讓 A I 打開了計算機，在雲端伺服器上卻只是禮貌地打招呼。",
+   "show": "同一句提示，在 MacBook 上讓 AI 打開了計算機，在雲端伺服器上卻只是禮貌地打招呼。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Weight2Shell攻擊手法",
+   "points": [
+    "相同權重行為不同",
+    "源自浮點數運算差異",
+    "建議在部署環境稽核"
+   ],
+   "details": [
+    "CertiK 揭露的 Weight2Shell，讓兩台執行同一個 AI 模型、載入相同權重的機器產生不同行為。",
+    "差異來自硬體與軟體處理次正規數的方式不同，例如把 2 的負 130 次方乘以 2，在 Apple Mac 上結果是零，在雲端伺服器上則是 2 的負 129 次方。",
+    "CertiK 建議企業在模型實際執行的環境中做行為稽核，並在推論環境變動時重新檢查。"
+   ],
+   "lines": [
+    {
+     "say": "CertiK 揭露 Weight2Shell 手法，讓相同權重在不同硬體上表現不同。",
+     "show": "CertiK 揭露 Weight2Shell 手法，讓相同權重在不同硬體上表現不同。"
+    },
+    {
+     "say": "供應商可以訓練出在審查環境沉睡、部署後才啟動的後門。",
+     "show": "供應商可以訓練出在審查環境沉睡、部署後才啟動的後門。"
+    },
+    {
+     "say": "檔案雜湊相符，只能證明測試的是同一份權重。",
+     "show": "檔案雜湊相符，只能證明測試的是同一份權重。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "site": "The Hacker News",
+    "description": "CertiK demonstrates Weight2Shell, an AI backdoor technique that uses floating-point differences to trigger hardware-specific agent tool calls.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1700-nu-rw-lo-l85-e365/ai-models.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "GreedyRat劫持電視盒",
+   "points": [
+    "盜賣家用網路頻寬",
+    "每日活躍超過十萬節點",
+    "可檢查MAC位址前綴"
+   ],
+   "details": [
+    "奇安信旗下的 XLab 指出，GreedyRat 多年來劫持便宜的 Android 電視盒，一台受感染的盒子會在背景執行 6 到 8 個頻寬分享程式。",
+    "研究人員保守估計每日活躍節點超過 10 萬個，營運者每月收入約 50 萬人民幣。",
+    "受感染的 MAC 位址有 83.4% 落在四組前綴，XLab 建議使用者檢查自己的盒子，並把不明原因的當機視為警訊。"
+   ],
+   "lines": [
+    {
+     "say": "殭屍網路 GreedyRat 劫持 Android 電視盒，偷偷轉賣使用者的網路頻寬。",
+     "show": "殭屍網路 GreedyRat 劫持 Android 電視盒，偷偷轉賣使用者的網路頻寬。"
+    },
+    {
+     "say": "研究人員估計，營運者每月可賺進約五十萬人民幣。",
+     "show": "研究人員估計，營運者每月可賺進約 50 萬人民幣。"
+    },
+    {
+     "say": "有些盒子甚至在插上電源之前，就已經被感染了。",
+     "show": "有些盒子甚至在插上電源之前，就已經被感染了。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "site": "The Hacker News",
+    "description": "GreedyRat hijacks Android TV boxes to sell residential bandwidth, with researchers estimating more than 100,000 daily active nodes.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1700-nu-rw-lo-l85-e365/android-botnet.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "本週資安回顧",
+   "points": [
+    "Drupal漏洞遭積極利用",
+    "1Password發生資料外洩",
+    "Hex遭利用執行指令"
+   ],
+   "details": [
+    "Drupal 核心的高度重大漏洞 CVE-2026-136716 已遭實際利用，CVSS 評分 9.8，已保護好安裝程式 install.php 的網站不受影響。",
+    "1Password 揭露後端系統遭入侵，部分客戶資訊被未經授權存取，但密碼庫內容與帳號復原金鑰都沒有被存取。",
+    "Elixir 與 Erlang 的套件管理工具 Hex 表示，攻擊者在 11 月 23 日利用 CVSS 10.0 的漏洞執行任意指令，官方在 20 分鐘內阻擋流量並部署修補。"
+   ],
+   "lines": [
+    {
+     "say": "本週回顧中，Drupal 核心有一個 C V S S 九點八分的漏洞正遭到利用。",
+     "show": "本週回顧中，Drupal 核心有一個 CVSS 9.8 分的漏洞正遭到利用。"
+    },
+    {
+     "say": "1Password 也揭露資料外洩，不過客戶的密碼庫內容沒有被存取。",
+     "show": "1Password 也揭露資料外洩，不過客戶的密碼庫內容沒有被存取。"
+    },
+    {
+     "say": "套件管理工具 Hex 則在二十分鐘內擋下攻擊並完成修補。",
+     "show": "套件管理工具 Hex 則在 20 分鐘內擋下攻擊並完成修補。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "site": "The Hacker News",
+    "description": "This week's cybersecurity recap covers the 1Password breach, iPhone attacks, Drupal exploits, AI-assisted ransomware, GitHub poisoning, and encryption",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1700-nu-rw-lo-l85-e365/rr.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "GreedyRat 的核心網域雖已被接管，但攻擊者仍可透過韌體更新管道隨時奪回控制，後續動向值得留意，以上是情報前哨站資安速報，我們下次見。",
+   "show": "GreedyRat 的核心網域雖已被接管，但攻擊者仍可透過韌體更新管道隨時奪回控制，後續動向值得留意，以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "lang": "zh-TW",
+ "seconds": 80.41,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 12.65,
+   "show": "同一句提示，在 MacBook 上讓 AI 打開了計算機，在雲端伺服器上卻只是禮貌地打招呼。",
+   "part": 0
+  },
+  {
+   "start": 13.35,
+   "end": 19.11,
+   "show": "CertiK 揭露 Weight2Shell 手法，讓相同權重在不同硬體上表現不同。",
+   "part": 1
+  },
+  {
+   "start": 19.46,
+   "end": 25.22,
+   "show": "供應商可以訓練出在審查環境沉睡、部署後才啟動的後門。",
+   "part": 1
+  },
+  {
+   "start": 25.57,
+   "end": 30.05,
+   "show": "檔案雜湊相符，只能證明測試的是同一份權重。",
+   "part": 1
+  },
+  {
+   "start": 30.75,
+   "end": 39.07,
+   "show": "殭屍網路 GreedyRat 劫持 Android 電視盒，偷偷轉賣使用者的網路頻寬。",
+   "part": 2
+  },
+  {
+   "start": 39.42,
+   "end": 44.06,
+   "show": "研究人員估計，營運者每月可賺進約 50 萬人民幣。",
+   "part": 2
+  },
+  {
+   "start": 44.41,
+   "end": 48.89,
+   "show": "有些盒子甚至在插上電源之前，就已經被感染了。",
+   "part": 2
+  },
+  {
+   "start": 49.59,
+   "end": 55.83,
+   "show": "本週回顧中，Drupal 核心有一個 CVSS 9.8 分的漏洞正遭到利用。",
+   "part": 3
+  },
+  {
+   "start": 56.18,
+   "end": 61.14,
+   "show": "1Password 也揭露資料外洩，不過客戶的密碼庫內容沒有被存取。",
+   "part": 3
+  },
+  {
+   "start": 61.49,
+   "end": 66.45,
+   "show": "套件管理工具 Hex 則在 20 分鐘內擋下攻擊並完成修補。",
+   "part": 3
+  },
+  {
+   "start": 67.15,
+   "end": 80.11,
+   "show": "GreedyRat 的核心網域雖已被接管，但攻擊者仍可透過韌體更新管道隨時奪回控制，後續動向值得留意，以上是情報前哨站資安速報，我們下次見。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 13.35
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.35,
+   "end": 30.75
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.75,
+   "end": 49.59
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.59,
+   "end": 67.15
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 67.15,
+   "end": 80.41
+  }
+ ],
+ "made_at": "2026-12-01T08:13:45",
+ "highlight": 0,
+ "name": "2026-12-01-am-security-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-12-01-am-security-zh-TW.mp3"
+}

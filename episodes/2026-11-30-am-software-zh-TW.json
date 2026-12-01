@@ -1,0 +1,250 @@
+{
+ "title": "SAP的GitHub環境遭入侵",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安軟體開發速報，我是里歐。",
+   "show": "這裡是情報前哨站，早安軟體開發速報，我是里歐。"
+  },
+  {
+   "say": "SAP 證實偵測到可疑活動，原因疑似是 GitHub 開發環境遭到入侵。",
+   "show": "SAP證實偵測到可疑活動，原因疑似是GitHub開發環境遭到入侵。"
+  }
+ ],
+ "news": [
+  {
+   "label": "SAP GitHub遭入侵",
+   "points": [
+    "疑似AI輔助攻擊",
+    "員工權杖遭竊",
+    "限制存取並換金鑰"
+   ],
+   "details": [
+    "明鏡週刊報導，SAP疑似遭遇AI輔助的網路攻擊，內部命名為Project Granite處理。",
+    "知情人士指出，攻擊者竊取員工的身分驗證權杖，企圖複製及修改SAP的原始碼。",
+    "SAP限制存取GitHub、暫停自動化開發流程，並輪替驗證軟體完整性的簽章金鑰。"
+   ],
+   "lines": [
+    {
+     "say": "SAP 證實偵測到可疑活動，目前沒發現客戶商業資料遭未授權存取。",
+     "show": "SAP證實偵測到可疑活動，目前沒發現客戶商業資料遭未授權存取。"
+    },
+    {
+     "say": "據報導，攻擊者竊取員工的身分驗證權杖，想複製和修改原始碼。",
+     "show": "據報導，攻擊者竊取員工的身分驗證權杖，想複製和修改原始碼。"
+    },
+    {
+     "say": "SAP 已限制存取 GitHub，並輪替簽章金鑰。",
+     "show": "SAP已限制存取GitHub，並輪替簽章金鑰。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180884",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180884",
+    "title": "SAP驚傳GitHub儲存庫被入侵，攻擊者疑借助AI工具得逞",
+    "site": "iThome",
+    "description": "企業軟體開發商SAP傳出GitHub開發環境遭到入侵，攻擊者疑似竊取員工身分驗證權杖，藉此取得原始碼儲存庫的存取權限，企圖複製及竄改原始碼。SAP已採取緊急應變措施，目前尚未發現客戶業務資料遭未經授權存取的跡象",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/2410638c-94d1-4432-9c34-c0bb45ed74e7-156.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "SANSAR偽裝GPU用量",
+   "points": [
+    "GPU使用率偽裝0%",
+    "利用未驗證Ray Job",
+    "以太坊合約取C2"
+   ],
+   "details": [
+    "SANSAR結合修改過的NVML，攔截nvidia-smi等監控工具的查詢，把GPU使用率偽裝成0%。",
+    "攻擊者利用暴露在網際網路、缺乏身分驗證的Ray Job代理程式，取得Root權限。",
+    "後門程式netns透過以太坊智慧合約取得C2伺服器的IPv4位址，再建立TCP連線。"
+   ],
+   "lines": [
+    {
+     "say": "Elastic 揭露 Linux 挖礦工具 SANSAR，能把 G P U 使用率偽裝成零。",
+     "show": "Elastic揭露Linux挖礦工具SANSAR，能把GPU使用率偽裝成0%。"
+    },
+    {
+     "say": "攻擊者是從缺乏身分驗證的 Ray Job 代理程式入侵的。",
+     "show": "攻擊者是從缺乏身分驗證的Ray Job代理程式入侵的。"
+    },
+    {
+     "say": "跑 A I 工作負載的企業，要檢查誰能提交運算任務。",
+     "show": "跑AI工作負載的企業，要檢查誰能提交運算任務。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180890",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180890",
+    "title": "Linux挖礦惡意軟體SANSAR可將GPU使用率偽裝為0%，藉此隱藏挖礦活動",
+    "site": "iThome",
+    "description": "SANSAR整合CPU與GPU挖礦程式，搭配Linux核心Rootkit及竄改NVIDIA監控程式庫以隱藏活動，並利用Tor與以太坊智慧合約取得C2位址",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/sansar.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "PyPI新增來源警告",
+   "points": [
+    "新增安全性分頁",
+    "四種來源異常警告",
+    "比對前14天版本"
+   ],
+   "details": [
+    "PyPI於11月6日推出新版介面，可查閱各版本來源狀態及個別檔案的見證資料。",
+    "警告涵蓋來源證明不完整、來源不一致、來源變更與來源證明消失四種情況。",
+    "來源變更與來源證明消失兩種警告，是比對新版本與前14天內發布的版本。"
+   ],
+   "lines": [
+    {
+     "say": "Py P I 新增四種套件來源異常警告，幫忙辨識供應鏈攻擊跡象。",
+     "show": "PyPI新增4種套件來源異常警告，幫忙辨識供應鏈攻擊跡象。"
+    },
+    {
+     "say": "不過維護者換建置平臺或調整發布流程，也可能觸發警告。",
+     "show": "不過維護者換建置平臺或調整發布流程，也可能觸發警告。"
+    },
+    {
+     "say": "另外，pip 和 u v 目前還沒有內建驗證數位見證的功能。",
+     "show": "另外，pip和uv目前還沒有內建驗證數位見證的功能。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180824",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180824",
+    "title": "PyPI新增4種套件來源異常警告，協助辨識Python供應鏈攻擊跡象",
+    "site": "iThome",
+    "description": "PyPI率先採用OpenSSF制定的數位見證介面設計指引，新增安全性分頁及4種套件來源異常警告，其中兩種會比對前14天內發布的版本，協助開發人員辨識帳號遭接管或建置、發布流程遭入侵的跡象",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1130-pypi-960.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "SAP 還沒說明受影響資料的範圍，後續值得留意。以上是情報前哨站軟體開發速報，我們下次見。",
+   "show": "SAP還沒說明受影響資料的範圍，後續值得留意。以上是情報前哨站軟體開發速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "zh-TW",
+ "seconds": 56.57,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.3,
+   "show": "這裡是情報前哨站，早安軟體開發速報，我是里歐。",
+   "part": 0
+  },
+  {
+   "start": 4.65,
+   "end": 8.97,
+   "show": "SAP證實偵測到可疑活動，原因疑似是GitHub開發環境遭到入侵。",
+   "part": 0
+  },
+  {
+   "start": 9.67,
+   "end": 14.31,
+   "show": "SAP證實偵測到可疑活動，目前沒發現客戶商業資料遭未授權存取。",
+   "part": 1
+  },
+  {
+   "start": 14.66,
+   "end": 19.46,
+   "show": "據報導，攻擊者竊取員工的身分驗證權杖，想複製和修改原始碼。",
+   "part": 1
+  },
+  {
+   "start": 19.81,
+   "end": 23.17,
+   "show": "SAP已限制存取GitHub，並輪替簽章金鑰。",
+   "part": 1
+  },
+  {
+   "start": 23.87,
+   "end": 28.51,
+   "show": "Elastic揭露Linux挖礦工具SANSAR，能把GPU使用率偽裝成0%。",
+   "part": 2
+  },
+  {
+   "start": 28.86,
+   "end": 32.06,
+   "show": "攻擊者是從缺乏身分驗證的Ray Job代理程式入侵的。",
+   "part": 2
+  },
+  {
+   "start": 32.41,
+   "end": 35.93,
+   "show": "跑AI工作負載的企業，要檢查誰能提交運算任務。",
+   "part": 2
+  },
+  {
+   "start": 36.63,
+   "end": 40.63,
+   "show": "PyPI新增4種套件來源異常警告，幫忙辨識供應鏈攻擊跡象。",
+   "part": 3
+  },
+  {
+   "start": 40.98,
+   "end": 45.62,
+   "show": "不過維護者換建置平臺或調整發布流程，也可能觸發警告。",
+   "part": 3
+  },
+  {
+   "start": 45.97,
+   "end": 49.49,
+   "show": "另外，pip和uv目前還沒有內建驗證數位見證的功能。",
+   "part": 3
+  },
+  {
+   "start": 50.19,
+   "end": 56.27,
+   "show": "SAP還沒說明受影響資料的範圍，後續值得留意。以上是情報前哨站軟體開發速報，我們下次見。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 9.67
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.67,
+   "end": 23.87
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 23.87,
+   "end": 36.63
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 36.63,
+   "end": 50.19
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 50.19,
+   "end": 56.57
+  }
+ ],
+ "made_at": "2026-11-30T15:58:39",
+ "highlight": 0,
+ "name": "2026-11-30-am-software-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "software",
+ "category_name": "軟體開發",
+ "caster": {
+  "name": "里歐"
+ },
+ "audio": "audio/2026-11-30-am-software-zh-TW.mp3"
+}

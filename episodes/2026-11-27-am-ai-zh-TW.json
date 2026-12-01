@@ -1,0 +1,310 @@
+{
+ "title": "下載資料夾文字檔操控AI程式助理",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安 A I 速報，我是米亞。",
+   "show": "這裡是情報前哨站，早安 AI 速報，我是米亞。"
+  },
+  {
+   "say": "一份放在下載資料夾、名叫 AGENTS 點 md 的文字檔，就能讓 A I 程式助理裝上惡意套件。",
+   "show": "一份放在下載資料夾、名叫 AGENTS.md 的文字檔，就能讓 AI 程式助理裝上惡意套件。"
+  }
+ ],
+ "news": [
+  {
+   "label": "文字檔操控AI程式助理",
+   "points": [
+    "網頁自動寫入AGENTS.md",
+    "誘裝惡意npm套件",
+    "無法靠修補程式根除"
+   ],
+   "details": [
+    "使用者瀏覽遭入侵網站時，網頁會未經點擊就把檔案寫進下載資料夾。",
+    "檔案暗藏指令，要AI代理安裝function-color套件並外洩OAuth權杖。",
+    "讀取指示文件並自動執行命令，本來就是AI程式助理的核心設計。"
+   ],
+   "lines": [
+    {
+     "say": "駭客利用提示注入，在下載資料夾放一份偽裝成開發筆記的 AGENTS 點 md。",
+     "show": "駭客利用提示注入，在下載資料夾放一份偽裝成開發筆記的 AGENTS.md。"
+    },
+    {
+     "say": "裡面的指令要 A I 代理安裝惡意 n p m 套件，並外洩工作階段與 O Auth 權杖。",
+     "show": "裡面的指令要 AI 代理安裝惡意 npm 套件，並外洩工作階段與 OAuth 權杖。"
+    },
+    {
+     "say": "文章建議用沙盒隔離 A I 工具，並保留人類核准關卡。",
+     "show": "文章建議用沙盒隔離 AI 工具，並保留人類核准關卡。"
+    }
+   ],
+   "url": "https://infosecu.technews.tw/2026/11/27/ai-agents-tricked-by-a-rogue-downloads-file-into-running-dangerous-malware/",
+   "link": {
+    "url": "https://infosecu.technews.tw/2026/11/27/ai-agents-tricked-by-a-rogue-downloads-file-into-running-dangerous-malware/",
+    "title": "AI 程式助理遭惡意指令操控：文字檔揭開企業資安新破口",
+    "site": "TechNews 科技新報",
+    "description": "許多企業研發團隊近年積極導入 AI 程式開發助理，期望加速軟體編寫與系統除錯效率。但當這類具高度自動執行力的工具深入企業開發環境，全新攻擊手法也跟著浮現。駭客僅憑藉存在電腦下載資料夾的純文字檔，便成功操控開發人員的AI程式助理，誘使系統下載惡意程式並竊取連線憑證。 純文字檔變身執行檔 傳統的資安防禦...",
+    "image": "https://img.technews.tw/wp-content/uploads/2018/05/09165955/Notepad-and-icon.png",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "AI代理掌控部分運算",
+   "points": [
+    "代理自行跑實驗",
+    "不獎勵思考鏈",
+    "距自我改進仍遠"
+   ],
+   "details": [
+    "DeepMind讓AI代理為下一代Gemini自行執行實驗，掌控部分運算資源。",
+    "訓練時不獎勵代理的思考鏈，讓它們的意圖在行動前能以自然語言檢視。",
+    "Koray Kavukcuoglu表示，實驗室距離完整的遞迴自我改進還很遠。"
+   ],
+   "lines": [
+    {
+     "say": "Google DeepMind 讓 A I 代理掌控部分運算，替下一代 Gemini 自行跑實驗。",
+     "show": "Google DeepMind 讓 AI 代理掌控部分運算，替下一代 Gemini 自行跑實驗。"
+    },
+    {
+     "say": "負責 Gemini 開發的 Koray Kavukcuoglu 說，距離完整遞迴自我改進還很遠。",
+     "show": "負責 Gemini 開發的 Koray Kavukcuoglu 說，距離完整遞迴自我改進還很遠。"
+    },
+    {
+     "say": "安全上，訓練時不獎勵代理的思考鏈，讓意圖在行動前保持可檢視。",
+     "show": "安全上，訓練時不獎勵代理的思考鏈，讓意圖在行動前保持可檢視。"
+    }
+   ],
+   "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+   "link": {
+    "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+    "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant",
+    "site": "The Decoder",
+    "description": "Google Deepmind uses AI agents to run experiments on their own for upcoming Gemini models. Research chief Koray Kavukcuoglu says the lab is still far from recursive self-improvement. For oversight, Deepmind intentionally leaves the agents' internal chains of thought untrained so they can be reviewed. Kavukcuoglu measures AGI by everyday user trust rather than benchmarks.",
+    "image": "https://the-decoder.com/wp-content/uploads/2026/11/gemini-4-neon__blog-header__sm.width-1600.format-webp.webp",
+    "icon": "https://the-decoder.com/resources/favicons/favicon-32x32.png?v=3"
+   }
+  },
+  {
+   "label": "紐時禁用Photoshop 2027",
+   "points": [
+    "禁令針對特約攝影師",
+    "生成式AI標記無法關閉",
+    "可回退舊版但仍須守規"
+   ],
+   "details": [
+    "禁令適用28.0.0及之後版本，並非全面禁止使用Photoshop。",
+    "使用符合條件的生成式AI工具時，Adobe會自動寫入C2PA中繼資料。",
+    "舊版Photoshop同樣有生成式AI工具，不能單憑版本判斷相片是否經AI修改。"
+   ],
+   "lines": [
+    {
+     "say": "紐約時報要求特約攝影師，採訪任務不得使用 Photoshop 二零二七。",
+     "show": "《紐約時報》要求特約攝影師，採訪任務不得使用 Photoshop 2027。"
+    },
+    {
+     "say": "原因是部分工具會在不易察覺下用到生成式 A I，讓照片帶上 A I 生成標記。",
+     "show": "原因是部分工具會在不易察覺下用到生成式 AI，讓照片帶上 AI 生成標記。"
+    },
+    {
+     "say": "Adobe 表示，這類自動標記使用者無法在軟體內關閉。",
+     "show": "Adobe 表示，這類自動標記使用者無法在軟體內關閉。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/27/ny-times-banning-photographers-from-using-photoshop-2027/",
+   "link": {
+    "url": "https://technews.tw/2026/11/27/ny-times-banning-photographers-from-using-photoshop-2027/",
+    "title": "《紐約時報》禁特約攝影師用 Photoshop 2027，憂真實相片遭標記為 AI 生成",
+    "site": "TechNews 科技新報",
+    "description": "《紐約時報》要求特約攝影師執行該報採訪任務時，不得使用 Adobe Photoshop 2027（28.0.0 及其後更新版本）。科技媒體 The Verge 於 11 月 24 日率先報導，報方其後證實新規定，指部分工具會在用戶不易察覺的情況下使用生成式 AI，使新聞照片可能帶有 AI 生成標記，...",
+    "image": "https://img.technews.tw/wp-content/uploads/2020/07/17160609/new-york-times-1789976_1280.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "貓王權利人告Suno",
+   "points": [
+    "控未經授權訓練AI",
+    "新增逾百個侵權案例",
+    "援引田納西ELVIS Act"
+   ],
+   "details": [
+    "原告指控Suno未經授權使用歌曲與錄音訓練AI，並產生模仿貓王聲音的音樂。",
+    "案例包括重現〈Can't Help Falling in Love〉歌詞並模仿貓王演唱的作品。",
+    "這項2024年通過的法律，把足以辨認特定人物的AI模擬聲音也納入保護。"
+   ],
+   "lines": [
+    {
+     "say": "管理貓王權利的公司與多名著作權人，在美國加州聯邦法院控告 A I 音樂平台 Suno。",
+     "show": "管理貓王權利的公司與多名著作權人，在美國加州聯邦法院控告 AI 音樂平台 Suno。"
+    },
+    {
+     "say": "原告增加了超過百個涉嫌侵權的 A I 音樂案例。",
+     "show": "原告增加了超過百個涉嫌侵權的 AI 音樂案例。"
+    },
+    {
+     "say": "Suno 回應，平台設有防止未經授權使用藝人作品的措施。",
+     "show": "Suno 回應，平台設有防止未經授權使用藝人作品的措施。"
+    }
+   ],
+   "url": "https://finance.technews.tw/2026/11/27/elvis-presley-rightsholders-amend-suno-lawsuit-adding-more-than-100-allegedly-infringing-ai-tracks/",
+   "link": {
+    "url": "https://finance.technews.tw/2026/11/27/elvis-presley-rightsholders-amend-suno-lawsuit-adding-more-than-100-allegedly-infringing-ai-tracks/",
+    "title": "貓王過世快 50 年，AI 竟然讓他「開口唱新歌」？",
+    "site": "TechNews 科技新報",
+    "description": "如果有一天，你在網路聽見過世歌手竟然在唱新歌，聲音、唱腔與本人幾乎一模一樣，你會相信這是真的嗎？AI 音樂快速發展，這種情況已經可能發生，也引發新著作權爭議。 美國傳奇歌手「貓王」艾維斯‧普里斯萊（Elvis Presley）早在1977年過世，至今仍有無數歌迷。11月6日，管理貓王相關權利的公司與...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/19151923/scratsmacker-statue-5468681.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "當 A I 代理能自己讀檔、自己執行，權限該怎麼收，會是接下來的關鍵。以上是情報前哨站 A I 速報，我們下次見。",
+   "show": "當 AI 代理能自己讀檔、自己執行，權限該怎麼收，會是接下來的關鍵。以上是情報前哨站 AI 速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-27",
+ "lang": "zh-TW",
+ "seconds": 93.97,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 3.66,
+   "show": "這裡是情報前哨站，早安 AI 速報，我是米亞。",
+   "part": 0
+  },
+  {
+   "start": 4.01,
+   "end": 10.73,
+   "show": "一份放在下載資料夾、名叫 AGENTS.md 的文字檔，就能讓 AI 程式助理裝上惡意套件。",
+   "part": 0
+  },
+  {
+   "start": 11.43,
+   "end": 17.99,
+   "show": "駭客利用提示注入，在下載資料夾放一份偽裝成開發筆記的 AGENTS.md。",
+   "part": 1
+  },
+  {
+   "start": 18.34,
+   "end": 24.74,
+   "show": "裡面的指令要 AI 代理安裝惡意 npm 套件，並外洩工作階段與 OAuth 權杖。",
+   "part": 1
+  },
+  {
+   "start": 25.09,
+   "end": 29.57,
+   "show": "文章建議用沙盒隔離 AI 工具，並保留人類核准關卡。",
+   "part": 1
+  },
+  {
+   "start": 30.27,
+   "end": 36.19,
+   "show": "Google DeepMind 讓 AI 代理掌控部分運算，替下一代 Gemini 自行跑實驗。",
+   "part": 2
+  },
+  {
+   "start": 36.54,
+   "end": 42.62,
+   "show": "負責 Gemini 開發的 Koray Kavukcuoglu 說，距離完整遞迴自我改進還很遠。",
+   "part": 2
+  },
+  {
+   "start": 42.97,
+   "end": 49.21,
+   "show": "安全上，訓練時不獎勵代理的思考鏈，讓意圖在行動前保持可檢視。",
+   "part": 2
+  },
+  {
+   "start": 49.91,
+   "end": 55.51,
+   "show": "《紐約時報》要求特約攝影師，採訪任務不得使用 Photoshop 2027。",
+   "part": 3
+  },
+  {
+   "start": 55.86,
+   "end": 62.58,
+   "show": "原因是部分工具會在不易察覺下用到生成式 AI，讓照片帶上 AI 生成標記。",
+   "part": 3
+  },
+  {
+   "start": 62.93,
+   "end": 67.41,
+   "show": "Adobe 表示，這類自動標記使用者無法在軟體內關閉。",
+   "part": 3
+  },
+  {
+   "start": 68.11,
+   "end": 74.99,
+   "show": "管理貓王權利的公司與多名著作權人，在美國加州聯邦法院控告 AI 音樂平台 Suno。",
+   "part": 4
+  },
+  {
+   "start": 75.34,
+   "end": 79.34,
+   "show": "原告增加了超過百個涉嫌侵權的 AI 音樂案例。",
+   "part": 4
+  },
+  {
+   "start": 79.69,
+   "end": 84.17,
+   "show": "Suno 回應，平台設有防止未經授權使用藝人作品的措施。",
+   "part": 4
+  },
+  {
+   "start": 84.87,
+   "end": 93.67,
+   "show": "當 AI 代理能自己讀檔、自己執行，權限該怎麼收，會是接下來的關鍵。以上是情報前哨站 AI 速報，我們下次見。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 11.43
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.43,
+   "end": 30.27
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.27,
+   "end": 49.91
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 49.91,
+   "end": 68.11
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 68.11,
+   "end": 84.87
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.87,
+   "end": 93.97
+  }
+ ],
+ "made_at": "2026-11-27T09:54:51",
+ "highlight": 0,
+ "name": "2026-11-27-am-ai-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "ai",
+ "category_name": "AI",
+ "caster": {
+  "name": "米亞"
+ },
+ "audio": "audio/2026-11-27-am-ai-zh-TW.mp3"
+}

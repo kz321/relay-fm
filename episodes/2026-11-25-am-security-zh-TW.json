@@ -1,0 +1,280 @@
+{
+ "title": "vCenter 再現 9.8 分驗證繞過",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早間資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，早間資安速報，我是艾琳。"
+  },
+  {
+   "say": "才修完一個遭零時差利用的驗證繞過漏洞沒幾天，VMware vCenter 又出現一個九點八分的同類漏洞。",
+   "show": "才修完一個遭零時差利用的驗證繞過漏洞沒幾天，VMware vCenter 又出現一個 9.8 分的同類漏洞。"
+  }
+ ],
+ "news": [
+  {
+   "label": "vCenter 又見重大漏洞",
+   "points": [
+    "CVSS 達 9.8 分",
+    "可繞過身分驗證",
+    "共修補 23 個漏洞"
+   ],
+   "details": [
+    "CVE-2026-123903 位於 VMware Directory Service，CVSS 評分 9.8。",
+    "能透過網路存取 vCenter 的攻擊者，可繞過驗證取得未經授權存取。",
+    "Broadcom 這次修補 ESX、vCenter、Workstation 等產品共 23 個漏洞。"
+   ],
+   "lines": [
+    {
+     "say": "Broadcom 修補 vCenter 驗證繞過漏洞，C V S S 評分九點八。",
+     "show": "Broadcom 修補 vCenter 驗證繞過漏洞，CVSS 評分 9.8。"
+    },
+    {
+     "say": "官方表示它和幾天前遭零時差利用的漏洞無關，目前也沒提到遭實際利用。",
+     "show": "官方表示它和幾天前遭零時差利用的漏洞無關，目前也沒提到遭實際利用。"
+    },
+    {
+     "say": "vCenter 八點零用戶請更新到八點零 U 三 m。",
+     "show": "vCenter 8.0 用戶請更新到 8.0 U3m。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+    "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+    "site": "The Hacker News",
+    "description": "Broadcom patches 23 VMware flaws, including a critical vCenter authentication bypass that could allow unauthorized access to the system.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0zpQTclLnhVQHphFdBZZ_hrxhsZvA5G50sGBz5qq1iOg2B1YLu8rE5e_HM1GZOE24SNpwexwst80NTKP7_Wwexq7EzIl-I7ykIXCtTGQjeZhBGVVuAgzxac5JwaquTQuMNRstBFo8JzMDyqgsNbM_KtxGF3wHPBIM9GfaclNu0OTPlpF5YhNvqoKKytAY/s1700-nu-rw-lo-l85-e365/vmware-exploit.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "Azure APIM 機密恐外洩",
+   "points": [
+    "影響 Classic 層級",
+    "挪威多家企業受波及",
+    "建議輪替機密憑證"
+   ],
+   "details": [
+    "微軟表示問題影響 Azure API Management Classic 層級，v2 層級不受影響。",
+    "挪威國家安全局指出，不明人士正積極搜尋 APIM 裡的存取權杖與機密。",
+    "微軟已在 11 月 19 日關閉存取途徑，並發布找出與輪替機密的指引。"
+   ],
+   "lines": [
+    {
+     "say": "微軟修補 Azure A P I Management Classic 層級的問題，客戶機密可能已遭存取。",
+     "show": "微軟修補 Azure API Management Classic 層級的問題，客戶機密可能已遭存取。"
+    },
+    {
+     "say": "挪威國家安全局表示，包括能源業者在內的多家企業受到影響。",
+     "show": "挪威國家安全局表示，包括能源業者在內的多家企業受到影響。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
+    "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
+    "site": "The Hacker News",
+    "description": "Microsoft fixed an Azure API Management Classic flaw that could expose secrets in improperly secured instances as an unknown actor sought credentials.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSM2FAnf9UEb3Do4v-r8AEBpoI8byXOrHgng-eRjEyudSf0hiKMpymmDiK_NLTxYuzXdtrWvMrBzY9qmLqDo31r3JOpVefOQxLE77gdkoOAYMkCK__-Bc-AJoWg-8nEOEVjcY6SswkzLbCfYl6kK9clg6xXw3xginWqIwnMxBUaS6wgPKVVwXZNhZA5G85/s1700-nu-rw-lo-l85-e365/azure-ms.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "Nest Hub 修補 53 漏洞",
+   "points": [
+    "藍牙漏洞最多",
+    "重大漏洞評分 9.8",
+    "韌體 F32.0.2 修補"
+   ],
+   "details": [
+    "53 個漏洞中有 39 個在 Bluetooth 元件，其次是 Cast 的 14 個。",
+    "CVE-2026-95417 讓藍牙範圍內的攻擊者無需互動即可執行任意程式碼。",
+    "Nest Hub 第 2 代與 Nest Hub Max 自 11 月起陸續透過 OTA 取得更新。"
+   ],
+   "lines": [
+    {
+     "say": "Google 修補 Nest Hub 五十三個漏洞，其中藍牙元件就占三十九個。",
+     "show": "Google 修補 Nest Hub 53 個漏洞，其中藍牙元件就占 39 個。"
+    },
+    {
+     "say": "最嚴重的一個評分九點八，藍牙範圍內不需使用者互動就能執行程式碼。",
+     "show": "最嚴重的一個評分 9.8，藍牙範圍內不需使用者互動就能執行程式碼。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180789",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180789",
+    "title": "Google修補Nest Hub裝置53個漏洞，包括可能導致遠端執行程式碼的藍牙重大漏洞",
+    "site": "iThome",
+    "description": "11月份公告涵蓋27個High及26個Moderate等級漏洞，問題集中於Bluetooth與Cast元件，可能導致遠端執行程式碼、服務阻斷或提升權限",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/google_nest.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "資安署談 AI 網攻應變",
+   "points": [
+    "遭駭應及早通知上下游",
+    "依 4 項指標排修補順序",
+    "重點轉向迅速復原"
+   ],
+   "details": [
+    "副署長鄭瑋表示，企業在調查階段就應依初步掌握的情況，及早通知相關業者。",
+    "弱點處置期限評估指引依 4 項指標分出 16 種情況，期限從 3 天到下次系統更新。",
+    "她指出資安基本功沒變，但防禦思維須轉向限縮損害與迅速恢復營運。"
+   ],
+   "lines": [
+    {
+     "say": "資安署副署長鄭瑋表示，企業遭駭後不必等全部查清，就該及早通知上下游。",
+     "show": "資安署副署長鄭瑋表示，企業遭駭後不必等全部查清，就該及早通知上下游。"
+    },
+    {
+     "say": "她也建議企業參考弱點處置期限指引，依實際風險排定修補順序。",
+     "show": "她也建議企業參考弱點處置期限指引，依實際風險排定修補順序。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180762",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180762",
+    "title": "因應AI網攻威脅，資安署強調遭駭及早通知上下游，並要提升漏洞處置效率及復原速度",
+    "site": "iThome",
+    "description": "面對先進AI加快網路攻擊速度的趨勢，資安署副署長鄭瑋建議企業發生資安事件時，應及早通知上下游業者，不必等到調查完成，才能降低事件後續衝擊，並可參考資安署近期發布的弱點處置期限評估指引，依風險排定漏洞修補優先順序。她也強調，AI時代資安防護的基本功不變，但須加快應變速度，防禦思維也須轉向限縮損害及迅速復原",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/zhu_tu_yin_ying_aiwang_gong_wei_xie_zi_an_shu_qiang_diao_san_da_fang_hu_chong_dian_lou_dong_chu_zhi_yi_feng_xian_pai_xu_zao_hai_ji_zao_tong_zhi_shang_xia_you_zhuan_bian_fang_yu_si_wei_.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Azure 這起事件有多少客戶受影響，微軟還沒有說明，值得持續追蹤。以上是情報前哨站資安速報，我們下次見。",
+   "show": "Azure 這起事件有多少客戶受影響，微軟還沒有說明，值得持續追蹤。以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-25",
+ "lang": "zh-TW",
+ "seconds": 86.2,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.62,
+   "show": "這裡是情報前哨站，早間資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.97,
+   "end": 12.65,
+   "show": "才修完一個遭零時差利用的驗證繞過漏洞沒幾天，VMware vCenter 又出現一個 9.8 分的同類漏洞。",
+   "part": 0
+  },
+  {
+   "start": 13.35,
+   "end": 19.59,
+   "show": "Broadcom 修補 vCenter 驗證繞過漏洞，CVSS 評分 9.8。",
+   "part": 1
+  },
+  {
+   "start": 19.94,
+   "end": 26.34,
+   "show": "官方表示它和幾天前遭零時差利用的漏洞無關，目前也沒提到遭實際利用。",
+   "part": 1
+  },
+  {
+   "start": 26.69,
+   "end": 32.13,
+   "show": "vCenter 8.0 用戶請更新到 8.0 U3m。",
+   "part": 1
+  },
+  {
+   "start": 32.83,
+   "end": 42.27,
+   "show": "微軟修補 Azure API Management Classic 層級的問題，客戶機密可能已遭存取。",
+   "part": 2
+  },
+  {
+   "start": 42.62,
+   "end": 47.74,
+   "show": "挪威國家安全局表示，包括能源業者在內的多家企業受到影響。",
+   "part": 2
+  },
+  {
+   "start": 48.44,
+   "end": 55.0,
+   "show": "Google 修補 Nest Hub 53 個漏洞，其中藍牙元件就占 39 個。",
+   "part": 3
+  },
+  {
+   "start": 55.35,
+   "end": 61.11,
+   "show": "最嚴重的一個評分 9.8，藍牙範圍內不需使用者互動就能執行程式碼。",
+   "part": 3
+  },
+  {
+   "start": 61.81,
+   "end": 67.89,
+   "show": "資安署副署長鄭瑋表示，企業遭駭後不必等全部查清，就該及早通知上下游。",
+   "part": 4
+  },
+  {
+   "start": 68.24,
+   "end": 74.48,
+   "show": "她也建議企業參考弱點處置期限指引，依實際風險排定修補順序。",
+   "part": 4
+  },
+  {
+   "start": 75.18,
+   "end": 85.9,
+   "show": "Azure 這起事件有多少客戶受影響，微軟還沒有說明，值得持續追蹤。以上是情報前哨站資安速報，我們下次見。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 13.35
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.35,
+   "end": 32.83
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.83,
+   "end": 48.44
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.44,
+   "end": 61.81
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 61.81,
+   "end": 75.18
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.18,
+   "end": 86.2
+  }
+ ],
+ "made_at": "2026-11-25T17:00:05",
+ "highlight": 0,
+ "name": "2026-11-25-am-security-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-25-am-security-zh-TW.mp3"
+}

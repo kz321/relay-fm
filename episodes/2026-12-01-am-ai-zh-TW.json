@@ -1,0 +1,310 @@
+{
+ "title": "讓LLM寫程式產生模型初始權重",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安 A I 速報，我是米亞。",
+   "show": "這裡是情報前哨站，早安 AI 速報，我是米亞。"
+  },
+  {
+   "say": "一個語言模型百分之九十七以上的權重，可以完全不用梯度下降，而是由 L L M 寫程式直接填進去。",
+   "show": "一個語言模型 97% 以上的權重，可以完全不用梯度下降，而是由 LLM 寫程式直接填進去。"
+  }
+ ],
+ "news": [
+  {
+   "label": "LLM寫程式產生權重",
+   "points": [
+    "編譯器由LLM撰寫",
+    "困惑度降低11%",
+    "不用訓練就能更新知識"
+   ],
+   "details": [
+    "研究讓 LLM 寫出一個編譯器，把 318 億個 token 的語料統計轉成 7.96 GiB 的稀疏表格，占模型儲存量的 97% 以上，編譯器由 Gemini 4 Neon 設計。",
+    "梯度下降只訓練表格之上的 1.03 億參數網路，在單張 GPU 上用 100 億個 token 訓練後，困惑度為 46.4，比沒有表格的同規模模型低 11%。",
+    "外接的編輯層不用訓練就能加入新事實，在 10,000 次連續編輯中答對 99.9% 的編輯問題，每個事實只需 12 毫秒。"
+   ],
+   "lines": [
+    {
+     "say": "有研究讓 L L M 寫出編譯器，直接產生語言模型的初始權重。",
+     "show": "有研究讓 LLM 寫出編譯器，直接產生語言模型的初始權重。"
+    },
+    {
+     "say": "和同規模但沒有表格的模型相比，困惑度低了百分之十一。",
+     "show": "和同規模但沒有表格的模型相比，困惑度低了 11%。"
+    },
+    {
+     "say": "訓練完還能不經訓練加入新事實，每個事實只要十二毫秒。",
+     "show": "訓練完還能不經訓練加入新事實，每個事實只要 12 毫秒。"
+    }
+   ],
+   "url": "https://weights-as-code.pages.dev/",
+   "link": {
+    "url": "https://weights-as-code.pages.dev/",
+    "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+    "site": "weights-as-code.pages.dev",
+    "description": "An LLM writes 97% of a language model's stored weights as code. 11% lower perplexity at the same size, and continual knowledge updates without training.",
+    "image": "https://weights-as-code.pages.dev/og.png",
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='24' rx='5' fill='%23256ABF'/%3E%3Cpath d='M10 12h12M10 16h12M10 20h8' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
+   }
+  },
+  {
+   "label": "Opus卡關改用Gemini",
+   "points": [
+    "Opus 5.5卡關專案",
+    "改用Gemini 4一夜解決",
+    "屬於個人工作經驗"
+   ],
+   "details": [
+    "xAI 共同創辦人 Igor Babuschkin 在 X 表示，多個高難度專案用 Claude Opus 5.5 處理時一直沒有進展。",
+    "他改用 Google Gemini 4 Carbon 和 Neon 後一夜解決，差異最明顯的是需要多個 AI 代理協作、持續執行約 24 小時的複雜專案。",
+    "這是他分享的個人經驗，並非 xAI 宣布更換模型，貼文也沒有逐項比較兩款 Gemini 的成果。"
+   ],
+   "lines": [
+    {
+     "say": "x A I 共同創辦人 Igor Babuschkin 說，用 Claude Opus 五點五卡關的專案，改用 Gemini 四一夜解決。",
+     "show": "xAI 共同創辦人 Igor Babuschkin 說，用 Claude Opus 5.5 卡關的專案，改用 Gemini 4 一夜解決。"
+    },
+    {
+     "say": "他認為目標不明確時，Claude Opus 容易偏離原本的方向。",
+     "show": "他認為目標不明確時，Claude Opus 容易偏離原本的方向。"
+    },
+    {
+     "say": "不過這是他的個人經驗，不是 x A I 宣布更換模型。",
+     "show": "不過這是他的個人經驗，不是 xAI 宣布更換模型。"
+    }
+   ],
+   "url": "https://technews.tw/2026/12/01/igor-babuschkin-says-gemini-4-carbon-and-neon-outperform-claude-opus-5-5/",
+   "link": {
+    "url": "https://technews.tw/2026/12/01/igor-babuschkin-says-gemini-4-carbon-and-neon-outperform-claude-opus-5-5/",
+    "title": "Claude Opus 5.5 卡關的專案，xAI 共同創辦人改用 Gemini 4 一夜解決",
+    "site": "TechNews 科技新報",
+    "description": "據報，xAI 共同創辦人 Igor Babuschkin 日前在 X 分享，多個高難度項目用 Claude Opus 5.5 處理時一直未有進展，改用 Google Gemini 4 Carbon 和 Neon 後一夜解決。他認為已有更合適的選擇，繼續為 Claude 付費不划算。 I replac...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/19122134/Google-Introduces-Gemini-4-Neon.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "AI客服不懂在地文化",
+   "points": [
+    "預設語氣偏美式熱情",
+    "需在提示詞寫入文化差異",
+    "NiCE派駐在地工程師"
+   ],
+   "details": [
+    "NiCE 人工智慧長 Phil Heltewig 非正式測試發現，不論切換成德語、日語或英語，AI 聽起來都相當美式。",
+    "EMNLP 2026 Findings 的研究顯示，模型只靠情境自行判斷文化時，風格調整幅度只有明確指示時的約五分之一。",
+    "NiCE 在日本、德國等市場派駐在地工程師，透過提示詞教導 AI 代理，並在 2026 年 11 月 12 日推出新一代 Cognigy 平台。"
+   ],
+   "lines": [
+    {
+     "say": "A I 客服說得出流利日語，卻不一定符合當地顧客的期待。",
+     "show": "AI 客服說得出流利日語，卻不一定符合當地顧客的期待。"
+    },
+    {
+     "say": "研究發現，沒有明確指示時，模型的風格調整只有約五分之一。",
+     "show": "研究發現，沒有明確指示時，模型的風格調整只有約五分之一。"
+    },
+    {
+     "say": "NiCE 的做法是派在地工程師，把文化差異寫進提示詞。",
+     "show": "NiCE 的做法是派在地工程師，把文化差異寫進提示詞。"
+    }
+   ],
+   "url": "https://technews.tw/2026/12/01/cultural-challenges-localization-ai-customer-service/",
+   "link": {
+    "url": "https://technews.tw/2026/12/01/cultural-challenges-localization-ai-customer-service/",
+    "title": "AI 客服懂語言卻不懂文化，NiCE AI 長：仍須靠在地工程師寫入提示詞",
+    "site": "TechNews 科技新報",
+    "description": "AI 客服業者 NiCE 人工智慧長坦言，目前仍須仰賴建置者在提示詞中寫入文化差異，無法指望模型自行判斷；最新研究亦顯示，AI 模型在缺乏明確指示時，僅展現出約五分之一的風格調整能力。 《富比士》（Forbes）指出，AI 客服如今已能用流利日語回應來電者，但回應方式是否符合當地顧客的期待則是另一回...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/09/17112440/ai-robot-customer-service.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "通用汽車擴增機器人",
+   "points": [
+    "2028年前增加20%",
+    "自行研發組裝機器人",
+    "工會批評意在裁員"
+   ],
+   "details": [
+    "通用汽車計劃到 2028 年，北美工廠的機器人等自動化設備使用量增加 20%。",
+    "通用汽車在印第安納州 Kokomo 廠研發並組裝自家機器人，也要求零件供應商投標時提出自動化計畫。",
+    "美國汽車工人聯合會批評自動化只是為了裁員，而 2023 年新約後，通用汽車每輛車的人工成本增加了 575 美元。"
+   ],
+   "lines": [
+    {
+     "say": "通用汽車計劃在二零二八年前，讓北美工廠的自動化設備增加百分之二十。",
+     "show": "通用汽車計劃在 2028 年前，讓北美工廠的自動化設備增加 20%。"
+    },
+    {
+     "say": "它正在 Kokomo 廠自行研發機器人，用來在廠內運送零件。",
+     "show": "它正在 Kokomo 廠自行研發機器人，用來在廠內運送零件。"
+    },
+    {
+     "say": "美國汽車工人聯合會則批評，這只是為了裁員。",
+     "show": "美國汽車工人聯合會則批評，這只是為了裁員。"
+    }
+   ],
+   "url": "https://technews.tw/2026/12/01/gm-plans-20-percent-boost-in-robotics-as-factory-costs-rise/",
+   "link": {
+    "url": "https://technews.tw/2026/12/01/gm-plans-20-percent-boost-in-robotics-as-factory-costs-rise/",
+    "title": "對抗製造成本上升，通用汽車計劃增加二成機器人",
+    "site": "TechNews 科技新報",
+    "description": "全球主要國家製造業大廠都面臨缺工問題，不只工資上漲，工會要求也越來越多，機器人技術的成熟，讓缺工產業有了新的出路，那就是不會罷工也不需要福利，還可以列為資產變賣的自動化機器人設備。通用汽車就計劃至 2028 年北美工廠增加機器人等自動化設備使用 20%。 通用汽車正在自身美國印第安那州的 Kokom...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/27143614/GM-Arlington-Assembly-2021-ChevroletTahoe-017.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "歐盟的數位公平法草案讓消費者有條件取得聯繫真人客服的權利，還需要歐洲議會和會員國同意，值得持續關注，以上是情報前哨站 A I 速報，我們下次見。",
+   "show": "歐盟的數位公平法草案讓消費者有條件取得聯繫真人客服的權利，還需要歐洲議會和會員國同意，值得持續關注，以上是情報前哨站 AI 速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "lang": "zh-TW",
+ "seconds": 88.21,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 3.66,
+   "show": "這裡是情報前哨站，早安 AI 速報，我是米亞。",
+   "part": 0
+  },
+  {
+   "start": 4.01,
+   "end": 12.17,
+   "show": "一個語言模型 97% 以上的權重，可以完全不用梯度下降，而是由 LLM 寫程式直接填進去。",
+   "part": 0
+  },
+  {
+   "start": 12.87,
+   "end": 18.47,
+   "show": "有研究讓 LLM 寫出編譯器，直接產生語言模型的初始權重。",
+   "part": 1
+  },
+  {
+   "start": 18.82,
+   "end": 23.46,
+   "show": "和同規模但沒有表格的模型相比，困惑度低了 11%。",
+   "part": 1
+  },
+  {
+   "start": 23.81,
+   "end": 28.13,
+   "show": "訓練完還能不經訓練加入新事實，每個事實只要 12 毫秒。",
+   "part": 1
+  },
+  {
+   "start": 28.83,
+   "end": 35.87,
+   "show": "xAI 共同創辦人 Igor Babuschkin 說，用 Claude Opus 5.5 卡關的專案，改用 Gemini 4 一夜解決。",
+   "part": 2
+  },
+  {
+   "start": 36.22,
+   "end": 40.54,
+   "show": "他認為目標不明確時，Claude Opus 容易偏離原本的方向。",
+   "part": 2
+  },
+  {
+   "start": 40.89,
+   "end": 45.37,
+   "show": "不過這是他的個人經驗，不是 xAI 宣布更換模型。",
+   "part": 2
+  },
+  {
+   "start": 46.07,
+   "end": 50.07,
+   "show": "AI 客服說得出流利日語，卻不一定符合當地顧客的期待。",
+   "part": 3
+  },
+  {
+   "start": 50.42,
+   "end": 55.38,
+   "show": "研究發現，沒有明確指示時，模型的風格調整只有約五分之一。",
+   "part": 3
+  },
+  {
+   "start": 55.73,
+   "end": 60.37,
+   "show": "NiCE 的做法是派在地工程師，把文化差異寫進提示詞。",
+   "part": 3
+  },
+  {
+   "start": 61.07,
+   "end": 67.15,
+   "show": "通用汽車計劃在 2028 年前，讓北美工廠的自動化設備增加 20%。",
+   "part": 4
+  },
+  {
+   "start": 67.5,
+   "end": 71.34,
+   "show": "它正在 Kokomo 廠自行研發機器人，用來在廠內運送零件。",
+   "part": 4
+  },
+  {
+   "start": 71.69,
+   "end": 75.21,
+   "show": "美國汽車工人聯合會則批評，這只是為了裁員。",
+   "part": 4
+  },
+  {
+   "start": 75.91,
+   "end": 87.91,
+   "show": "歐盟的數位公平法草案讓消費者有條件取得聯繫真人客服的權利，還需要歐洲議會和會員國同意，值得持續關注，以上是情報前哨站 AI 速報，我們下次見。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 12.87
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.87,
+   "end": 28.83
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.83,
+   "end": 46.07
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 46.07,
+   "end": 61.07
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 61.07,
+   "end": 75.91
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 75.91,
+   "end": 88.21
+  }
+ ],
+ "made_at": "2026-12-01T08:13:44",
+ "highlight": 0,
+ "name": "2026-12-01-am-ai-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "ai",
+ "category_name": "AI",
+ "caster": {
+  "name": "米亞"
+ },
+ "audio": "audio/2026-12-01-am-ai-zh-TW.mp3"
+}

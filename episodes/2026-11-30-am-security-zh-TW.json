@@ -1,0 +1,400 @@
+{
+ "title": "ASP.NET防CSRF函式庫漏洞遭利用",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。"
+  },
+  {
+   "say": "一套二零零八年就停止更新的 ASP.NET 函式庫，現在出現遭利用的重大漏洞，而且沒有修補版本。",
+   "show": "一套2008年就停止更新的ASP.NET函式庫，現在出現遭利用的重大漏洞，而且沒有修補版本。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Idunno.AntiCsrf漏洞",
+   "points": [
+    "CVSS 9.3分",
+    "已遭實際利用",
+    "無修補版本"
+   ],
+   "details": [
+    "攻擊者傳送特製HTTP POST請求，即可未經驗證在IIS工作處理程序執行任意程式碼。",
+    "Mandiant已觀察到利用活動，CISA也於11月24日將漏洞列入KEV清單。",
+    "專案2008年便停止更新，Mandiant建議停用並移除該模組，改用受支援的防護機制。"
+   ],
+   "lines": [
+    {
+     "say": "Mandiant 示警，Idunno.AntiCsrf 函式庫的重大漏洞已遭利用。",
+     "show": "Mandiant示警，Idunno.AntiCsrf函式庫的重大漏洞已遭利用。"
+    },
+    {
+     "say": "攻擊者不需驗證，就能在 I I S 工作處理程序執行任意程式碼。",
+     "show": "攻擊者不需驗證，就能在IIS工作處理程序執行任意程式碼。"
+    },
+    {
+     "say": "因為沒有修補版本，建議直接移除這個模組。",
+     "show": "因為沒有修補版本，建議直接移除這個模組。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180893",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180893",
+    "title": "Mandiant示警ASP.NET防CSRF函式庫重大漏洞遭利用，駭客可未經驗證遠端執行程式碼",
+    "site": "iThome",
+    "description": "Idunno.AntiCsrf函式庫存在反序列化缺陷，該開源函式庫專案已停止維護多年，沒有修補版本，需立即替換",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/asp_net.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "Erlang/OTP TLS漏洞",
+   "points": [
+    "CVSS 9.1分",
+    "可冒充伺服器",
+    "改用TLS 1.3"
+   ],
+   "details": [
+    "惡意伺服器不送憑證，TLS 1.2用戶端仍會把連線當成已驗證。",
+    "居中攻擊者可冒充合法伺服器，讀取並竄改所有流量。",
+    "TLS 1.3連線不受影響，修正版本包括OTP 29.0.3、28.5.0.9與27.3.4.14。"
+   ],
+   "lines": [
+    {
+     "say": "Erlang/OTP 的 T L S 用戶端有重大漏洞，C V S S 九點一分。",
+     "show": "Erlang/OTP的TLS用戶端有重大漏洞，CVSS 9.1分。"
+    },
+    {
+     "say": "攻擊者不用出示憑證，就能冒充伺服器、讀取並竄改流量。",
+     "show": "攻擊者不用出示憑證，就能冒充伺服器、讀取並竄改流量。"
+    },
+    {
+     "say": "建議更新版本，或限制用戶端只用 T L S 一點三。",
+     "show": "建議更新版本，或限制用戶端只用TLS 1.3。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "site": "The Hacker News",
+    "description": "A critical Erlang/OTP TLS 1.2 flaw could let man-in-the-middle attackers impersonate servers and read or modify encrypted traffic.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1700-nu-rw-lo-l85-e365/erlang.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "iPhone開網頁恐遭駭",
+   "points": [
+    "Durov示警",
+    "要求更新iOS",
+    "具體漏洞未公布"
+   ],
+   "details": [
+    "Telegram創辦人Durov指出，iPhone使用者正遭遇大規模駭客攻擊。",
+    "Telegram於11月27日向舊版iOS用戶示警，要求安裝最新iOS更新。",
+    "Durov未說明涉及的漏洞、受影響版本及遭入侵裝置數量。"
+   ],
+   "lines": [
+    {
+     "say": "Telegram 創辦人 Durov 警告，舊版 iOS 光是開啟網頁就可能遭入侵。",
+     "show": "Telegram創辦人Durov警告，舊版iOS光是開啟網頁就可能遭入侵。"
+    },
+    {
+     "say": "要注意，更新 App 沒有用，必須更新 iPhone 作業系統。",
+     "show": "要注意，更新App沒有用，必須更新iPhone作業系統。"
+    }
+   ],
+   "url": "https://infosecu.technews.tw/2026/11/30/pavel-durov-cybersecurity-advisory/",
+   "link": {
+    "url": "https://infosecu.technews.tw/2026/11/30/pavel-durov-cybersecurity-advisory/",
+    "title": "iPhone 開網頁就可能遭駭，Telegram 創辦人籲盡速更新 iOS",
+    "site": "TechNews 科技新報",
+    "description": "通訊軟體 Telegram 創辦人帕維爾·杜洛夫（Pavel Durov）於 X 發出資安警告，指出 iPhone 使用者正遭遇大規模駭客攻擊，即使 iOS 版本僅稍微落後，裝置內的所有資料都可能面臨風險，甚至不需要下載任何檔案，光是開啟網頁就可能遭到入侵。 Durov 表示，Telegram 正向...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/30103748/smatphone-malware.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "DIGIT平臺SQL注入",
+   "points": [
+    "10國政府採用",
+    "未驗證即可利用",
+    "升級至2.9.3版"
+   ],
+   "details": [
+    "DIGIT被10國政府採用，所服務人口超過20億。",
+    "漏洞位於使用者與存取控制服務元件，攻擊者可透過API端點傳送特製輸入。",
+    "漏洞影響DIGIT Core 2.9版，CERT-In建議升級至2.9.3版。"
+   ],
+   "lines": [
+    {
+     "say": "開源電子政務平臺 DIGIT 有 SQL 注入漏洞，C V S S 九點三分。",
+     "show": "開源電子政務平臺DIGIT有SQL注入漏洞，CVSS 9.3分。"
+    },
+    {
+     "say": "這個平臺被十國政府採用，服務人口超過二十億。",
+     "show": "這個平臺被10國政府採用，服務人口超過20億。"
+    },
+    {
+     "say": "CERT-In 建議升級到二點九點三版。",
+     "show": "CERT-In建議升級到2.9.3版。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180886",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180886",
+    "title": "10國採用的開源電子政務平臺DIGIT爆重大漏洞",
+    "site": "iThome",
+    "description": "印度CERT-In揭露開源電子政務平臺DIGIT存在重大SQL注入漏洞CVE-2026-136706，駭客無須通過身分驗證，只要透過受影響的API端點傳送特製輸入資料，即可執行任意SQL查詢",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1130-digit-960.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "CISA新增3個KEV",
+   "points": [
+    "2個GeoServer漏洞",
+    "1個Drupal漏洞",
+    "限11月30日前修補"
+   ],
+   "details": [
+    "watchTowr看到攻擊者利用兩個GeoServer漏洞探測弱點。",
+    "Drupal開發團隊已警告CVE-2026-136716遭積極利用。",
+    "CISA要求美國聯邦機構在11月30日前完成修補。"
+   ],
+   "lines": [
+    {
+     "say": "CISA 把兩個 GeoServer 和一個 Drupal 漏洞列入已知遭利用名單。",
+     "show": "CISA把兩個GeoServer和一個Drupal漏洞列入已知遭利用名單。"
+    },
+    {
+     "say": "聯邦機構的修補期限，就是今天十一月三十日。",
+     "show": "聯邦機構的修補期限，就是今天11月30日。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180891",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180891",
+    "title": "美國CISA警告GeoServer與Drupal漏洞遭到積極利用",
+    "site": "iThome",
+    "description": "美國網路安全與基礎設施安全局（CISA）指出，地理資訊伺服器GeoServer與內容管理系統Drupal的漏洞遭到利用，聯邦機構需於3天內緊急完成修補",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/_v7oghzfuya.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "密碼學家成立審查小組",
+   "points": [
+    "21名密碼學家",
+    "首份聲明將發表",
+    "破解RSA未證實"
+   ],
+   "details": [
+    "CIRG將審視密碼分析新進展，並就披露與通知受影響各方提供建議。",
+    "截至11月30日上午，聲明內容及發布日期仍未公布。",
+    "Aaronson表示，AI實驗室將公布的理論突破不會對現有密碼系統構成即時威脅。"
+   ],
+   "lines": [
+    {
+     "say": "二十一名密碼學家成立審查小組 C I R G，首份聲明即將發表。",
+     "show": "21名密碼學家成立審查小組CIRG，首份聲明即將發表。"
+    },
+    {
+     "say": "網傳 A I 已破解 RSA，目前仍未獲證實。",
+     "show": "網傳AI已破解RSA，目前仍未獲證實。"
+    }
+   ],
+   "url": "https://infosecu.technews.tw/2026/11/30/21-cryptographers-review-new-advances-in-cryptanalysis/",
+   "link": {
+    "url": "https://infosecu.technews.tw/2026/11/30/21-cryptographers-review-new-advances-in-cryptanalysis/",
+    "title": "「AI 破解 RSA」傳聞未獲證實，21 名密碼學家成立審查小組因應",
+    "site": "TechNews 科技新報",
+    "description": "21 名密碼學家組成密碼學事件審查小組（Cryptography Incident Review Group，CIRG），將審視密碼分析的新進展，並就如何披露破解結果、通知受影響各方，以及加強密碼系統的應變能力提供建議。小組官網顯示首份聲明即將發表，截至 11 月 30 日上午，內容及發布日期仍未公...",
+    "image": "https://img.technews.tw/wp-content/uploads/2023/09/13120540/Computer-network-computer-security.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "CIRG 的首份聲明會說些什麼，值得持續留意。以上是情報前哨站資安速報，我們下次見。",
+   "show": "CIRG的首份聲明會說些什麼，值得持續留意。以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "zh-TW",
+ "seconds": 116.68,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 13.29,
+   "show": "一套2008年就停止更新的ASP.NET函式庫，現在出現遭利用的重大漏洞，而且沒有修補版本。",
+   "part": 0
+  },
+  {
+   "start": 13.99,
+   "end": 19.91,
+   "show": "Mandiant示警，Idunno.AntiCsrf函式庫的重大漏洞已遭利用。",
+   "part": 1
+  },
+  {
+   "start": 20.26,
+   "end": 26.98,
+   "show": "攻擊者不需驗證，就能在IIS工作處理程序執行任意程式碼。",
+   "part": 1
+  },
+  {
+   "start": 27.33,
+   "end": 31.65,
+   "show": "因為沒有修補版本，建議直接移除這個模組。",
+   "part": 1
+  },
+  {
+   "start": 32.35,
+   "end": 38.27,
+   "show": "Erlang/OTP的TLS用戶端有重大漏洞，CVSS 9.1分。",
+   "part": 2
+  },
+  {
+   "start": 38.62,
+   "end": 44.54,
+   "show": "攻擊者不用出示憑證，就能冒充伺服器、讀取並竄改流量。",
+   "part": 2
+  },
+  {
+   "start": 44.89,
+   "end": 49.53,
+   "show": "建議更新版本，或限制用戶端只用TLS 1.3。",
+   "part": 2
+  },
+  {
+   "start": 50.23,
+   "end": 57.43,
+   "show": "Telegram創辦人Durov警告，舊版iOS光是開啟網頁就可能遭入侵。",
+   "part": 3
+  },
+  {
+   "start": 57.78,
+   "end": 62.9,
+   "show": "要注意，更新App沒有用，必須更新iPhone作業系統。",
+   "part": 3
+  },
+  {
+   "start": 63.6,
+   "end": 71.76,
+   "show": "開源電子政務平臺DIGIT有SQL注入漏洞，CVSS 9.3分。",
+   "part": 4
+  },
+  {
+   "start": 72.11,
+   "end": 76.27,
+   "show": "這個平臺被10國政府採用，服務人口超過20億。",
+   "part": 4
+  },
+  {
+   "start": 76.62,
+   "end": 82.06,
+   "show": "CERT-In建議升級到2.9.3版。",
+   "part": 4
+  },
+  {
+   "start": 82.76,
+   "end": 89.0,
+   "show": "CISA把兩個GeoServer和一個Drupal漏洞列入已知遭利用名單。",
+   "part": 5
+  },
+  {
+   "start": 89.35,
+   "end": 93.51,
+   "show": "聯邦機構的修補期限，就是今天11月30日。",
+   "part": 5
+  },
+  {
+   "start": 94.21,
+   "end": 101.57,
+   "show": "21名密碼學家成立審查小組CIRG，首份聲明即將發表。",
+   "part": 6
+  },
+  {
+   "start": 101.92,
+   "end": 106.72,
+   "show": "網傳AI已破解RSA，目前仍未獲證實。",
+   "part": 6
+  },
+  {
+   "start": 107.42,
+   "end": 116.38,
+   "show": "CIRG的首份聲明會說些什麼，值得持續留意。以上是情報前哨站資安速報，我們下次見。",
+   "part": 7
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 13.99
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.99,
+   "end": 32.35
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 32.35,
+   "end": 50.23
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.23,
+   "end": 63.6
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 63.6,
+   "end": 82.76
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 82.76,
+   "end": 94.21
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 94.21,
+   "end": 107.42
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 107.42,
+   "end": 116.68
+  }
+ ],
+ "made_at": "2026-11-30T15:58:42",
+ "highlight": 0,
+ "name": "2026-11-30-am-security-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-30-am-security-zh-TW.mp3"
+}

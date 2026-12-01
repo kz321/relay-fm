@@ -1,0 +1,350 @@
+{
+ "title": "Anthropic 股價跌破發行價",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安 A I 速報，我是米亞。",
+   "show": "這裡是情報前哨站，早安 AI 速報，我是米亞。"
+  },
+  {
+   "say": "上週以八十三美元掛牌的 Anthropic，這週股價已經跌破發行價。",
+   "show": "上週以 83 美元掛牌的 Anthropic，這週股價已經跌破發行價。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Anthropic 跌破發行價",
+   "points": [
+    "首日曾漲至 111.5 美元",
+    "客戶轉向便宜模型",
+    "算力承諾 9,000 億"
+   ],
+   "details": [
+    "Anthropic 上週以 83 美元掛牌，首日一度大漲至 111.50 美元，本週便跌破發行價。",
+    "Lindy.ai 今年 6 月將工作從 Anthropic 高階模型轉到 DeepSeek-V4，成本省下 10 倍。",
+    "Anthropic 已承諾在 2045 年前投入 9,000 億美元購買算力與租賃資料中心，含大量無法取消的合約。"
+   ],
+   "lines": [
+    {
+     "say": "投資人開始擔心，A I 運算單位成本下降時，高估值還撐不撐得住。",
+     "show": "投資人開始擔心，AI 運算單位成本下降時，高估值還撐不撐得住。"
+    },
+    {
+     "say": "Claude Opus 五的輸入費用是每百萬 token 五美元，比前一代降了三分之二。",
+     "show": "Claude Opus 5 的輸入費用是每百萬 token 5 美元，比前一代降了三分之二。"
+    },
+    {
+     "say": "上半年約五分之四營收按 token 計費，但算力支出卻是鎖死的。",
+     "show": "上半年約五分之四營收按 token 計費，但算力支出卻是鎖死的。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/26/anthropic-faces-ai-price-war-crisis/",
+   "link": {
+    "url": "https://technews.tw/2026/11/26/anthropic-faces-ai-price-war-crisis/",
+    "title": "營收浮動、支出鎖死！Anthropic 股價跌破發行價，AI 價格戰考驗 9,000 億美元算力豪賭",
+    "site": "TechNews 科技新報",
+    "description": "Anthropic 上市後的股價走勢，正反映市場對 AI 商業模式的重新評估。這家 Claude 模型開發商上週以 83 美元掛牌，首日雖一度大漲至 111.50 美元，但本週便跌破發行價，顯示投資人開始擔心，當 AI 運算單位成本持續下降時，相關公司是否還能維持高估值與獲利能力。 最新分析指出，企...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/08/26154917/shutterstock_2805042975.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "提問語氣影響算力成本",
+   "points": [
+    "輸出 token 差 44.3%",
+    "禮貌提問回答較長",
+    "建議中性明確表達"
+   ],
+   "details": [
+    "賓州州立大學團隊以 570 道選擇題與七種語氣測試四款模型，輸出 token 消耗量最多相差 44.3%。",
+    "急迫、威脅或粗魯的提問常引出較短回答，禮貌甚至諂媚的提問則容易得到更長回應。",
+    "研究團隊認為，想兼顧回答品質與運算成本，最合適的是中性但帶有明確要求的說法。"
+   ],
+   "lines": [
+    {
+     "say": "研究發現，同樣的問題換個語氣，輸出 token 最多差到百分之四十四點三。",
+     "show": "研究發現，同樣的問題換個語氣，輸出 token 最多差到 44.3%。"
+    },
+    {
+     "say": "越禮貌的提問，回答通常越長，也越花算力。",
+     "show": "越禮貌的提問，回答通常越長，也越花算力。"
+    },
+    {
+     "say": "研究團隊建議，用中性但要求明確的說法最划算。",
+     "show": "研究團隊建議，用中性但要求明確的說法最划算。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/26/politeness-to-ai-increases-costs/",
+   "link": {
+    "url": "https://technews.tw/2026/11/26/politeness-to-ai-increases-costs/",
+    "title": "對 AI 說「請、謝謝」最燒錢，研究：提問語氣影響算力成本高達 44.3%",
+    "site": "TechNews 科技新報",
+    "description": "賓州州立大學研究團隊最新指出，使用者與 AI 聊天機器人互動時的語氣，除了會影響回答表現，對運算成本的衝擊甚至更大。研究人員在 2026 年 7 月發表的預印本中，透過 570 道選擇題與七種不同語氣對四款 AI 模型進行實測，發現「輸出 token 消耗量」最多可相差 44.3%──這顯示面對同樣...",
+    "image": "https://img.technews.tw/wp-content/uploads/2020/08/25180301/hand-3685829_1280.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "Google 代理執行前檢查",
+   "points": [
+    "語意治理政策預覽版",
+    "預設檢查使用者意圖",
+    "建議先用模擬執行"
+   ],
+   "details": [
+    "Google 於 11 月 20 日推出語意治理政策預覽版，用 LLM 在工具執行前檢查 AI 代理的操作。",
+    "使用者意圖檢查預設啟用，即使企業沒有另訂政策，也能攔下使用者沒要求的操作。",
+    "由於檢查依賴 LLM 判斷仍可能出錯，Google 建議先以 dry run 模式測試再正式阻擋。"
+   ],
+   "lines": [
+    {
+     "say": "Google 推出語意治理政策預覽版，在 A I 代理動手前先檢查操作。",
+     "show": "Google 推出語意治理政策預覽版，在 AI 代理動手前先檢查操作。"
+    },
+    {
+     "say": "像是讀到夾帶惡意指令的文件、準備亂刪檔案，系統可以直接拒絕。",
+     "show": "像是讀到夾帶惡意指令的文件、準備亂刪檔案，系統可以直接拒絕。"
+    },
+    {
+     "say": "除了 Gemini，也支援 Claude 和採用 OpenAI 相容 A P I 的模型。",
+     "show": "除了 Gemini，也支援 Claude 和採用 OpenAI 相容 API 的模型。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180723",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180723",
+    "title": "Google擴充AI代理安全防護，新增執行前政策檢查機制",
+    "site": "iThome",
+    "description": "Google推出AI代理語意治理政策預覽版，可在AI代理執行工具操作前，檢查是否符合使用者要求及企業政策，並阻擋違規操作。不過，這項功能目前不支援模型的串流回應，LLM判斷也可能出錯",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1125-semantic_google.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "Sweeney 批防蒸餾機制",
+   "points": [
+    "集合論研究遭攔截",
+    "指機制過於敏感",
+    "澄清肯定模型實力"
+   ],
+   "details": [
+    "Tim Sweeney 表示，他用公司帳號每天約一到兩小時使用 Claude，卻被判定為模型蒸餾而遭阻擋。",
+    "他批評 Anthropic 的自動化反濫用機制太敏感，容易把付費企業用戶的合法用途誤判為違規。",
+    "Sweeney 隨後澄清，很糟的是防蒸餾功能，Claude 頂尖模型整體表現其實相當出色。"
+   ],
+   "lines": [
+    {
+     "say": "Epic 執行長 Tim Sweeney 說，他做集合論研究時被 Claude 判定為模型蒸餾。",
+     "show": "Epic 執行長 Tim Sweeney 說，他做集合論研究時被 Claude 判定為模型蒸餾。"
+    },
+    {
+     "say": "他後來澄清，他批評的是防蒸餾功能，不是 Claude 本身。",
+     "show": "他後來澄清，他批評的是防蒸餾功能，不是 Claude 本身。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/26/epic-ceo-slams-claude-anti-distillation-mechanism/",
+   "link": {
+    "url": "https://technews.tw/2026/11/26/epic-ceo-slams-claude-anti-distillation-mechanism/",
+    "title": "Epic 執行長研究數學遭 Claude 攔截批：偵測機制太敏感，隨後澄清肯定模型實力",
+    "site": "TechNews 科技新報",
+    "description": "Epic Games 執行長蒂姆·斯維尼（Tim Sweeney）25 日在 X 平台上公開批評 Anthropic 旗下大型語言模型 Claude，指控系統在他進行數學（集合論）與程式研究時，誤將正常使用判定為「模型蒸餾」行為並加以阻擋，一度直言其「很糟」。不過，面對外界熱議，Sweeney 隨後...",
+    "image": "https://img.technews.tw/wp-content/uploads/2022/05/19144723/25756499951_0e0e850ad4_k-e1652942935202.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "紐約禁售 AI 聊天玩具",
+   "points": [
+    "禁令為期 5 年",
+    "簽署後 90 天生效",
+    "每日最高罰 1.5 萬美元"
+   ],
+   "details": [
+    "紐約州長 Kathy Hochul 簽署禁令，禁止在紐約州製造、經銷及銷售內嵌 AI 聊天機器人的連網玩具。",
+    "新法於簽署後 90 天生效，也就是明年 2 月才會上路。",
+    "違法業者每項違規行為，每日最高可被罰 1.5 萬美元。"
+   ],
+   "lines": [
+    {
+     "say": "紐約州長簽署五年禁令，禁止銷售內嵌 A I 聊天機器人的連網玩具。",
+     "show": "紐約州長簽署 5 年禁令，禁止銷售內嵌 AI 聊天機器人的連網玩具。"
+    },
+    {
+     "say": "禁令明年二月才生效，州長提醒家長耶誕購物季要特別留意。",
+     "show": "禁令明年 2 月才生效，州長提醒家長耶誕購物季要特別留意。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180803",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180803",
+    "title": "紐約州長簽署禁止銷售AI聊天機器人玩具的5年禁令",
+    "site": "iThome",
+    "description": "美國紐約州禁止業者在州內製造、經銷及銷售專為12歲及以下兒童設計、搭載AI伴侶功能的連網玩具，新法將於2027年2月22日生效，每項違規行為每日最高可罰1.5萬美元",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1126-ai_toy-960.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Claude 能不能持續領先便宜模型，會是 Anthropic 新股東最關心的事。以上是情報前哨站 A I 速報，我們下次見。",
+   "show": "Claude 能不能持續領先便宜模型，會是 Anthropic 新股東最關心的事。以上是情報前哨站 AI 速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-26",
+ "lang": "zh-TW",
+ "seconds": 92.75,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 3.66,
+   "show": "這裡是情報前哨站，早安 AI 速報，我是米亞。",
+   "part": 0
+  },
+  {
+   "start": 4.01,
+   "end": 9.13,
+   "show": "上週以 83 美元掛牌的 Anthropic，這週股價已經跌破發行價。",
+   "part": 0
+  },
+  {
+   "start": 9.83,
+   "end": 15.59,
+   "show": "投資人開始擔心，AI 運算單位成本下降時，高估值還撐不撐得住。",
+   "part": 1
+  },
+  {
+   "start": 15.94,
+   "end": 22.02,
+   "show": "Claude Opus 5 的輸入費用是每百萬 token 5 美元，比前一代降了三分之二。",
+   "part": 1
+  },
+  {
+   "start": 22.37,
+   "end": 27.33,
+   "show": "上半年約五分之四營收按 token 計費，但算力支出卻是鎖死的。",
+   "part": 1
+  },
+  {
+   "start": 28.03,
+   "end": 33.31,
+   "show": "研究發現，同樣的問題換個語氣，輸出 token 最多差到 44.3%。",
+   "part": 2
+  },
+  {
+   "start": 33.66,
+   "end": 37.34,
+   "show": "越禮貌的提問，回答通常越長，也越花算力。",
+   "part": 2
+  },
+  {
+   "start": 37.69,
+   "end": 41.21,
+   "show": "研究團隊建議，用中性但要求明確的說法最划算。",
+   "part": 2
+  },
+  {
+   "start": 41.91,
+   "end": 47.35,
+   "show": "Google 推出語意治理政策預覽版，在 AI 代理動手前先檢查操作。",
+   "part": 3
+  },
+  {
+   "start": 47.7,
+   "end": 53.46,
+   "show": "像是讀到夾帶惡意指令的文件、準備亂刪檔案，系統可以直接拒絕。",
+   "part": 3
+  },
+  {
+   "start": 53.81,
+   "end": 59.09,
+   "show": "除了 Gemini，也支援 Claude 和採用 OpenAI 相容 API 的模型。",
+   "part": 3
+  },
+  {
+   "start": 59.79,
+   "end": 65.87,
+   "show": "Epic 執行長 Tim Sweeney 說，他做集合論研究時被 Claude 判定為模型蒸餾。",
+   "part": 4
+  },
+  {
+   "start": 66.22,
+   "end": 71.18,
+   "show": "他後來澄清，他批評的是防蒸餾功能，不是 Claude 本身。",
+   "part": 4
+  },
+  {
+   "start": 71.88,
+   "end": 77.8,
+   "show": "紐約州長簽署 5 年禁令，禁止銷售內嵌 AI 聊天機器人的連網玩具。",
+   "part": 5
+  },
+  {
+   "start": 78.15,
+   "end": 83.43,
+   "show": "禁令明年 2 月才生效，州長提醒家長耶誕購物季要特別留意。",
+   "part": 5
+  },
+  {
+   "start": 84.13,
+   "end": 92.45,
+   "show": "Claude 能不能持續領先便宜模型，會是 Anthropic 新股東最關心的事。以上是情報前哨站 AI 速報，我們下次見。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 9.83
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.83,
+   "end": 28.03
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.03,
+   "end": 41.91
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 41.91,
+   "end": 59.79
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 59.79,
+   "end": 71.88
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 71.88,
+   "end": 84.13
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.13,
+   "end": 92.75
+  }
+ ],
+ "made_at": "2026-11-26T12:05:52",
+ "highlight": 0,
+ "name": "2026-11-26-am-ai-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "ai",
+ "category_name": "AI",
+ "caster": {
+  "name": "米亞"
+ },
+ "audio": "audio/2026-11-26-am-ai-zh-TW.mp3"
+}

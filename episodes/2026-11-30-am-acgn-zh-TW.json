@@ -1,0 +1,240 @@
+{
+ "title": "大戰略SSB2加入台灣兵器",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安 A C G N 速報，我是小雛。",
+   "show": "這裡是情報前哨站，早安ACGN速報，我是小雛。"
+  },
+  {
+   "say": "經國號和海龍級潛艦，現在可以在《大戰略 S S B 二》裡指揮了！",
+   "show": "經國號和海龍級潛艦，現在可以在《大戰略 SSB2》裡指揮了！"
+  }
+ ],
+ "news": [
+  {
+   "label": "大戰略SSB2第二季",
+   "points": [
+    "支援繁體中文",
+    "新增生產類型台灣",
+    "暫無台海劇本"
+   ],
+   "details": [
+    "第二季更新追加支援繁體中文，社長平岡三知也為此向玩家致歉讓大家久等。",
+    "生產類型台灣的特色是成本效率帶來的快速反應，以及優異的地對空防禦能力。",
+    "被問到台灣海峽題材的劇本地圖，平岡三知表示目前尚無具體計畫。"
+   ],
+   "lines": [
+    {
+     "say": "《大戰略 S S B 二》第二季更新，支援繁體中文，還新增生產類型台灣。",
+     "show": "《大戰略 SSB2》第二季更新，支援繁體中文，還新增生產類型「台灣」。"
+    },
+    {
+     "say": "社長平岡三知說，台灣的特色是快速反應和很強的地對空防禦。",
+     "show": "社長平岡三知說，台灣的特色是快速反應和很強的地對空防禦。"
+    },
+    {
+     "say": "至於台海題材的劇本地圖，目前還沒有具體計畫喔。",
+     "show": "至於台海題材的劇本地圖，目前還沒有具體計畫喔。"
+    }
+   ],
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315779",
+   "link": {
+    "url": "https://gnn.gamer.com.tw/detail.php?sn=315779",
+    "title": "《大戰略 SSB2》製作團隊訪問 反應台灣獨特兵器體系特色",
+    "site": "巴哈姆特電玩資訊站",
+    "description": "由 SystemSoft Beta 開發、發行的現代兵器戰爭模擬遊戲《大戰略 SSB2》（Steam / Nintendo Switch 1|2 / PS5），於近日釋出第二季更新，追加支援繁體中文與生產類型「台灣」。巴哈姆特 GNN 特別書面訪問到 SystemSoft Beta 代表董事兼社長平岡三知，分享此一老牌戰爭模擬遊戲的製作宗旨與發展方向。 《大戰略 SSB2》是有著 41 年歷史的老牌現代兵器戰爭模",
+    "image": "https://p2.bahamut.com.tw/B/2KU/25/36effd58efb9228a245b72fb84219zd5.JPG",
+    "icon": "https://i2.bahamut.com.tw/favicon.svg?v=1689129528"
+   }
+  },
+  {
+   "label": "書與鑰匙的季節定檔",
+   "points": [
+    "2027年1月28日發售",
+    "收錄新章二手奇譚",
+    "Steam體驗版公開"
+   ],
+   "details": [
+    "改編自米澤穗信小說的劇集式冒險遊戲，登上Nintendo Switch與Steam。",
+    "米澤穗信全新撰寫的章節，以二手服飾店只有標價牌被偷的怪事為契機。",
+    "體驗版可搶先玩第1章「913」，但存檔無法繼承至正式版。"
+   ],
+   "lines": [
+    {
+     "say": "米澤穗信原作改編的《書與鑰匙的季節》，二零二七年一月二十八日發售。",
+     "show": "米澤穗信原作改編的《書與鑰匙的季節》，2027年1月28日發售。"
+    },
+    {
+     "say": "還會收錄米澤穗信全新撰寫的章節《二手奇譚》！",
+     "show": "還會收錄米澤穗信全新撰寫的章節《二手奇譚》！"
+    },
+    {
+     "say": "Steam 體驗版已經開放，可以先玩第一章。",
+     "show": "Steam體驗版已經開放，可以先玩第1章。"
+    }
+   ],
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315793",
+   "link": {
+    "url": "https://gnn.gamer.com.tw/detail.php?sn=315793",
+    "title": "米澤穗信原作改編新作《書與鑰匙的季節》確定發售日 將收錄全新撰寫的章節《二手奇譚》",
+    "site": "巴哈姆特電玩資訊站",
+    "description": "集英社遊戲宣布，以米澤穗信小說《書與鑰匙的季節 少年遊蹤》（集英社文庫刊）為原作的劇集式冒險遊戲《書與鑰匙的季節》將於 2027 年 1 月 28 日在 Nintendo Switch / Steam 平台發售。 《書與鑰匙的季節 少年遊蹤》是一款苦澀青春日常推理冒險遊戲，講述圖書委員男子高中生組合堀川次郎與松倉詩門挑戰日常中帶來的謎團。官方表示，遊戲",
+    "image": "https://p2.bahamut.com.tw/B/2KU/22/ae7bccfd660ea074d09f7858a121a4u5.JPG",
+    "icon": "https://i2.bahamut.com.tw/favicon.svg?v=1689129528"
+   }
+  },
+  {
+   "label": "XeGrader plus上Switch",
+   "points": [
+    "11月26日推出",
+    "內含兩種復古模式",
+    "美國日後開放"
+   ],
+   "details": [
+    "內藤時浩製作的復古風射擊遊戲，Switch版全球同步開放下載。",
+    "Steam版另售的MSX2 mode與Origin mode，在Switch版一開始就能玩。",
+    "Switch版目前不含美國，美國預計日後開始下載。"
+   ],
+   "lines": [
+    {
+     "say": "復古射擊《XeGrader plus》Switch 版，十一月二十六日推出。",
+     "show": "復古射擊《XeGrader plus》Switch版，11月26日推出。"
+    },
+    {
+     "say": "Steam 版要另外買的兩種復古模式，Switch 版直接內含！",
+     "show": "Steam版要另外買的兩種復古模式，Switch版直接內含！"
+    }
+   ],
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315796",
+   "link": {
+    "url": "https://gnn.gamer.com.tw/detail.php?sn=315796",
+    "title": "復古風射擊遊戲《XeGrader plus》Switch 版正式推出 完整收錄「MSX2 / PC-88 模式」DLC",
+    "site": "巴哈姆特電玩資訊站",
+    "description": "內藤時浩（Tokihiro NAITO）宣布，以奇幻世界為舞台的機關驅動型動作射擊遊戲《XeGrader plus（ゼグレイダー・プラス）》Nintendo Switch 版已於 11 月 26 日起在全球同步開放下載（美國除外）。 《XeGrader plus》是一款俯瞰視角的復古風格射擊遊戲，攻略關鍵不僅在於精準射擊，還包含關卡探索、觀察與解謎。玩家將操作男戰士或女精靈，在魔物橫",
+    "image": "https://p2.bahamut.com.tw/B/2KU/71/e260a76b6783daa2070863d42a21a675.JPG",
+    "icon": "https://i2.bahamut.com.tw/favicon.svg?v=1689129528"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "《大戰略 S S B 二》每個月都會免費更新劇本地圖，下次會是哪裡呢？以上是情報前哨站 A C G N 速報，我們下次見！",
+   "show": "《大戰略 SSB2》每個月都會免費更新劇本地圖，下次會是哪裡呢？以上是情報前哨站ACGN速報，我們下次見！"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-30",
+ "lang": "zh-TW",
+ "seconds": 59.42,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.3,
+   "show": "這裡是情報前哨站，早安ACGN速報，我是小雛。",
+   "part": 0
+  },
+  {
+   "start": 4.65,
+   "end": 9.13,
+   "show": "經國號和海龍級潛艦，現在可以在《大戰略 SSB2》裡指揮了！",
+   "part": 0
+  },
+  {
+   "start": 9.83,
+   "end": 17.19,
+   "show": "《大戰略 SSB2》第二季更新，支援繁體中文，還新增生產類型「台灣」。",
+   "part": 1
+  },
+  {
+   "start": 17.54,
+   "end": 22.34,
+   "show": "社長平岡三知說，台灣的特色是快速反應和很強的地對空防禦。",
+   "part": 1
+  },
+  {
+   "start": 22.69,
+   "end": 26.37,
+   "show": "至於台海題材的劇本地圖，目前還沒有具體計畫喔。",
+   "part": 1
+  },
+  {
+   "start": 27.07,
+   "end": 32.67,
+   "show": "米澤穗信原作改編的《書與鑰匙的季節》，2027年1月28日發售。",
+   "part": 2
+  },
+  {
+   "start": 33.02,
+   "end": 37.02,
+   "show": "還會收錄米澤穗信全新撰寫的章節《二手奇譚》！",
+   "part": 2
+  },
+  {
+   "start": 37.37,
+   "end": 39.77,
+   "show": "Steam體驗版已經開放，可以先玩第1章。",
+   "part": 2
+  },
+  {
+   "start": 40.47,
+   "end": 44.15,
+   "show": "復古射擊《XeGrader plus》Switch版，11月26日推出。",
+   "part": 3
+  },
+  {
+   "start": 44.5,
+   "end": 48.34,
+   "show": "Steam版要另外買的兩種復古模式，Switch版直接內含！",
+   "part": 3
+  },
+  {
+   "start": 49.04,
+   "end": 59.12,
+   "show": "《大戰略 SSB2》每個月都會免費更新劇本地圖，下次會是哪裡呢？以上是情報前哨站ACGN速報，我們下次見！",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 9.83
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.83,
+   "end": 27.07
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 27.07,
+   "end": 40.47
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 40.47,
+   "end": 49.04
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 49.04,
+   "end": 59.42
+  }
+ ],
+ "made_at": "2026-11-30T15:58:43",
+ "highlight": 0,
+ "name": "2026-11-30-am-acgn-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "acgn",
+ "category_name": "ACGN",
+ "caster": {
+  "name": "小雛"
+ },
+ "audio": "audio/2026-11-30-am-acgn-zh-TW.mp3"
+}

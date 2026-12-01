@@ -1,0 +1,79 @@
+{
+ "format": "myradio/station-1",
+ "name": "情報前哨站",
+ "description": "AI、資安、軟體開發與 ACGN 的重要消息，每天早晚兩次，由各分類的主播用速報播給你聽。",
+ "tagline": "科技情報速報・每天早晚兩次",
+ "url": "https://kz321.github.io/relay-fm/",
+ "repo": "https://github.com/kz321/relay-fm",
+ "logo": "logo.svg",
+ "language": "zh-TW",
+ "languages": [
+  "zh-TW"
+ ],
+ "schedule": {
+  "every": "day",
+  "times": [
+   "08:00",
+   "18:00"
+  ],
+  "timezone": "Asia/Taipei"
+ },
+ "episodes": "episodes.json",
+ "character": {
+  "pack": "character/character.json",
+  "thumbnail": "character/base.png",
+  "note": "角色為 AI 生成，沿用自 myradio 範本"
+ },
+ "credits": [
+  "播放器：myradio（monoradio102，MIT）",
+  "角色：myradio 範本（monoradio102）",
+  "聲音：VoxCPM2（Apache-2.0），依文字描述設計的 AI 聲音"
+ ],
+ "audio": {
+  "dir": "audio",
+  "keep_days": 30
+ },
+ "weather": true,
+ "slots": [
+  {
+   "id": "am",
+   "label": "早",
+   "time": "08:00"
+  },
+  {
+   "id": "pm",
+   "label": "晚",
+   "time": "18:00"
+  }
+ ],
+ "casters": [
+  {
+   "category": "software",
+   "category_name": "軟體開發",
+   "name": "里歐",
+   "character": "character/character.json",
+   "note": "聲音由 VoxCPM2 依文字描述設計（AI 生成）"
+  },
+  {
+   "category": "ai",
+   "category_name": "AI",
+   "name": "米亞",
+   "character": "character/character.json",
+   "note": "聲音由 VoxCPM2 依文字描述設計（AI 生成）"
+  },
+  {
+   "category": "security",
+   "category_name": "資安",
+   "name": "艾琳",
+   "character": "character/character.json",
+   "note": "聲音由 VoxCPM2 依文字描述設計（AI 生成）"
+  },
+  {
+   "category": "acgn",
+   "category_name": "ACGN",
+   "name": "小雛",
+   "character": "character/character.json",
+   "note": "聲音由 VoxCPM2 依文字描述設計（AI 生成）"
+  }
+ ]
+}

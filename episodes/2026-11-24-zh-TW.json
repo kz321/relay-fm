@@ -1,0 +1,302 @@
+{
+ "title": "老舊 ASP.NET 套件漏洞遭利用",
+ "opening": [
+  {
+   "say": "這裡是 A I 科技早報，今天是二零二六年十一月二十四日，星期二。",
+   "show": "這裡是 AI 科技早報，今天是 2026 年 11 月 24 日，星期二。"
+  },
+  {
+   "say": "一個從二零零八年十二月就沒再更新的套件，現在成了駭客實際利用的入口。",
+   "show": "一個從 2008 年 12 月就沒再更新的套件，現在成了駭客實際利用的入口。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ASP.NET 舊套件遭攻擊",
+   "points": [
+    "CVSS 評分 9.3",
+    "單一請求即可遠端執行",
+    "尚無修補，建議停用"
+   ],
+   "details": [
+    "漏洞編號 CVE-2026-131914，影響 Idunno.AntiCsrf 0.9.1.0 與 0.9.1 Beta 版，屬於不安全的反序列化問題。",
+    "Mandiant 指出，攻擊者只要送出一個 HTTP POST 請求，不需事先驗證也不需有效的 CSRF 權杖，就能執行任意程式碼。",
+    "這個開源專案自 2008 年 12 月後就沒有更新，建議改用仍有維護的替代方案，例如 ASP.NET Core 的 IAntiforgery。"
+   ],
+   "lines": [
+    {
+     "say": "停更多年的 A S P 點 NET 套件 Idunno 點 AntiCsrf，遭到實際攻擊。",
+     "show": "停更多年的 ASP.NET 套件 Idunno.AntiCsrf，遭到實際攻擊。"
+    },
+    {
+     "say": "攻擊者只要一個 POST 請求，不用驗證身分就能遠端執行程式碼。",
+     "show": "攻擊者只要一個 POST 請求，不用驗證身分就能遠端執行程式碼。"
+    },
+    {
+     "say": "目前沒有官方修補，還在用的單位應該盡快換掉。",
+     "show": "目前沒有官方修補，還在用的單位應該盡快換掉。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+    "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
+    "site": "The Hacker News",
+    "description": "Hackers are exploiting CVE-2026-131914, a critical unpatched Idunno.AntiCsrf flaw enabling unauthenticated RCE in ASP.NET WebForms.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWv3LP9w9Iv-ZmqonS5mwf1jDE-lTLUcDPxCOvYn3RF87-n2epMtdhqH5xXf-bsIIyKXq6U9qU5T1OQ6_Y3VeytS0CCA4TLJtFDcfcHR-I2EHY3t2e94UPvppaaXG9jDQPj4wNwt6CdwQCmXm5uK16BAp5Fn12DmxUk-Wu5ZwPT2kPQFo37oxSeqc6hX7X/s1700-nu-rw-lo-l85-e365/asp.net.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "CISA 新增兩項遭利用漏洞",
+   "points": [
+    "CISA 新增兩項漏洞",
+    "MailAssure 已修復",
+    "ARTEX 盜用 AI 金鑰"
+   ],
+   "details": [
+    "美國 CISA 週一把 N-able MailAssure 與 MONAI Label 的漏洞列入已遭利用漏洞清單，CVSS 分別為 9.3 與 9.8。",
+    "N-able 表示 11 月 16 日的資安事件已處理完畢，入侵僅限單一伺服器，儀表板與 API 已於 11 月 21 日恢復。",
+    "AWS 指出，ARTEX 最主要的行動是大規模竊取 AI 模型存取憑證，再用偷來的金鑰支付 LLM 推論費用，繼續找更多憑證。"
+   ],
+   "lines": [
+    {
+     "say": "上集提到的 MONAI Label 漏洞，已被美國 C I S A 列入遭利用清單。",
+     "show": "上集提到的 MONAI Label 漏洞，已被美國 CISA 列入遭利用清單。"
+    },
+    {
+     "say": "同批列入的還有 N-able MailAssure，官方說入侵只限一台伺服器。",
+     "show": "同批列入的還有 N-able MailAssure，官方說入侵只限一台伺服器。"
+    },
+    {
+     "say": "A W S 也發現，攻擊框架 ARTEX 用偷來的金鑰，付錢繼續找金鑰。",
+     "show": "AWS 也發現，攻擊框架 ARTEX 用偷來的金鑰，付錢繼續找金鑰。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+    "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+    "site": "The Hacker News",
+    "description": "CISA flags two exploited N-able MailAssure and MONAI Label flaws, including a zero-day AI agents used to gain root shell access.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrPCPwSotVSX8IYSgpSrVceRAIYqba8YSZSlNwD5RjetEhPG6vLRhk_NKkatjg1h-fulZJDm4CucsLvQrEtCO6v0NtuJGo3nZD3mXSHyKpgPrUZMpq7YNpheStYC_AqyMWRfWIFiK9bcHJNAw6pwK9JqirhO8JESKdmsI5Pl8UgtsVsRivmMmMenQ01ClW/s1700-nu-rw-lo-l85-e365/cisa-kev.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "DeNA 推出 AI 社員",
+   "points": [
+    "AI 能分配部門與帳號",
+    "Token 用量換算工時",
+    "內部已有 30 名 AI 社員"
+   ],
+   "details": [
+    "企業可以像配置員工一樣，替 AI 分配部門、專屬帳號與工作內容，在 Slack 等通訊軟體中協作，並由人類員工擔任導師。",
+    "DeNA 把 AI 的 Token 消耗量換算成勤務時間，再設定加班時間上限，防止成本失控。",
+    "配置在會計系統團隊的 AI 社員，8 個工作天內承擔了相當於 52.6 小時的工作量。"
+   ],
+   "lines": [
+    {
+     "say": "日本 DeNA 把內部在用的 A I 代理對外推出，叫做 A I 社員。",
+     "show": "日本 DeNA 把內部在用的 AI 代理對外推出，叫做 AI 社員。"
+    },
+    {
+     "say": "最特別的是，Token 用量換算成勤務時間，還能設加班上限。",
+     "show": "最特別的是，Token 用量換算成勤務時間，還能設加班上限。"
+    },
+    {
+     "say": "服務十一月起開放事前登錄，價格採個別報價。",
+     "show": "服務 11 月起開放事前登錄，價格採個別報價。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/24/dena-ai-employee-services/",
+   "link": {
+    "url": "https://technews.tw/2026/11/24/dena-ai-employee-services/",
+    "title": "日本 DeNA 對外推出 AI 社員服務，首創「加班時間」上限控管 Token 用量",
+    "site": "TechNews 科技新報",
+    "description": "日本遊戲與網路服務大廠 DeNA 於 11 月 20 日宣布，將把內部實際運用的 AI 代理（AI Agent）服務「AI 社員 by DeNA」正式對外推出，讓企業能像配置正式員工一樣，為 AI 分配部門、專屬帳號與工作內容，並直接在日常使用的 Slack 等通訊軟體中協作。該服務主打將 AI 納...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/24135504/HXh9Bz3aIAEtr2w.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "進擊的巨人 3 新影片",
+   "points": [
+    "公開牆內篇實機影片",
+    "Steam 版需求公開",
+    "12 月 10 日發售"
+   ],
+   "details": [
+    "臺灣光榮特庫摩今天公開第二支實機遊玩影片牆內篇，以強化改造兵裝、迷你遊戲等牆內活動為主。",
+    "Steam 版系統需求已在官方網站公開，支援 DLSS 3.0 與 FSR 4.0。",
+    "遊戲預計 2026 年 12 月 10 日發售，一般版建議售價新台幣 1,990 元。"
+   ],
+   "lines": [
+    {
+     "say": "遊戲方面，進擊的巨人三公開第二支實機影片，主打牆內活動。",
+     "show": "遊戲方面，《進擊的巨人 3》公開第二支實機影片，主打牆內活動。"
+    },
+    {
+     "say": "Steam 版系統需求也公開了，遊戲十二月十日發售。",
+     "show": "Steam 版系統需求也公開了，遊戲 12 月 10 日發售。"
+    }
+   ],
+   "url": "https://gnn.gamer.com.tw/detail.php?sn=315482",
+   "link": {
+    "url": "https://gnn.gamer.com.tw/detail.php?sn=315482",
+    "title": "《進擊的巨人 3》實機遊玩影片亮相 同步公開 Steam 版系統需求",
+    "site": "巴哈姆特電玩資訊站",
+    "description": "臺灣光榮特庫摩於今日 11 月 24 日（二）公開戰術狩獵動作遊戲《進擊的巨人 3》（PlayStation 5／Nintendo Switch 2／XBOX Series X|S／Steam）「實機遊玩影片 ② 牆內篇」。附帶一提，「實機遊玩影片 ① 交流・牆外調查篇」也已於 11 月 13 日（五）發表。 在「交流・牆外調查篇」影片中，是透過實機遊玩畫面為玩家介紹本作的新要素「牆外調查」以",
+    "image": "https://p2.bahamut.com.tw/B/2KU/39/5e9043c60d1b9bc0eae5fcb12e217of5.JPG",
+    "icon": "https://i2.bahamut.com.tw/favicon.svg?v=1689129528"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "當攻擊者和企業都開始派 A I 代理上工，誰先管好權限，值得持續觀察。",
+   "show": "當攻擊者和企業都開始派 AI 代理上工，誰先管好權限，值得持續觀察。"
+  },
+  {
+   "say": "以上是 A I 科技早報，我們明天見。",
+   "show": "以上是 AI 科技早報，我們明天見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-24",
+ "lang": "zh-TW",
+ "seconds": 113.963,
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.822,
+   "show": "這裡是 AI 科技早報，今天是 2026 年 11 月 24 日，星期二。",
+   "part": 0
+  },
+  {
+   "start": 9.072,
+   "end": 17.516,
+   "show": "一個從 2008 年 12 月就沒再更新的套件，現在成了駭客實際利用的入口。",
+   "part": 0
+  },
+  {
+   "start": 18.316,
+   "end": 27.205,
+   "show": "停更多年的 ASP.NET 套件 Idunno.AntiCsrf，遭到實際攻擊。",
+   "part": 1
+  },
+  {
+   "start": 27.455,
+   "end": 34.566,
+   "show": "攻擊者只要一個 POST 請求，不用驗證身分就能遠端執行程式碼。",
+   "part": 1
+  },
+  {
+   "start": 34.816,
+   "end": 39.705,
+   "show": "目前沒有官方修補，還在用的單位應該盡快換掉。",
+   "part": 1
+  },
+  {
+   "start": 40.505,
+   "end": 49.172,
+   "show": "上集提到的 MONAI Label 漏洞，已被美國 CISA 列入遭利用清單。",
+   "part": 2
+  },
+  {
+   "start": 49.422,
+   "end": 58.089,
+   "show": "同批列入的還有 N-able MailAssure，官方說入侵只限一台伺服器。",
+   "part": 2
+  },
+  {
+   "start": 58.339,
+   "end": 65.895,
+   "show": "AWS 也發現，攻擊框架 ARTEX 用偷來的金鑰，付錢繼續找金鑰。",
+   "part": 2
+  },
+  {
+   "start": 66.695,
+   "end": 74.251,
+   "show": "日本 DeNA 把內部在用的 AI 代理對外推出，叫做 AI 社員。",
+   "part": 3
+  },
+  {
+   "start": 74.501,
+   "end": 81.168,
+   "show": "最特別的是，Token 用量換算成勤務時間，還能設加班上限。",
+   "part": 3
+  },
+  {
+   "start": 81.418,
+   "end": 86.529,
+   "show": "服務 11 月起開放事前登錄，價格採個別報價。",
+   "part": 3
+  },
+  {
+   "start": 87.329,
+   "end": 94.218,
+   "show": "遊戲方面，《進擊的巨人 3》公開第二支實機影片，主打牆內活動。",
+   "part": 4
+  },
+  {
+   "start": 94.468,
+   "end": 101.357,
+   "show": "Steam 版系統需求也公開了，遊戲 12 月 10 日發售。",
+   "part": 4
+  },
+  {
+   "start": 102.157,
+   "end": 109.713,
+   "show": "當攻擊者和企業都開始派 AI 代理上工，誰先管好權限，值得持續觀察。",
+   "part": 5
+  },
+  {
+   "start": 109.963,
+   "end": 113.963,
+   "show": "以上是 AI 科技早報，我們明天見。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 18.316
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 18.316,
+   "end": 40.505
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 40.505,
+   "end": 66.695
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 66.695,
+   "end": 87.329
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 87.329,
+   "end": 102.157
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.157,
+   "end": 113.963
+  }
+ ],
+ "timing": "estimated",
+ "made_at": "2026-11-24T16:05:27",
+ "highlight": 0
+}

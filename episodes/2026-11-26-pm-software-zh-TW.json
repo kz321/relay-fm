@@ -1,0 +1,190 @@
+{
+ "title": "1Password員工GitHub帳號遭入侵",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間軟體開發速報，我是里歐。",
+   "show": "這裡是情報前哨站，晚間軟體開發速報，我是里歐。"
+  },
+  {
+   "say": "攻擊者只靠一名員工的 GitHub 帳號，就在 1Password 的後端服務植入了惡意程式碼。",
+   "show": "攻擊者只靠一名員工的GitHub帳號，就在1Password的後端服務植入了惡意程式碼。"
+  }
+ ],
+ "news": [
+  {
+   "label": "1Password遭駭原始碼外洩",
+   "points": [
+    "員工GitHub帳號遭入侵",
+    "部分客戶帳號資料被下載",
+    "密碼儲存庫未遭存取"
+   ],
+   "details": [
+    "攻擊者藉此複製不公開儲存庫的原始碼，也存取了CI/CD系統。",
+    "外洩內容包括姓名、電子郵件、帳號識別碼及部分邀請或復原連結中的權杖。",
+    "存放密碼的儲存庫、保護金鑰與帳號復原金鑰都沒有被存取，應用程式也不受影響。"
+   ],
+   "lines": [
+    {
+     "say": "1Password 證實，駭客入侵員工 GitHub 帳號，偷走原始碼並在後端植入惡意程式碼。",
+     "show": "1Password證實，駭客入侵員工GitHub帳號，偷走原始碼並在後端植入惡意程式碼。"
+    },
+    {
+     "say": "部分客戶的姓名、電子郵件等帳號資料被下載，但密碼儲存庫和金鑰沒被碰到。",
+     "show": "部分客戶的姓名、電子郵件等帳號資料被下載，但密碼儲存庫和金鑰沒被碰到。"
+    },
+    {
+     "say": "公司已停用帳號、撤銷權杖，並輪替所有可能外洩的內部憑證。",
+     "show": "公司已停用帳號、撤銷權杖，並輪替所有可能外洩的內部憑證。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180820",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180820",
+    "title": "駭客入侵1Password員工GitHub帳號竊走公司原始碼，植入惡意程式碼下載客戶資料",
+    "site": "iThome",
+    "description": "密碼管理服務業者1Password揭露資安事件，駭客透過員工的GitHub帳號竊取公司原始碼，並在後端服務植入惡意程式碼，導致部分客戶帳號資料外洩",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1126-1password-960.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "GoLand功能進駐VS Code",
+   "points": [
+    "Go by GoLand公開預覽",
+    "整個專案跨模組分析",
+    "預覽版免費30天到期"
+   ],
+   "details": [
+    "擴充套件透過LSP與DAP，把GoLand的導覽、重構與除錯帶進Cursor和VS Code。",
+    "在34個模組、近9,300萬行的儲存庫中，跳至符號定義只要11毫秒。",
+    "每個預覽版發布30天後到期，1.0正式版推出後將需要授權，收費方式未公布。"
+   ],
+   "lines": [
+    {
+     "say": "JetBrains 推出 Go by GoLand 擴充套件，讓 Cursor 和 V S Code 也能用 GoLand 的分析功能。",
+     "show": "JetBrains推出Go by GoLand擴充套件，讓Cursor和VS Code也能用GoLand的分析功能。"
+    },
+    {
+     "say": "它會分析整個專案，在近九千三百萬行的程式庫裡跳到定義只要十一毫秒。",
+     "show": "它會分析整個專案，在近9,300萬行的程式庫裡跳到定義只要11毫秒。"
+    },
+    {
+     "say": "預覽版目前免費，但一點零正式版之後就要取得授權。",
+     "show": "預覽版目前免費，但1.0正式版之後就要取得授權。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180812",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180812",
+    "title": "JetBrains推出Go by GoLand擴充套件，讓Cursor與VS Code跨模組分析大型Go專案",
+    "site": "iThome",
+    "description": "JetBrains公開預覽Go by GoLand，讓Cursor與VS Code使用者免費試用GoLand的跨模組程式碼搜尋、資料流分析、重構及除錯功能",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/jetbrains-go-by-goland-cursor-vscode-banner-1440x630.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "1Password 的調查還在進行，後續細節值得留意，以上是情報前哨站軟體開發速報，我們下次見。",
+   "show": "1Password的調查還在進行，後續細節值得留意，以上是情報前哨站軟體開發速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-26",
+ "lang": "zh-TW",
+ "seconds": 48.61,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 3.98,
+   "show": "這裡是情報前哨站，晚間軟體開發速報，我是里歐。",
+   "part": 0
+  },
+  {
+   "start": 4.33,
+   "end": 8.81,
+   "show": "攻擊者只靠一名員工的GitHub帳號，就在1Password的後端服務植入了惡意程式碼。",
+   "part": 0
+  },
+  {
+   "start": 9.51,
+   "end": 15.11,
+   "show": "1Password證實，駭客入侵員工GitHub帳號，偷走原始碼並在後端植入惡意程式碼。",
+   "part": 1
+  },
+  {
+   "start": 15.46,
+   "end": 20.9,
+   "show": "部分客戶的姓名、電子郵件等帳號資料被下載，但密碼儲存庫和金鑰沒被碰到。",
+   "part": 1
+  },
+  {
+   "start": 21.25,
+   "end": 25.73,
+   "show": "公司已停用帳號、撤銷權杖，並輪替所有可能外洩的內部憑證。",
+   "part": 1
+  },
+  {
+   "start": 26.43,
+   "end": 31.87,
+   "show": "JetBrains推出Go by GoLand擴充套件，讓Cursor和VS Code也能用GoLand的分析功能。",
+   "part": 2
+  },
+  {
+   "start": 32.22,
+   "end": 37.5,
+   "show": "它會分析整個專案，在近9,300萬行的程式庫裡跳到定義只要11毫秒。",
+   "part": 2
+  },
+  {
+   "start": 37.85,
+   "end": 41.37,
+   "show": "預覽版目前免費，但1.0正式版之後就要取得授權。",
+   "part": 2
+  },
+  {
+   "start": 42.07,
+   "end": 48.31,
+   "show": "1Password的調查還在進行，後續細節值得留意，以上是情報前哨站軟體開發速報，我們下次見。",
+   "part": 3
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 9.51
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.51,
+   "end": 26.43
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 26.43,
+   "end": 42.07
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 42.07,
+   "end": 48.61
+  }
+ ],
+ "made_at": "2026-11-26T18:58:07",
+ "highlight": 0,
+ "name": "2026-11-26-pm-software-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "software",
+ "category_name": "軟體開發",
+ "caster": {
+  "name": "里歐"
+ },
+ "audio": "audio/2026-11-26-pm-software-zh-TW.mp3"
+}

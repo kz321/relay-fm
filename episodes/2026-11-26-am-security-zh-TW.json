@@ -1,0 +1,400 @@
+{
+ "title": "GeoServer 兩漏洞遭積極利用",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。"
+  },
+  {
+   "say": "GeoServer 的記住我功能，簽章金鑰竟然寫死成 geoserver 這個字。",
+   "show": "GeoServer 的「記住我」功能，簽章金鑰竟然寫死成 geoserver 這個字。"
+  }
+ ],
+ "news": [
+  {
+   "label": "GeoServer 漏洞遭利用",
+   "points": [
+    "兩漏洞已遭利用",
+    "可串成未驗證 RCE",
+    "盡快更新至 3.0.2"
+   ],
+   "details": [
+    "watchTowr 指出，CVE-2026-120705 與 CVE-2026-129243 正遭積極利用，攻擊者會先送出探測確認伺服器有漏洞。",
+    "Eye Security 表示，檔案讀取漏洞可搭配寫死的簽章金鑰偽造管理員 Cookie，再透過 JDBC 設定執行程式碼。",
+    "官方建議盡快更新至 2.27.7、2.28.6 或 3.0.2 版。"
+   ],
+   "lines": [
+    {
+     "say": "GeoServer 有兩個剛修補的漏洞，已經被攻擊者積極利用。",
+     "show": "GeoServer 有兩個剛修補的漏洞，已經被攻擊者積極利用。"
+    },
+    {
+     "say": "研究人員指出，多個漏洞可串成不需驗證的遠端程式碼執行。",
+     "show": "研究人員指出，多個漏洞可串成不需驗證的遠端程式碼執行。"
+    },
+    {
+     "say": "請盡快更新到二點二七點七、二點二八點六或三點零點二版。",
+     "show": "請盡快更新到 2.27.7、2.28.6 或 3.0.2 版。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+    "site": "The Hacker News",
+    "description": "Attackers are exploiting two newly patched GeoServer flaws that could enable file disclosure and authorization bypass without authentication.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhi8jBS9UW1bUouUo2cLun5A5rtqPOFJoVQctV4ZsoX9uuMottAxM0HLjLZrvTVGU1GtrewszjOwVMBkvHgyFIBsOndc049nwMidNiVnnoKCOePOhy-XDsjiVjxFvubbxn-Z6ca8VJAxxgLmyQ9KGYBRMWV5GP2et02dmXzcG3jKJw1p_njPdaPuJAaxAz1/s1700-nu-rw-lo-l85-e365/geoserver.png",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "Drupal 攻擊細節曝光",
+   "points": [
+    "耗盡資源騙過安裝器",
+    "寫入含 PHP 的資料庫",
+    "已有修補版本"
+   ],
+   "details": [
+    "Searchlight Cyber 發現，耗盡伺服器資源可讓 Drupal 誤以為網站尚未安裝，重新進入 install.php。",
+    "攻擊者可建立副檔名為 .php 的 SQLite 資料庫，再把 PHP 程式碼當成網站名稱寫入。",
+    "問題已在 Drupal 11.4.13、11.3.22 與 10.6.22 修正。"
+   ],
+   "lines": [
+    {
+     "say": "Drupal 重大漏洞的攻擊細節出爐，關鍵是故意耗盡伺服器資源。",
+     "show": "Drupal 重大漏洞的攻擊細節出爐，關鍵是故意耗盡伺服器資源。"
+    },
+    {
+     "say": "這會讓 Drupal 誤判網站沒安裝，攻擊者就能重跑安裝流程。",
+     "show": "這會讓 Drupal 誤判網站沒安裝，攻擊者就能重跑安裝流程。"
+    },
+    {
+     "say": "C I S A 要求聯邦機關在十一月二十七日前完成修補。",
+     "show": "CISA 要求聯邦機關在 11 月 27 日前完成修補。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+    "site": "The Hacker News",
+    "description": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation | Read more hacking news on The Hacker News cybersecurity news website and learn how to protect against cyberattacks and software vulnerabilities.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s1700-nu-rw-lo-l85-e365/drupal.gif",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "35 億筆帳密外洩",
+   "points": [
+    "兩個公開資料庫",
+    "疑來自竊密程式",
+    "存取已被封鎖"
+   ],
+   "details": [
+    "兩個未加密的公開資料庫合計暴露超過 35 億筆登入資料與文件，Google 帳號占比最多。",
+    "資料並非企業伺服器遭駭，而是疑似由資訊竊取惡意程式從受感染的個人裝置擷取。",
+    "研究人員已通知主機供應商封鎖存取，但資料是否已被下載利用仍待釐清。"
+   ],
+   "lines": [
+    {
+     "say": "兩個未加密的公開資料庫，合計暴露超過三十五億筆登入資料與文件。",
+     "show": "兩個未加密的公開資料庫，合計暴露超過 35 億筆登入資料與文件。"
+    },
+    {
+     "say": "資料疑似是竊密程式從個人裝置擷取，不是企業伺服器被駭。",
+     "show": "資料疑似是竊密程式從個人裝置擷取，不是企業伺服器被駭。"
+    }
+   ],
+   "url": "https://infosecu.technews.tw/2026/11/26/google-amazon-and-netflix-logins-turn-up-in-a-staggering-password-leak/",
+   "link": {
+    "url": "https://infosecu.technews.tw/2026/11/26/google-amazon-and-netflix-logins-turn-up-in-a-staggering-password-leak/",
+    "title": "公開資料庫曝 35 億筆帳密與文件，Google、亞馬遜、Netflix 等主流服務受波及",
+    "site": "TechNews 科技新報",
+    "description": "資安研究人員近日揭露，網路上出現兩個彼此無關、且未加密保護的公開資料庫，合計暴露超過 35 億筆登入資料與文件，牽涉 Google、亞馬遜（Amazon）、Netflix、PayPal 等多個主流服務。這起事件被視為近年規模極大的帳密外洩之一，也再次凸顯個人裝置遭惡意程式感染後，帳號資料可能被大量蒐...",
+    "image": "https://img.technews.tw/wp-content/uploads/2024/12/17143821/spyware.jpeg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "FinCEN 系統遭入侵",
+   "points": [
+    "部分系統遭未授權存取",
+    "已讓部分系統離線",
+    "申報期限延至 12/30"
+   ],
+   "details": [
+    "美國財政部金融犯罪執法網 FinCEN 表示，有限範圍的系統遭未經授權存取。",
+    "FinCEN 預防性地讓部分系統離線，但未說明涉及哪些系統。",
+    "原訂 11 月 18 日至 12 月 29 日到期的特定申報，可延至 12 月 30 日提交。"
+   ],
+   "lines": [
+    {
+     "say": "美國財政部的 FinCEN 遭到入侵，已讓部分系統先行離線。",
+     "show": "美國財政部的 FinCEN 遭到入侵，已讓部分系統先行離線。"
+    },
+    {
+     "say": "目前還不清楚入侵何時開始、資料有沒有外流。",
+     "show": "目前還不清楚入侵何時開始、資料有沒有外流。"
+    }
+   ],
+   "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+   "link": {
+    "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+    "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+    "site": "The Hacker News",
+    "description": "U.S. Treasury's FinCEN confirms unauthorized access to a limited subset of its systems and takes some systems offline as a precaution.",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJn89Gr-RFxS6UFEzrbUZ5Ys11fK1OwvmMYUPl29eJudnlmmp7Q34p8O0DqV8SvGu4whZke8tiysvZNQWeE4Tm3zRhJSpojYAagBXGUEVM5w6lAw2Z5C-lfRaC2IwOYrnwQSWxwso31woM4CSoluNEjA3N0gFe0RQpsV0r3MCobiKFArLMa1or-QTIBcQ/s1700-nu-rw-lo-l85-e365/fincern.jpg",
+    "icon": "https://thehackernews.com/downloads/favicon.ico"
+   }
+  },
+  {
+   "label": "NCSC 警告 AI 輔助攻擊",
+   "points": [
+    "9 月起顯著增加",
+    "鎖定企業技術債",
+    "提出 8 項防禦建議"
+   ],
+   "details": [
+    "英國 NCSC 指出，自今年 9 月以來 AI 輔助網路攻擊顯著增加，部分事件造成服務中斷或入侵。",
+    "攻擊者利用的多是外洩憑證、組態錯誤、預設登入等技術債，而非新型漏洞。",
+    "NCSC 建議重新檢視對外開放的資產、加快修補速度，並部署誘餌資料等欺敵措施。"
+   ],
+   "lines": [
+    {
+     "say": "英國 N C S C 警告，A I 代理讓攻擊者幾分鐘內就可能找到企業弱點。",
+     "show": "英國 NCSC 警告，AI 代理讓攻擊者幾分鐘內就可能找到企業弱點。"
+    },
+    {
+     "say": "被利用的多半是多年累積的技術債，像是外洩的憑證和預設帳密。",
+     "show": "被利用的多半是多年累積的技術債，像是外洩的憑證和預設帳密。"
+    },
+    {
+     "say": "N C S C 認為，目前看到的攻擊幾乎都能靠既有資安措施防範。",
+     "show": "NCSC 認為，目前看到的攻擊幾乎都能靠既有資安措施防範。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180781",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180781",
+    "title": "英國NCSC示警AI輔助網路攻擊顯著增加，駭客數分鐘內就可能利用企業既有資安弱點",
+    "site": "iThome",
+    "description": "英國NCSC指出，自今年9月以來，AI輔助網路攻擊顯著增加，駭客利用AI代理式攻擊框架，從發現企業既有資安弱點到加以利用，可能僅需數分鐘。不過，目前觀測到的攻擊幾乎都能透過落實基本資安防護措施及零信任架構加以防範",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/1126-ncsc-960-jpg.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "後量子遷移從盤點開始",
+   "points": [
+    "先竊取後解密威脅",
+    "Q-Day 預估提前",
+    "遷移分六階段"
+   ],
+   "details": [
+    "資策會資安所長李榮三指出，國家級駭客現在就能攔截儲存加密資料，等量子電腦成熟再解開。",
+    "業界對 Q-Day 的預估已從 2031 年提前至 2029 年。",
+    "資策會將遷移分為六階段，其中第一步資產盤點投入的人力成本最高。"
+   ],
+   "lines": [
+    {
+     "say": "資策會提醒，駭客現在攔下的加密資料，等量子電腦成熟就可能被解開。",
+     "show": "資策會提醒，駭客現在攔下的加密資料，等量子電腦成熟就可能被解開。"
+    },
+    {
+     "say": "第一步是盤點，大型銀行單一事業單位的加密項目就有三四萬項。",
+     "show": "第一步是盤點，大型銀行單一事業單位的加密項目就有三、四萬項。"
+    }
+   ],
+   "url": "https://infosecu.technews.tw/2026/11/26/aes-hndl-pqc-poc-q-day/",
+   "link": {
+    "url": "https://infosecu.technews.tw/2026/11/26/aes-hndl-pqc-poc-q-day/",
+    "title": "量子電腦還沒破解加密，企業為何現在就要準備？資策會揭後量子遷移第一步",
+    "site": "TechNews 科技新報",
+    "description": "近期資安危機頻傳，繼 11 月初永豐銀行新網銀 App 發生異常轉帳事件，駭客在數小時內轉走超過 400 名客戶、共新台幣 4,176 萬元。不過一週的時間，華南銀行與台北富邦銀行也傳出用戶款項無故遭人轉走，引發外界對金融業資安防線的疑慮。 事實上，這些攻擊仍建立在「找到系統漏洞」的前提上。一旦進入...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/11/24102816/photo_main_medium.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "FinCEN 還沒說明是否有資料被查看或帶走，後續揭露值得留意。以上是情報前哨站資安速報，我們下次見。",
+   "show": "FinCEN 還沒說明是否有資料被查看或帶走，後續揭露值得留意。以上是情報前哨站資安速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-26",
+ "lang": "zh-TW",
+ "seconds": 109.8,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，早安資安速報，我是艾琳。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 10.41,
+   "show": "GeoServer 的「記住我」功能，簽章金鑰竟然寫死成 geoserver 這個字。",
+   "part": 0
+  },
+  {
+   "start": 11.11,
+   "end": 15.27,
+   "show": "GeoServer 有兩個剛修補的漏洞，已經被攻擊者積極利用。",
+   "part": 1
+  },
+  {
+   "start": 15.62,
+   "end": 22.18,
+   "show": "研究人員指出，多個漏洞可串成不需驗證的遠端程式碼執行。",
+   "part": 1
+  },
+  {
+   "start": 22.53,
+   "end": 28.13,
+   "show": "請盡快更新到 2.27.7、2.28.6 或 3.0.2 版。",
+   "part": 1
+  },
+  {
+   "start": 28.83,
+   "end": 34.91,
+   "show": "Drupal 重大漏洞的攻擊細節出爐，關鍵是故意耗盡伺服器資源。",
+   "part": 2
+  },
+  {
+   "start": 35.26,
+   "end": 40.38,
+   "show": "這會讓 Drupal 誤判網站沒安裝，攻擊者就能重跑安裝流程。",
+   "part": 2
+  },
+  {
+   "start": 40.73,
+   "end": 46.49,
+   "show": "CISA 要求聯邦機關在 11 月 27 日前完成修補。",
+   "part": 2
+  },
+  {
+   "start": 47.19,
+   "end": 53.43,
+   "show": "兩個未加密的公開資料庫，合計暴露超過 35 億筆登入資料與文件。",
+   "part": 3
+  },
+  {
+   "start": 53.78,
+   "end": 59.54,
+   "show": "資料疑似是竊密程式從個人裝置擷取，不是企業伺服器被駭。",
+   "part": 3
+  },
+  {
+   "start": 60.24,
+   "end": 64.88,
+   "show": "美國財政部的 FinCEN 遭到入侵，已讓部分系統先行離線。",
+   "part": 4
+  },
+  {
+   "start": 65.23,
+   "end": 70.19,
+   "show": "目前還不清楚入侵何時開始、資料有沒有外流。",
+   "part": 4
+  },
+  {
+   "start": 70.89,
+   "end": 76.33,
+   "show": "英國 NCSC 警告，AI 代理讓攻擊者幾分鐘內就可能找到企業弱點。",
+   "part": 5
+  },
+  {
+   "start": 76.68,
+   "end": 82.28,
+   "show": "被利用的多半是多年累積的技術債，像是外洩的憑證和預設帳密。",
+   "part": 5
+  },
+  {
+   "start": 82.63,
+   "end": 88.23,
+   "show": "NCSC 認為，目前看到的攻擊幾乎都能靠既有資安措施防範。",
+   "part": 5
+  },
+  {
+   "start": 88.93,
+   "end": 94.85,
+   "show": "資策會提醒，駭客現在攔下的加密資料，等量子電腦成熟就可能被解開。",
+   "part": 6
+  },
+  {
+   "start": 95.2,
+   "end": 100.32,
+   "show": "第一步是盤點，大型銀行單一事業單位的加密項目就有三、四萬項。",
+   "part": 6
+  },
+  {
+   "start": 101.02,
+   "end": 109.5,
+   "show": "FinCEN 還沒說明是否有資料被查看或帶走，後續揭露值得留意。以上是情報前哨站資安速報，我們下次見。",
+   "part": 7
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 11.11
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 11.11,
+   "end": 28.83
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.83,
+   "end": 47.19
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.19,
+   "end": 60.24
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 60.24,
+   "end": 70.89
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 70.89,
+   "end": 88.93
+  },
+  {
+   "kind": "news",
+   "index": 5,
+   "start": 88.93,
+   "end": 101.02
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 101.02,
+   "end": 109.8
+  }
+ ],
+ "made_at": "2026-11-26T12:05:54",
+ "highlight": 0,
+ "name": "2026-11-26-am-security-zh-TW",
+ "slot": "am",
+ "slot_label": "早",
+ "category": "security",
+ "category_name": "資安",
+ "caster": {
+  "name": "艾琳"
+ },
+ "audio": "audio/2026-11-26-am-security-zh-TW.mp3"
+}

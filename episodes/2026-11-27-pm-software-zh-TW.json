@@ -1,0 +1,250 @@
+{
+ "title": "假求職測驗藏惡意NuGet套件",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間軟體開發速報，我是里歐。",
+   "show": "這裡是情報前哨站，晚間軟體開發速報，我是里歐。"
+  },
+  {
+   "say": "一份要求你別碰 FileButton 控制項的求職測驗，裡面藏的是惡意 NuGet 套件。",
+   "show": "一份要求你別碰FileButton控制項的求職測驗，裡面藏的是惡意NuGet套件。"
+  }
+ ],
+ "news": [
+  {
+   "label": "假求職測驗散布惡意套件",
+   "points": [
+    "鎖定.NET開發人員",
+    "13個惡意NuGet套件",
+    "以GitHub當C2管道"
+   ],
+   "details": [
+    "攻擊者偽造求職技術測驗，要求應徵者用Visual Studio 2026建置並執行GitHub專案。",
+    "Socket發現13個惡意NuGet套件，分布於4個帳號、涵蓋28個版本，活動可追溯至今年7月。",
+    "惡意程式利用GitHub儲存庫作為C2通訊管道，會竊取Chrome設定檔資料，並透過Telegram回報狀態。"
+   ],
+   "lines": [
+    {
+     "say": "資安公司 Socket 發現，有人偽造求職技術測驗，專門鎖定點 NET 開發人員。",
+     "show": "資安公司Socket發現，有人偽造求職技術測驗，專門鎖定.NET開發人員。"
+    },
+    {
+     "say": "測驗專案預先放了惡意 NuGet 套件，總共十三個，分布在四個帳號。",
+     "show": "測驗專案預先放了惡意NuGet套件，總共13個，分布在4個帳號。"
+    },
+    {
+     "say": "專案還要求應徵者別修改 FileButton 控制項，因為惡意程式碼就藏在裡面。",
+     "show": "專案還要求應徵者別修改FileButton控制項，因為惡意程式碼就藏在裡面。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180860",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180860",
+    "title": "假求職測驗暗藏惡意NuGet套件，駭客藉開發人員應徵流程散布惡意軟體",
+    "site": "iThome",
+    "description": "鎖定求職的軟體開發人員的攻擊蔓延到NuGet套件儲存庫！資安公司Socket揭露將惡意程式碼包裝成NuGet套件的攻擊活動，駭客誘使應徵者在本機開發環境執行測驗程式碼，藉此入侵開發人員設備",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/db7947cb68178fd60c85bd9c05eb02a71a39d0e1-156.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "PolinRider轉向Python",
+   "points": [
+    "污染375個儲存庫",
+    "58行Python載入程式",
+    "以太坊交易藏惡意碼"
+   ],
+   "details": [
+    "SafeDep在375個公開GitHub儲存庫發現相同載入程式，涉及260個帳號。",
+    "載入程式常藏在session.py、transport.py等檔案，啟動程式或執行pytest就可能觸發。",
+    "程式向Ethplorer API查詢攻擊者的以太坊錢包交易，解碼後還原成JavaScript交給Node.js執行。"
+   ],
+   "lines": [
+    {
+     "say": "北韓駭客的 PolinRider 攻擊，開始把範圍擴大到 Python 專案。",
+     "show": "北韓駭客的PolinRider攻擊，開始把範圍擴大到Python專案。"
+    },
+    {
+     "say": "惡意載入程式直接藏在原始碼裡，一般相依套件掃描不容易發現。",
+     "show": "惡意載入程式直接藏在原始碼裡，一般相依套件掃描不容易發現。"
+    },
+    {
+     "say": "惡意程式碼透過以太坊交易資料傳遞，藉此躲避網域或 I P 追蹤。",
+     "show": "惡意程式碼透過以太坊交易資料傳遞，藉此躲避網域或IP追蹤。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180858",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180858",
+    "title": "北韓駭客從事供應鏈攻擊PolinRider，污染逾375個GitHub儲存庫以散布惡意軟體",
+    "site": "iThome",
+    "description": "資安公司SafeDep揭露，北韓駭客將惡意軟體攻擊活動PolinRider擴大至Python專案，透過GitHub儲存庫植入僅58行的Python載入程式，利用以太坊區塊鏈交易資料取得惡意JavaScript，再連線至C2伺服器下載後續程式碼，研究人員已在375個公開儲存庫發現相關程式碼，涉及260個GitHub帳號",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/polinrider-python-loader-ethereum-calldata-chain.337nsjz-eru2s-156.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "駭客加速採用ARTEX",
+   "points": [
+    "至少6個駭客組織採用",
+    "5分鐘竊取Key Vault",
+    "WPIDE修補RCE漏洞"
+   ],
+   "details": [
+    "微軟指出，中國及北韓國家級駭客等至少6個組織，已將AI自主滲透測試框架ARTEX納入武器庫。",
+    "攻擊者曾用AI代理人從GitHub搜尋外洩憑證，再竊取Azure Key Vault資料，全程僅花5分鐘。",
+    "WordPress外掛WPIDE的漏洞CVE-2026-124251影響3.6.0至3.6.4版，已於3.6.5版修補。"
+   ],
+   "lines": [
+    {
+     "say": "微軟指出，至少六個駭客組織已把 A I 自主滲透測試框架 ARTEX 納入武器庫。",
+     "show": "微軟指出，至少6個駭客組織已把AI自主滲透測試框架ARTEX納入武器庫。"
+    },
+    {
+     "say": "攻擊者用 A I 代理人從 GitHub 找外洩憑證，五分鐘就竊取 Azure Key Vault 資料。",
+     "show": "攻擊者用AI代理人從GitHub找外洩憑證，5分鐘就竊取Azure Key Vault資料。"
+    },
+    {
+     "say": "另外，WordPress 外掛 WPIDE 修補了遠端程式碼執行漏洞，請更新到三點六點五版。",
+     "show": "另外，WordPress外掛WPIDE修補了遠端程式碼執行漏洞，請更新到3.6.5版。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180851",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180851",
+    "title": "【資安日報】11月27日，中國及北韓駭客皆已於武器庫中加入ARTEX",
+    "site": "iThome",
+    "description": "微軟揭露，至少6個駭客組織已開始利用AI自主滲透測試框架ARTEX發動攻擊，包括來自中國及北韓的駭客。在微軟觀察到的一起攻擊中，AI代理人從搜尋GitHub上的外洩憑證，到竊取Azure Key Vault資料，前後僅花了5分鐘",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/ithomezi_an_ri_bao_v3_-_1127.jpg",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "接下來，測驗專案和原始碼本身是否可信，值得開發者多留一份心。以上是情報前哨站軟體開發速報，我們下次見。",
+   "show": "接下來，測驗專案和原始碼本身是否可信，值得開發者多留一份心。以上是情報前哨站軟體開發速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-27",
+ "lang": "zh-TW",
+ "seconds": 64.41,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 3.98,
+   "show": "這裡是情報前哨站，晚間軟體開發速報，我是里歐。",
+   "part": 0
+  },
+  {
+   "start": 4.33,
+   "end": 9.13,
+   "show": "一份要求你別碰FileButton控制項的求職測驗，裡面藏的是惡意NuGet套件。",
+   "part": 0
+  },
+  {
+   "start": 9.83,
+   "end": 14.79,
+   "show": "資安公司Socket發現，有人偽造求職技術測驗，專門鎖定.NET開發人員。",
+   "part": 1
+  },
+  {
+   "start": 15.14,
+   "end": 19.3,
+   "show": "測驗專案預先放了惡意NuGet套件，總共13個，分布在4個帳號。",
+   "part": 1
+  },
+  {
+   "start": 19.65,
+   "end": 24.61,
+   "show": "專案還要求應徵者別修改FileButton控制項，因為惡意程式碼就藏在裡面。",
+   "part": 1
+  },
+  {
+   "start": 25.31,
+   "end": 29.47,
+   "show": "北韓駭客的PolinRider攻擊，開始把範圍擴大到Python專案。",
+   "part": 2
+  },
+  {
+   "start": 29.82,
+   "end": 33.82,
+   "show": "惡意載入程式直接藏在原始碼裡，一般相依套件掃描不容易發現。",
+   "part": 2
+  },
+  {
+   "start": 34.17,
+   "end": 38.81,
+   "show": "惡意程式碼透過以太坊交易資料傳遞，藉此躲避網域或IP追蹤。",
+   "part": 2
+  },
+  {
+   "start": 39.51,
+   "end": 44.79,
+   "show": "微軟指出，至少6個駭客組織已把AI自主滲透測試框架ARTEX納入武器庫。",
+   "part": 3
+  },
+  {
+   "start": 45.14,
+   "end": 49.62,
+   "show": "攻擊者用AI代理人從GitHub找外洩憑證，5分鐘就竊取Azure Key Vault資料。",
+   "part": 3
+  },
+  {
+   "start": 49.97,
+   "end": 55.89,
+   "show": "另外，WordPress外掛WPIDE修補了遠端程式碼執行漏洞，請更新到3.6.5版。",
+   "part": 3
+  },
+  {
+   "start": 56.59,
+   "end": 64.11,
+   "show": "接下來，測驗專案和原始碼本身是否可信，值得開發者多留一份心。以上是情報前哨站軟體開發速報，我們下次見。",
+   "part": 4
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 9.83
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 9.83,
+   "end": 25.31
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 25.31,
+   "end": 39.51
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 39.51,
+   "end": 56.59
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 56.59,
+   "end": 64.41
+  }
+ ],
+ "made_at": "2026-11-27T18:31:32",
+ "highlight": 0,
+ "name": "2026-11-27-pm-software-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "software",
+ "category_name": "軟體開發",
+ "caster": {
+  "name": "里歐"
+ },
+ "audio": "audio/2026-11-27-pm-software-zh-TW.mp3"
+}

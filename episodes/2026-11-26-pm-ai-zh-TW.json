@@ -1,0 +1,340 @@
+{
+ "title": "Google要求AI代理改走MCP",
+ "opening": [
+  {
+   "say": "這裡是情報前哨站，晚間 A I 速報，我是米亞。",
+   "show": "這裡是情報前哨站，晚間AI速報，我是米亞。"
+  },
+  {
+   "say": "Google 公開的 Gmail M C P 伺服器能搜尋、能建草稿，卻不能寄信。",
+   "show": "Google公開的Gmail MCP伺服器能搜尋、能建草稿，卻不能寄信。"
+  }
+ ],
+ "news": [
+  {
+   "label": "Workspace強制代理走MCP",
+   "points": [
+    "2027年2月1日起生效",
+    "Gmail MCP無法寄信",
+    "資料保存上限30天"
+   ],
+   "details": [
+    "AI代理存取Gmail、Drive、Calendar等Workspace服務，必須透過Google的MCP伺服器。",
+    "公開版不能寄信、回覆、轉寄或修改草稿，這些工具需要合作夥伴權限。",
+    "新條款允許Google將嵌入向量、記憶索引等資料的保存期限限制在30天。"
+   ],
+   "lines": [
+    {
+     "say": "Google 規定，二零二七年二月一日起，A I 代理存取 Workspace 必須走官方 M C P 伺服器。",
+     "show": "Google規定，2027年2月1日起，AI代理存取Workspace必須走官方MCP伺服器。"
+    },
+    {
+     "say": "問題是公開版 Gmail 伺服器不能寄信，也不能修改已建立的草稿。",
+     "show": "問題是公開版Gmail伺服器不能寄信，也不能修改已建立的草稿。"
+    },
+    {
+     "say": "這些功能只開放給合作夥伴，獨立開發者大約只剩兩個月可以因應。",
+     "show": "這些功能只開放給合作夥伴，獨立開發者大約只剩兩個月可以因應。"
+    }
+   ],
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "link": {
+    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+    "title": "Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email | Tech Stackups",
+    "site": "techstackups.com",
+    "description": "From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the deadline.",
+    "image": "https://techstackups.com/img/articles/google-workspace-agent-api/cover.jpg",
+    "icon": "https://techstackups.com/img/favicon.png"
+   }
+  },
+  {
+   "label": "AI解物理難題答對98%",
+   "points": [
+    "50道未公開物理題",
+    "GPT-6-Astra答對49題",
+    "每題成本不到3美元"
+   ],
+   "details": [
+    "TheoPhysEval的題目從未發表，通常需要頂尖研究者花一整天完成。",
+    "Claude Opus 5.5則拿下92%的正確率，緊追在後。",
+    "跑完整套50題的總花費只約116美元，評測在發布前就已接近飽和。"
+   ],
+   "lines": [
+    {
+     "say": "印度研究團隊用五十道未公開的理論物理題測試 A I，G P T 六 Astra 答對四十九題。",
+     "show": "印度研究團隊用50道未公開的理論物理題測試AI，GPT-6-Astra答對49題。"
+    },
+    {
+     "say": "平均每題成本不到三美元，今年九月時頂尖模型還只能解出約百分之六十。",
+     "show": "平均每題成本不到3美元，今年9月時頂尖模型還只能解出約60%。"
+    },
+    {
+     "say": "團隊表示不打算推出第二版評測。",
+     "show": "團隊表示不打算推出第二版評測。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/26/ai-reshaping-theoretical-physics/",
+   "link": {
+    "url": "https://technews.tw/2026/11/26/ai-reshaping-theoretical-physics/",
+    "title": "AI 解理論物理難題正確率 98%，每題成本不到 3 美元",
+    "site": "TechNews 科技新報",
+    "description": "印度班加羅爾國際理論科學中心（ICTS）理論物理學教授蘇弗拉特·拉朱（Suvrat Raju）與研究團隊，近期針對前沿人工智慧（AI）在理論物理推導上的實力展開實測，意外催生出全新評測基準「TheoPhysEval」。最新測試結果顯示，領先的 AI 模型不僅能以極低成本解開頂尖學者需耗時一整天的難題...",
+    "image": "https://img.technews.tw/wp-content/uploads/2021/07/12151924/artificial-intelligence-4469138_1920-e1642650261372.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "澳洲AI聊天機器人新法",
+   "points": [
+    "數位注意義務法案通過",
+    "罰款可達全球營收5%",
+    "預計12個月後生效"
+   ],
+   "details": [
+    "社群媒體、線上遊戲與AI聊天機器人業者須主動防範嚴重傷害。",
+    "罰款上限為全球營收5%或1.092億澳元，取較高者，並新增民事訴訟權。",
+    "業者須評估成癮設計等風險，例如無限捲動與按讚數。"
+   ],
+   "lines": [
+    {
+     "say": "澳洲國會十一月二十五日通過數位注意義務法案，A I 聊天機器人也納入規範。",
+     "show": "澳洲國會11月25日通過數位注意義務法案，AI聊天機器人也納入規範。"
+    },
+    {
+     "say": "違規罰款上限是全球營收百分之五或一點零九二億澳元，取較高者。",
+     "show": "違規罰款上限是全球營收5%或1.092億澳元，取較高者。"
+    }
+   ],
+   "url": "https://www.ithome.com.tw/news/180825",
+   "link": {
+    "url": "https://www.ithome.com.tw/news/180825",
+    "title": "澳洲立法強化AI聊天機器人與社群平臺安全責任，違規罰款可達全球營收5%",
+    "site": "iThome",
+    "description": "澳洲通過數位注意義務法案，要求數位服務業者評估產品功能可能造成的傷害，並賦予使用者選擇社群平臺內容推薦方式及向違規業者求償的權利",
+    "image": "https://www.ithome.com.tw/sites/default/files/field/image/australia-digital-duty-of-care-banner-1440x630-v2.png",
+    "icon": "https://www.ithome.com.tw/favicon.ico"
+   }
+  },
+  {
+   "label": "AI看指紋判血型遭質疑",
+   "points": [
+    "逾十篇論文受調查",
+    "資料集沒有血型資訊",
+    "Kaggle移除七個資料集"
+   ],
+   "details": [
+    "Elsevier與IEEE正在調查這些自2023年以來發表的論文。",
+    "論文資料疑似來自SOCOFing資料集，約6,000張指紋影像，但沒有血型欄位。",
+    "兩名澳洲研究者懷疑血型標籤是事後以分群等方式人為產生。"
+   ],
+   "lines": [
+    {
+     "say": "超過十篇宣稱 A I 能看指紋判斷血型的論文，正被 Elsevier 和 I E E E 調查。",
+     "show": "超過十篇宣稱AI能看指紋判斷血型的論文，正被Elsevier和IEEE調查。"
+    },
+    {
+     "say": "研究者發現，論文使用的指紋資料集根本沒有血型資訊。",
+     "show": "研究者發現，論文使用的指紋資料集根本沒有血型資訊。"
+    }
+   ],
+   "url": "https://technews.tw/2026/11/26/over-a-dozen-studies-said-ai-can-read-your-blood-type-from-a-fingerprint/",
+   "link": {
+    "url": "https://technews.tw/2026/11/26/over-a-dozen-studies-said-ai-can-read-your-blood-type-from-a-fingerprint/",
+    "title": "AI 看指紋就能判斷血型？逾 10 篇論文遭質疑，資料集根本沒有血型資訊",
+    "site": "TechNews 科技新報",
+    "description": "多篇聲稱能透過指紋判斷血型的人工智慧研究，近日因資料真實性遭到嚴重質疑而引發學界關注。根據最新消息，愛思唯爾（Elsevier）與電機電子工程師學會（IEEE）正在調查超過十篇相關論文。這些研究自 2023 年以來陸續發表，主張 AI 可僅憑指紋影像推測血型，部分論文甚至宣稱準確率超過九成。 事件的...",
+    "image": "https://img.technews.tw/wp-content/uploads/2022/12/07102328/george-prentzas-SRFG7iwktDk-unsplash.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  },
+  {
+   "label": "AI避險基金單季虧65%",
+   "points": [
+    "第3季扣費後虧65%",
+    "今年至9月底仍賺88.5%",
+    "仍將Anthropic列最大持股"
+   ],
+   "details": [
+    "Situational Awareness創辦人阿申布倫納在投資人信函中坦承虧損。",
+    "他認為目前投資機會的潛在報酬率是基金成立以來最高。",
+    "他預言2027年可能是多數地區最後一個還算正常的年份。"
+   ],
+   "lines": [
+    {
+     "say": "O p e n A I 前研究員阿申布倫納的基金，第三季扣除費用後虧損百分之六十五。",
+     "show": "OpenAI前研究員阿申布倫納的基金，第3季扣除費用後虧損65%。"
+    },
+    {
+     "say": "他仍非常看好 Anthropic，並警告二零二七年可能是最後正常的一年。",
+     "show": "他仍非常看好Anthropic，並警告2027年可能是最後正常的一年。"
+    }
+   ],
+   "url": "https://finance.technews.tw/2026/11/26/aschenbrenners-situational-awareness-tells-investors-it-lost-65-percent-in-third-quarter/",
+   "link": {
+    "url": "https://finance.technews.tw/2026/11/26/aschenbrenners-situational-awareness-tells-investors-it-lost-65-percent-in-third-quarter/",
+    "title": "AI 金童基金 Q3 慘虧 65%  預言 2027 恐是最後正常年",
+    "site": "TechNews 科技新報",
+    "description": "曾因槓桿押注 AI 概念股一度瀕臨崩潰的避險基金 Situational Awareness，其創辦人阿申布倫納（Leopold Aschenbrenner）坦承，基金第 3 季扣除費用後慘虧 65%。他同時警告，隨著超級智慧及 AI 遞迴式自我改進技術問世，多數企業恐失去大部分價值，2027 年可...",
+    "image": "https://img.technews.tw/wp-content/uploads/2026/08/26131820/leopoldaschenbrenner2026-1.jpg",
+    "icon": "https://img.technews.tw/wp-content/themes/twentytwelve/images/favicon.ico"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "Google 還沒說明誰能取得合作夥伴權限，這點值得持續關注，以上是情報前哨站 A I 速報，我們下次見。",
+   "show": "Google還沒說明誰能取得合作夥伴權限，這點值得持續關注，以上是情報前哨站AI速報，我們下次見。"
+  }
+ ],
+ "format": "monoradio/news-1",
+ "date": "2026-11-26",
+ "lang": "zh-TW",
+ "seconds": 95.28,
+ "lines_timed": [
+  {
+   "start": 0.3,
+   "end": 4.14,
+   "show": "這裡是情報前哨站，晚間AI速報，我是米亞。",
+   "part": 0
+  },
+  {
+   "start": 4.49,
+   "end": 10.09,
+   "show": "Google公開的Gmail MCP伺服器能搜尋、能建草稿，卻不能寄信。",
+   "part": 0
+  },
+  {
+   "start": 10.79,
+   "end": 17.67,
+   "show": "Google規定，2027年2月1日起，AI代理存取Workspace必須走官方MCP伺服器。",
+   "part": 1
+  },
+  {
+   "start": 18.02,
+   "end": 22.82,
+   "show": "問題是公開版Gmail伺服器不能寄信，也不能修改已建立的草稿。",
+   "part": 1
+  },
+  {
+   "start": 23.17,
+   "end": 29.57,
+   "show": "這些功能只開放給合作夥伴，獨立開發者大約只剩兩個月可以因應。",
+   "part": 1
+  },
+  {
+   "start": 30.27,
+   "end": 37.79,
+   "show": "印度研究團隊用50道未公開的理論物理題測試AI，GPT-6-Astra答對49題。",
+   "part": 2
+  },
+  {
+   "start": 38.14,
+   "end": 43.74,
+   "show": "平均每題成本不到3美元，今年9月時頂尖模型還只能解出約60%。",
+   "part": 2
+  },
+  {
+   "start": 44.09,
+   "end": 46.81,
+   "show": "團隊表示不打算推出第二版評測。",
+   "part": 2
+  },
+  {
+   "start": 47.51,
+   "end": 53.91,
+   "show": "澳洲國會11月25日通過數位注意義務法案，AI聊天機器人也納入規範。",
+   "part": 3
+  },
+  {
+   "start": 54.26,
+   "end": 59.54,
+   "show": "違規罰款上限是全球營收5%或1.092億澳元，取較高者。",
+   "part": 3
+  },
+  {
+   "start": 60.24,
+   "end": 66.64,
+   "show": "超過十篇宣稱AI能看指紋判斷血型的論文，正被Elsevier和IEEE調查。",
+   "part": 4
+  },
+  {
+   "start": 66.99,
+   "end": 71.31,
+   "show": "研究者發現，論文使用的指紋資料集根本沒有血型資訊。",
+   "part": 4
+  },
+  {
+   "start": 72.01,
+   "end": 79.85,
+   "show": "OpenAI前研究員阿申布倫納的基金，第3季扣除費用後虧損65%。",
+   "part": 5
+  },
+  {
+   "start": 80.2,
+   "end": 85.0,
+   "show": "他仍非常看好Anthropic，並警告2027年可能是最後正常的一年。",
+   "part": 5
+  },
+  {
+   "start": 85.7,
+   "end": 94.98,
+   "show": "Google還沒說明誰能取得合作夥伴權限，這點值得持續關注，以上是情報前哨站AI速報，我們下次見。",
+   "part": 6
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.3,
+   "end": 10.79
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 10.79,
+   "end": 30.27
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.27,
+   "end": 47.51
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.51,
+   "end": 60.24
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 60.24,
+   "end": 72.01
+  },
+  {
+   "kind": "news",
+   "index": 4,
+   "start": 72.01,
+   "end": 85.7
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 85.7,
+   "end": 95.28
+  }
+ ],
+ "made_at": "2026-11-26T18:58:10",
+ "highlight": 0,
+ "name": "2026-11-26-pm-ai-zh-TW",
+ "slot": "pm",
+ "slot_label": "晚",
+ "category": "ai",
+ "category_name": "AI",
+ "caster": {
+  "name": "米亞"
+ },
+ "audio": "audio/2026-11-26-pm-ai-zh-TW.mp3"
+}
